@@ -1,3 +1,3 @@
 Mindmaps
 
-[[images/flashcards mindmap.jpeg]]
+[[images/flashcards mindmap.jpg]]

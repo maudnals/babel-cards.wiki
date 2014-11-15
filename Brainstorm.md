@@ -1,1 +1,1 @@
-![](https://coggle.it/diagram/54671638ad39e3eb4a4dd2f9)
+Mindmaps

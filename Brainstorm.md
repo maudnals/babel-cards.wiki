@@ -1,3 +1,3 @@
-![](images/flashcards mindmap.jpg)Mindmaps
+Mindmaps
 
-[[images/flashcards mindmap.jpg]]
+![](images/flashcards mindmap.jpg)

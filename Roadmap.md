@@ -10,7 +10,8 @@
 * Choose main principles  
 * Mockups / navigation    
 * User testing  
-* Apply some cognitive concepts
+* Apply some cognitive concepts  
+* Create : brainstorm for some creative stuff  
   
 ## Functional
 * Benchmark features flashcard apps  

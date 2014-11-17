@@ -6,6 +6,7 @@
 * Read articles + UX watch
 * Choose central principles
 * Mockups  
+* User testing
   
 ## Functional
 * Benchmark features flashcard apps
@@ -23,4 +24,6 @@
 ## Organization  
 * Separate features in batches  
 * Evaluate features  
-* Evaluate tasks
+* Evaluate tasks  
+
+## Doc

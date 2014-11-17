@@ -13,7 +13,8 @@
 * Choose API  
   
 ## Tech
-* Tutorials
+* Tutorials  
+* Read about best practices  
 * Dev  
 * Tech watch  
  

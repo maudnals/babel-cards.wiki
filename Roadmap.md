@@ -15,5 +15,6 @@
 ## Tech
 * Tutorials
 * Dev  
+* Tech watch  
  
 ## Market/Sell

@@ -1,16 +1,15 @@
 ## Material
 * Call ACER : BIOS access  
-
 ## Design/UX
 * Benchmark UX flashcard/well-designed apps
 * Read articles + UX watch
 * Choose central principles
-* Mockups
+* Mockups  
 ## Functional
 * Benchmark features flashcard apps
 * Choose features
-* Choose API
+* Choose API  
 ## Tech
 * Tutorials
-* Dev
+* Dev  
 ## Market/Sell

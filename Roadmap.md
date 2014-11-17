@@ -8,7 +8,8 @@
 * Material design  
 * Choose main principles  
 * Mockups / navigation    
-* User testing
+* User testing  
+* Apply some cognitive concepts
   
 ## Functional
 * Benchmark features flashcard apps

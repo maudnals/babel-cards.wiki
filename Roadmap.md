@@ -3,9 +3,11 @@
   
 ## Design/UX
 * Benchmark UX flashcard/well-designed apps
-* Read articles + UX watch
-* Choose main principles
-* Mockups/ navigation    
+* Read articles + UX watch  
+* Android official app design  
+* Material design  
+* Choose main principles  
+* Mockups / navigation    
 * User testing
   
 ## Functional

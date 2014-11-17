@@ -20,4 +20,6 @@
 ## Market/Sell  
 
 ## Organization  
-* Separate features in batches
+* Separate features in batches  
+* Evaluate features  
+* Evaluate tasks

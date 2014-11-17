@@ -11,7 +11,7 @@
 ## Functional
 * Benchmark features flashcard apps
 * Choose features
-* Choose API  
+* Choose API level    
   
 ## Tech
 * Tutorials  

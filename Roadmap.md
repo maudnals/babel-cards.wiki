@@ -17,13 +17,15 @@
   
 ## Tech
 * Tutorials : 1st app + intermediate tutorials + targeted ones    
-* Read about best practices: git, clean commit (parleys)        
+* Read about best practices: git, clean commit (parleys)  
+* Language DB ?          
 * Dev  
 * Tech watch  
 
 ## Organization   
 * Evaluate features + separate them in batches (same difficulty)   
-* Evaluate tasks + separate them in batches (same difficulty)    
+* Evaluate tasks + separate them in batches (same difficulty)  
+Evaluation 1 3 5 7 9. 1 sprint = 7 days, diff < 10    
 
 ## Doc  
 * Main principles  

@@ -12,7 +12,7 @@
   
 ## Functional
 * Benchmark features flashcard apps
-* Features map + target
+* Features map + target (core/medium/advanced)  
 * Choose API level    
   
 ## Tech

@@ -25,7 +25,7 @@
 ## Organization   
 * Evaluate features + separate them in batches (same difficulty)   
 * Evaluate tasks + separate them in batches (same difficulty)  
-Evaluation 1 3 5 7 9. 1 sprint = 7 days, diff < 10    
+Evaluation 1 3 5 7 9. 1 sprint = 7 days (FIXED), difficulty < 10    
 
 ## Doc  
 * Main principles  

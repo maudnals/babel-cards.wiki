@@ -1,4 +1,5 @@
 ## Material
+* Call ACER : BIOS access
 ## Design/UX
 * Benchmark UX flashcard/well-designed apps
 * Read articles + UX watch

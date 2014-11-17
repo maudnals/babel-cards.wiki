@@ -17,4 +17,7 @@
 * Dev  
 * Tech watch  
  
-## Market/Sell
+## Market/Sell  
+
+## Organization  
+* Separate features in batches

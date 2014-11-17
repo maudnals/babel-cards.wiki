@@ -5,12 +5,12 @@
 * Benchmark UX flashcard/well-designed apps
 * Read articles + UX watch
 * Choose central principles
-* Mockups  
+* Mockups/ navigation    
 * User testing
   
 ## Functional
 * Benchmark features flashcard apps
-* Choose features
+* Features map + target
 * Choose API level    
   
 ## Tech
@@ -21,9 +21,8 @@
  
 ## Market/Sell  
 
-## Organization  
-* Separate features in batches  
-* Evaluate features  
-* Evaluate tasks  
+## Organization   
+* Evaluate features + separate them in batches (same difficulty)   
+* Evaluate tasks + separate them in batches (same difficulty)    
 
 ## Doc

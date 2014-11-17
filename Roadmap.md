@@ -2,7 +2,8 @@
 * Call ACER : BIOS access  
   
 ## Design/UX
-* Benchmark UX flashcard/well-designed apps
+* Benchmark UX flashcard/well-designed apps  
+* History aspects of flashcards
 * Read articles + UX watch  
 * Android official app design  
 * Material design  
@@ -12,7 +13,8 @@
 * Apply some cognitive concepts
   
 ## Functional
-* Benchmark features flashcard apps
+* Benchmark features flashcard apps  
+* History aspects of flashcards
 * Features map + target (core/medium/advanced)  
 * Choose API level    
   

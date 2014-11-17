@@ -29,4 +29,6 @@
 * Archi diagram  
 * All  
 
-## Market/Sell  
+## Market  
+* Name brainstorming  
+* Marketing  

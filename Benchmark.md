@@ -1,2 +1,2 @@
-## What I did liked  
+## What I liked  
 ## What I didn't like

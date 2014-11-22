@@ -5,10 +5,10 @@ One core idea is to enable the user to create its own cards. This should be:
 * Fast - faster than paper/pen   
 * Rewarding - the user shouldn't get the feeling that he's making mistakes when creating cards.  
 
-=> **Spellchecking and correction are critical for te app to be used.**  
+=> **Spell-checking and correction are critical for te app to be used.**  
 
 We want:    
-* Spellchecking in the language(s) that the user is learning -> need for 3rd party dictionaries  
+* Spell-checking in the language(s) that the user is learning -> need for 3rd party dictionaries  
 * Easy correction.  
   
 ## Spellchecking in API 14+  

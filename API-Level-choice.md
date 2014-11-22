@@ -20,18 +20,22 @@ Source: [Android 4 Highlighs (API 14+)](https://developer.android.com/about/vers
 
 _To fix misspelled words more easily, Android 4.0 adds a spell-checker that locates and underlines errors and suggests replacement words. With one tap, users can choose from multiple spelling suggestions, delete a word, or add it to the dictionary. Users can even tap to see replacement suggestions for words that are spelled correctly. For specialized features or additional languages, users can now download and install third-party dictionaries, spell-checkers, and other text services._"  
   
+  
 That's what we want !  
-Indeed the [SpellChecker*](http://developer.android.com/guide/topics/text/spell-checker-framework.html) classes require API 14 or higher.
+  
 
 ## API use  
 
-Fixing the min API level at 14 (ICE_CREAM_SANDWICH) would bring thoe nice spell-checking features.  
+Fixing the min API level at 14 (ICE_CREAM_SANDWICH) would bring those nice spell-checking features ([SpellChecker*](http://developer.android.com/guide/topics/text/spell-checker-framework.html) classes).
+  
 How many users would be lost ?  
 
 **API Use Chart (2014.11)**    
 Source: [Android Dashboards](https://developer.android.com/about/dashboards/index.html)  
   
 ![](images/Android API chart.PNG)  
+
+Gingerbread + Froyo = 10.4% of Android devices in November of 2014. Looks like acceptable, given also that Android 5.0 has just been released and may spread fast, replacing older API levels as users replace their phones.
 
 
 

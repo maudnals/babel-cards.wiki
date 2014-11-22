@@ -13,7 +13,7 @@ We want:
   
 ## Spellchecking in API 15+  
 
-Extract: Improved text input and spell-checking from Android 4.0
+Extract: Improved text input and spell-checking from Android 4.0  
 Source : [Android 4 Highlighs (API 15+)](https://developer.android.com/about/versions/android-4.0-highlights.html)
 
 _The soft keyboard in Android 4.0 makes text input even faster and more accurate. Error correction and word suggestion are improved through a new set of default dictionaries and more accurate heuristics for handling cases such as double-typed characters, skipped letters, and omitted spaces. Word suggestion is also improved and the suggestion strip is simplified to show only three words at a time._

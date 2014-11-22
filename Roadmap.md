@@ -36,6 +36,7 @@ Evaluation 1 3 5 7 9. 1 sprint = 7 days (FIXED), difficulty < 10
 * Best practices  
 * Archi diagram  
 * All  
+* !!! TECH DOC !!!
 
 ## Market  
 * Name brainstorming  

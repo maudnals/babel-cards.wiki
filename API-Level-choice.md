@@ -23,5 +23,8 @@ _To fix misspelled words more easily, Android 4.0 adds a spell-checker that loca
 That's what we want !  
 Indeed the [SpellChecker*](http://developer.android.com/guide/topics/text/spell-checker-framework.html) classes require API 14 or higher.
 
-## API use
+## API use  
+
+Fixing the min API level at 14 (ICE_CREAM_SANDWICH) would bring thoe nice spell-checking features.  
+How many users would be lost ?
 

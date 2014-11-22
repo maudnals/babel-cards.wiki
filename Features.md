@@ -1,4 +1,4 @@
-* Minimal
+* Core (start with those)
 
 * Intermediate
 

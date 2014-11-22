@@ -13,7 +13,7 @@ We want:
   
 ## Spellchecking in API 14+  
 
-Extract: Improved text input and spell-checking from Android 4.0  
+### Extract: Improved text input and spell-checking from Android 4.0    
 Source: [Android 4 Highlighs (API 14+)](https://developer.android.com/about/versions/android-4.0-highlights.html)
 
 "_The soft keyboard in Android 4.0 makes text input even faster and more accurate. Error correction and word suggestion are improved through a new set of default dictionaries and more accurate heuristics for handling cases such as double-typed characters, skipped letters, and omitted spaces. Word suggestion is also improved and the suggestion strip is simplified to show only three words at a time._
@@ -28,10 +28,11 @@ Indeed the [SpellChecker*](http://developer.android.com/guide/topics/text/spell-
 Fixing the min API level at 14 (ICE_CREAM_SANDWICH) would bring thoe nice spell-checking features.  
 How many users would be lost ?  
 
-API Use Chart (2014.11): 
+### API Use Chart (2014.11)    
 Source: [Android Dashboards](https://developer.android.com/about/dashboards/index.html)  
   
-![](images/Android API chart.PNG)
+![](images/Android API chart.PNG)  
+
 
 
 

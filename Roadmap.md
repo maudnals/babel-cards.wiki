@@ -1,5 +1,6 @@
 ## Material
-* Call ACER : BIOS access  
+* BIOS access ?  
+* Install driver for real-device debugging --> OK ! :) 
   
 ## Design/UX
 * Benchmark UX flashcard/well-designed apps  

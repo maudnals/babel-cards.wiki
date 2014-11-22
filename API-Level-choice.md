@@ -31,7 +31,7 @@ How many users would be lost ?
 API Use Chart (2014.11): 
 Source: [Android Dashboards](https://developer.android.com/about/dashboards/index.html)  
   
-![](images/Android API chart.png)
+![](images/Android API chart.PNG)
 
 
 

@@ -4,7 +4,7 @@ One core idea is to enable the user to create its own cards. This should be:
 * Effortless - easier than paper/pen, because no need to check the spelling via an external resource    
 * Fast - faster than paper/pen  
 * Reliable - no mistakes in those custom cards  
-* Rewarding - the user should feel that he's right while creating his cards  
+* Rewarding - the user should feel that he's doing well while creating his cards (comforting process)  
       
 => **Spell-checking and correction are critical for te app to be used.**  
 

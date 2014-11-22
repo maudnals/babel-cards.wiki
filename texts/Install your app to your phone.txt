@@ -1,4 +1,8 @@
-Install Android app to your phone
+---How-to Install Android app to your phone---
+
+
+Source : http://stackoverflow.com/questions/4992357/how-to-load-my-app-from-eclipse-to-my-android-phone-instead-of-avd
+
 
 In Explorer go to the Eclipse workspace and find the apk file from the build (eg. My First App.apk)
 Copy the apk file to the Downloads directory on the device
@@ -10,4 +14,3 @@ The app is now in the installed Apps. Run it.
 A second method is to mail the apk file to the device and then download and install it. (Credits to a post on SO which I can't find now).
 
 
-Source : http://stackoverflow.com/questions/4992357/how-to-load-my-app-from-eclipse-to-my-android-phone-instead-of-avd

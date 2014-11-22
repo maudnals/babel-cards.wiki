@@ -1,1 +1,1 @@
-Yo
+Yo[nnn](texts/blabla.txt)

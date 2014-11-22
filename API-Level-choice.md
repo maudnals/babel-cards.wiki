@@ -35,8 +35,8 @@ Source: [Android Dashboards](https://developer.android.com/about/dashboards/inde
   
 ![](images/Android API chart.PNG)  
 
-Gingerbread + Froyo = 10.4% of Android devices in November of 2014. Looks like acceptable.  
-NB: Also Android 5.0 has just been released and may spread fast, replacing older API levels as users replace their phones.
+Gingerbread + Froyo = 10.4% of Android devices in November of 2014. Looks like acceptable, also given the upcomingt release of Android 5.  
+
 
 
 

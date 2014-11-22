@@ -8,15 +8,15 @@ One core idea is to enable the user to create its own cards. This should be:
 => **Spellchecking and correction are critical for te app to be used.**  
 
 We want:    
-* Spellchecking in the language(s) that the user is learning (need for 3rd party dictionaries)  
-* Easy replacement in case of mistakes.  
+* Spellchecking in the language(s) that the user is learning -> need for 3rd party dictionaries  
+* Easy correction.  
   
-# Spellchecking in API 15+  
+## Spellchecking in API 15+  
 
 Extract: Improved text input and spell-checking from Android 4.0
+Source : [Android 4 Highlighs (API 15+)](https://developer.android.com/about/versions/android-4.0-highlights.html)
 
 _The soft keyboard in Android 4.0 makes text input even faster and more accurate. Error correction and word suggestion are improved through a new set of default dictionaries and more accurate heuristics for handling cases such as double-typed characters, skipped letters, and omitted spaces. Word suggestion is also improved and the suggestion strip is simplified to show only three words at a time._
 
 _To fix misspelled words more easily, Android 4.0 adds a spell-checker that locates and underlines errors and suggests replacement words. With one tap, users can choose from multiple spelling suggestions, delete a word, or add it to the dictionary. Users can even tap to see replacement suggestions for words that are spelled correctly. For specialized features or additional languages, users can now download and install third-party dictionaries, spell-checkers, and other text services._
 
-Source: [Android 4 Highlighs (API 15+)](https://developer.android.com/about/versions/android-4.0-highlights.html)

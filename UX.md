@@ -1,6 +1,6 @@
 ## Core UX goals 
  
-* Make the user feel like he has real cards   
+* I want flashcards   
 The user should
 Why ?  
 How ? 

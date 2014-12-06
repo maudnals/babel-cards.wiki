@@ -8,13 +8,14 @@ The user should
 Why ?  
 How ? 
 A real 'cards' look'n'feel
-Navigate as with real cards (Android depth animations), select several sets for review, review in a certain mode, avoid too many review options
+Navigate as with real cards (Android depth animations), select several sets for review, review in a certain mode, avoid too many review options, make the review process EASY and intuitive
 * Make me learn  
 2 strategies : stimulate action and de-bore the learning
 [Delight me in surprising ways]  
 Why ?  It's about learning, and learning can be boring.
 How ?  
 Provide the user with a couple of sets at the beginning : do the work for him.  
+Make the creating process easy.
 Quote or of the day/Expression/today's special(s) (2 upsides : make todayness matter and give a cultural/more exciting and concrete perspective)
 Those are presents aka surprises  
 
@@ -33,7 +34,9 @@ Accurate stats
 * Simple 
 
 ## UX conclusion of the benchmark
-## Rejected ideas
+## Rejected ideas  
+* Reminders : no. Because the schedule would not be perfect. Better use some accurate notifications (pertinentes) based on what has been reviewed.  
+* Images : would make the creation process too heavy, that's not what we want.
 ## Notes 
 
 * Color says a lot (cultural aspects to take into account)  

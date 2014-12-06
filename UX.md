@@ -17,7 +17,7 @@ Why ?  It's about learning, and learning can be boring.
 How ?  
 Provide the user with a couple of sets at the beginning : do the work for him.  
 Make the creating process easy.
-Quote or of the day/Expression/today's special(s) (2 upsides : make todayness matter and give a cultural/more exciting and concrete perspective), (the flip hint), notifications=f(timeOfTheYear, reviewFrequency)
+Quote or of the day/Expression/today's special(s) (/ quote of the day / funny expression / cultural fact)(2 upsides : make todayness matter and give a cultural/more exciting and concrete perspective), (the flip hint), notifications=f(timeOfTheYear, reviewFrequency)
 Those are presents aka surprises  
 immersive (stays focused)  
 
@@ -39,7 +39,8 @@ _Some core concepts are included above._
 * Responsive
   
 
-## UX conclusion of the benchmark
+## UX conclusion of the benchmark  
+## Zoom on the today's special(s) strategy
 ## Evolved ideas  
 * Reminders : no. Because the schedule would not be perfect. Better use some accurate notifications (pertinentes) based on what has been reviewed.  
 * Images : would make the creation process too heavy, that's not what we want.  

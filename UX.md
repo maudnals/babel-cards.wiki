@@ -8,7 +8,7 @@ The user should
 Why ?  
 How ? 
 A real 'cards' look'n'feel
-Navigate as with real cards (Android depth animations), Avoid too many review options
+Navigate as with real cards (Android depth animations), select several sets for review, review in a certain mode, avoid too many review options
 * Make me learn  
 2 strategies : stimulate action and de-bore the learning
 [Delight me in surprising ways]  
@@ -33,6 +33,7 @@ Accurate stats
 * Simple 
 
 ## UX conclusion of the benchmark
+## Rejected ideas
 ## Notes 
 
 * Color says a lot (cultural aspects to take into account)  

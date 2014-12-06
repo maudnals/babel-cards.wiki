@@ -33,9 +33,10 @@ A cool progress bar, give some 'hints' (the flip hint), accurate stats
 * Simple 
 
 ## UX conclusion of the benchmark
-## Rejected ideas  
+## Evolved ideas  
 * Reminders : no. Because the schedule would not be perfect. Better use some accurate notifications (pertinentes) based on what has been reviewed.  
-* Images : would make the creation process too heavy, that's not what we want.
+* Images : would make the creation process too heavy, that's not what we want.  
+* Hints : NO. Same. REplaced by : the flip hint.
 ## Notes 
 
 * Color says a lot (cultural aspects to take into account)  

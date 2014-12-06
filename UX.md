@@ -1,5 +1,6 @@
-## Core UX goals 
+## Core UX goals  
 
+Importance of the why. So let's be the user.
 He wants to learn. So the idea here is to really help him/her learn on the one hand, and also to make this success even more obvious and visible (REWARD) so that he comes back.
 But also, he expects to see cards, to have landmarks about the real life dynamic. But the idea is also to give him a bit more than he expects (surprises, rewards).
  
@@ -30,13 +31,16 @@ A cool progress bar, give some 'hints' (the flip hint), accurate stats
 * Offline mode (otherwise very frustrating)
 
 ## Best practices  
-* Simple and reduced options [Show me what I need, when i need it]
+* Simple and reduced options [Show me what I need, when i need it]  
+* Talk directly to the user  
+* Something always happens when the user takes actions
 
 ## UX conclusion of the benchmark
 ## Evolved ideas  
 * Reminders : no. Because the schedule would not be perfect. Better use some accurate notifications (pertinentes) based on what has been reviewed.  
 * Images : would make the creation process too heavy, that's not what we want.  
-* Hints : NO. Same. REplaced by : the flip hint.
+* Hints : Same. Replaced by : the flip hint.  
+* Pinwall : Not needed and does not refer to real flashcards nor makes the look'n'feel necessarily better.
 ## Notes 
 
 * Color says a lot (cultural aspects to take into account)  

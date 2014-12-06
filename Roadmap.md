@@ -9,7 +9,7 @@
 * Android official app design  
 * Material design  
 * Choose main principles  
-* Mockups / navigation    
+* Mockups / navigation (handmade drafts/finished mockups)    
 * User testing  
 * Apply some cognitive concepts  
 * Create : brainstorm for some creative stuff  

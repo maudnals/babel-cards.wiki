@@ -8,7 +8,7 @@ The user should
 Why ?  
 How ? 
 A real 'cards' look'n'feel
-Navigate as with real cards (Android depth animations), select several sets for review, review in a certain mode, avoid too many review options, make the review process EASY and intuitive
+Navigate as with real cards (Android depth animations), select several sets for review, review in a certain mode, avoid too many review options, make the review process EASY and intuitive, (the flap hint),
 * Make me learn  
 2 strategies : stimulate action and de-bore the learning
 [Delight me in surprising ways]  
@@ -16,15 +16,14 @@ Why ?  It's about learning, and learning can be boring.
 How ?  
 Provide the user with a couple of sets at the beginning : do the work for him.  
 Make the creating process easy.
-Quote or of the day/Expression/today's special(s) (2 upsides : make todayness matter and give a cultural/more exciting and concrete perspective)
+Quote or of the day/Expression/today's special(s) (2 upsides : make todayness matter and give a cultural/more exciting and concrete perspective), (the flap hint),
 Those are presents aka surprises  
 
 * Reward me  
 [Make me amazing]  
 Why ?    
 How ?  
-A cool progress bar, give some 'hints' 
-Accurate stats
+A cool progress bar, give some 'hints' (the flap hint), accurate stats
 
 ## Critical points 
 

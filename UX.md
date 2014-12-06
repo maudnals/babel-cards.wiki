@@ -30,7 +30,7 @@ A cool progress bar, give some 'hints' (the flip hint), accurate stats
 * Offline mode (otherwise very frustrating)
 
 ## Best practices  
-* Simple 
+* Simple and reduced options [Show me what I need, when i need it]
 
 ## UX conclusion of the benchmark
 ## Evolved ideas  

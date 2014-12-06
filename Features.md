@@ -1,1 +1,1 @@
-![](images/Features target.PNG)
+![](images/Features target light.PNG)

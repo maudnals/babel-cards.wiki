@@ -6,7 +6,8 @@ Why ?
 How ? 
 A real 'cards' look'n'feel
 Navigate as with real cards (Android depth animations), Avoid too many review options
-* A rewarding experience [Make me amazing]  
+* Reward me  
+[Make me amazing]  
 Why ?    
 How ?  
 A cool progress bar, give some 'hints'

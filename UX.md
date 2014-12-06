@@ -1,18 +1,21 @@
-## Core ideas 
+## Core UX goals 
  
-* A real 'cards' look'n'feel.  
+* Make the user feel like he has real cards   
 The user should
 Why ?  
 How ? 
-Navigate as with real cards (Android deth animations), Avoid too many review options
+A real 'cards' look'n'feel
+Navigate as with real cards (Android depth animations), Avoid too many review options
 * A rewarding experience.  
-Why ?  
-How ? 
+Why ?    
+How ?  
+A cool progress bar
 * A stimulating experience (linked to delight).  
 Why ?  It's about learning, and learning can be boring.
 How ?  
 Provide the user with a couple of sets at the beginning : do the work for him.  
-Quote of the day/today's special
+Quote or of the day/Expression/today's special(s) (2 upsides : make todayness matter and give a cultural/more exciting and concrete perspective)
+Those are presents aka surprises
 
 ## Critical points 
 

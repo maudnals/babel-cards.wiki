@@ -28,6 +28,11 @@ Accurate stats
 ## Critical points 
 
 * Offline mode (otherwise very frustrating)
+
+## Best practices  
+* Simple 
+
+## UX conclusion of the benchmark
 ## Notes 
 
 * Color says a lot (cultural aspects to take into account)  

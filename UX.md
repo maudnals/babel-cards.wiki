@@ -11,7 +11,9 @@ Navigate as with real cards (Android depth animations), Avoid too many review op
 Why ?    
 How ?  
 A cool progress bar, give some 'hints'
-* A stimulating experience [Delight me in surprising way]  
+* Make me learn  
+2 strategies : make the app efficient and de-bore the learning
+[Delight me in surprising ways]  
 Why ?  It's about learning, and learning can be boring.
 How ?  
 Provide the user with a couple of sets at the beginning : do the work for him.  

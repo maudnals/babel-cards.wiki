@@ -17,7 +17,7 @@ Why ?  It's about learning, and learning can be boring.
 How ?  
 Provide the user with a couple of sets at the beginning : do the work for him.  
 Make the creating process easy.
-Quote or of the day/Expression/today's special(s) (2 upsides : make todayness matter and give a cultural/more exciting and concrete perspective), (the flip hint),
+Quote or of the day/Expression/today's special(s) (2 upsides : make todayness matter and give a cultural/more exciting and concrete perspective), (the flip hint), notifications=f(timeOfTheYear, reviewFrequency)
 Those are presents aka surprises  
 
 * Reward me  

@@ -30,10 +30,12 @@ A cool progress bar, give some 'hints' (the flip hint), accurate stats
 
 * Offline mode (otherwise very frustrating)
 
-## Best practices  
+## Best practices (UX/Design)  
+_Some core concepts are included above. _
 * Simple and reduced options [Show me what I need, when i need it]  
 * Talk directly to the user  
-* Something always happens when the user takes actions
+* Something always happens when the user takes actions  
+  
 
 ## UX conclusion of the benchmark
 ## Evolved ideas  

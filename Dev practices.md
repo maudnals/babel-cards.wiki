@@ -2,10 +2,14 @@
 
 Adapted from https://www.parleys.com/play/535a2846e4b03397a8eee892/chapter0/about  
   
+Standard formatting for the commi messages:  
+
 Type(scope) : subject  
 (body)  
   
-* Type: answers the question 'What has been changed ?'  
-= feat, fix, refactor, chore, test, doc or style
+* Type: answers the question 'What has been changed in the code ?'  
+= feat, fix, refactor, chore, test, doc or style  
+* Scope: code field that is involved. Scopes should be listed befoehand and evolve with the app.  
+* Subject: answers the question 'Why has the code been changed ?', i.e. what new things have been brought to the app, e.g. on the user's point of view ?
 * Body: optional, answers the question 'How has the code been changed ?', i.e. provides details about the implementation
 * () = optional

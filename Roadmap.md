@@ -6,6 +6,7 @@
 * Benchmark UX flashcard/well-designed apps  
 * History aspects of flashcards
 * Read articles + UX watch  
+* User study based on the MVP: see http://www.dtelepathy.com/blog/design/ux-and-mvp
 * Android official app design  
 * Material design  
 * Choose main principles  

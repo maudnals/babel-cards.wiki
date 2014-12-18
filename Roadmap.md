@@ -11,7 +11,8 @@
 * Material design  
 * Choose main principles  
 * Mockups / navigation (handmade drafts/finished mockups)    
-* User testing  
+* User testing  (MVP)  
+* Use cases (90° for nav)  
 * Apply some cognitive concepts  
 * Create : brainstorm for some creative stuff  
   

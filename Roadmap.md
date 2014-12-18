@@ -10,6 +10,7 @@
 * Android official app design  
 * Material design  
 * Choose main principles  
+* +/- table for top-level nav choice
 * Mockups / navigation (handmade drafts/finished mockups)    
 * User testing  (MVP)  
 * Use cases (90° for nav)  

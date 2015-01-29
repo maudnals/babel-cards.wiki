@@ -1,13 +1,13 @@
 ### CONCEPT  
-[Original idea](https://github.com/maudnals/babel-cards/wiki/Original-idea)
+[Original idea](https://github.com/maudnals/babel-cards/wiki/Original-idea)  
 [Key ideas](https://github.com/maudnals/babel-cards/wiki/Key-ideas)  
 [Brainstorming](https://github.com/maudnals/babel-cards/wiki/Brainstorming)  
 
 ### FEATURES & UX DESIGN
 User study: MVP
 Features target
-Persona
-Navigation
+Persona  
+Navigation  
 Mockups  
 [Benchmarking](https://github.com/maudnals/babel-cards/wiki/Benchmarking)  
 [Features target](https://github.com/maudnals/babel-cards/wiki/Features-target)

@@ -8,7 +8,7 @@ Add your own words, the ones you learned on the street, on a TV ad, or during a 
 2. Review them fast
 3. Share them (tandem)
 
-## Core feature & core criteria  
+## Core features & core criteria  
 
 One core idea is to enable the user to create its own cards. This should be:  
 * Effortless - easier than paper/pen, because no need to check the spelling via an external resource    

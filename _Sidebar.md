@@ -1,11 +1,16 @@
 ### CONCEPT  
+[Original idea](https://github.com/maudnals/babel-cards/wiki/Original-idea)
 [Key ideas](https://github.com/maudnals/babel-cards/wiki/Key-ideas)  
 [Brainstorming](https://github.com/maudnals/babel-cards/wiki/Brainstorming)  
-[Benchmarking](https://github.com/maudnals/babel-cards/wiki/Benchmarking)
-[Features target](https://github.com/maudnals/babel-cards/wiki/Features-target)
 
-### UX DESIGN
-  
+### FEATURES & UX DESIGN
+User study: MVP
+Features target
+Persona
+Navigation
+Mockups  
+[Benchmarking](https://github.com/maudnals/babel-cards/wiki/Benchmarking)  
+[Features target](https://github.com/maudnals/babel-cards/wiki/Features-target)
 
 ### TECH
 [API Level Choice](https://github.com/maudnals/babel-cards/wiki/API-Level-choice)  

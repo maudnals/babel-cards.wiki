@@ -1,12 +1,7 @@
-## Core feature & core criteria  
-
-One core idea is to enable the user to create its own cards. This should be:  
-* Effortless - easier than paper/pen, because no need to check the spelling via an external resource    
-* Fast - faster than paper/pen  
-* Reliable - no mistakes in those custom cards  
-* Rewarding - the user should feel that he's doing well while creating his cards (comforting process)  
-      
-=> **Spell-checking and correction are critical for te app to be used.**  
+## One demanding core feature : creating cards
+   
+**Spell-checking and correction are critical for te app to be used.**  
+(See [what is critical about it](https://github.com/maudnals/babel-cards/wiki/Key-ideas))  
 
 We want:    
 * Spell-checking in the language(s) that the user is learning -> need for 3rd party dictionaries  
@@ -37,7 +32,6 @@ Source: [Android Dashboards](https://developer.android.com/about/dashboards/inde
 ![](images/Android API chart.PNG)  
 
 Gingerbread + Froyo < 10.5% of Android devices in November of 2014. Looks like acceptable, also given the upcoming release of Android 5.0.  
-
 
 
 

@@ -4,10 +4,10 @@
 [Brainstorming](https://github.com/maudnals/babel-cards/wiki/Brainstorming)  
 
 ### FEATURES & UX DESIGN
-User research: Minimal Viable Product ? 
-Persona  
-Navigation  
-Mockups  
+[User research: Minimal Viable Product?](https://github.com/maudnals/babel-cards/wiki/User research & MVP)   
+[Persona](https://github.com/maudnals/babel-cards/wiki/Persona)  
+Navigation / wireframing ?  
+Prototyping (mockups)  
 [Benchmarking](https://github.com/maudnals/babel-cards/wiki/Benchmarking)  
 [Features target](https://github.com/maudnals/babel-cards/wiki/Features-target)
 

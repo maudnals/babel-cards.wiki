@@ -15,4 +15,8 @@ Mockups
 ### TECH
 [API Level Choice](https://github.com/maudnals/babel-cards/wiki/API-Level-choice)  
 [Development practices](https://github.com/maudnals/babel-cards/wiki/Dev-practices)  
-[My How-tos](https://github.com/maudnals/babel-cards/wiki/How-Tos)
+[My How-tos](https://github.com/maudnals/babel-cards/wiki/How-Tos)  
+
+### MISCELLANEOUS
+[Roadmap](https://github.com/maudnals/babel-cards/wiki/Roadmap)  
+[Tools](https://github.com/maudnals/babel-cards/wiki/Tools)

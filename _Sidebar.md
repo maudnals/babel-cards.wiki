@@ -4,7 +4,7 @@
 [Brainstorming](https://github.com/maudnals/babel-cards/wiki/Brainstorming)  
 
 ### FEATURES & UX DESIGN
-User study: MVP  
+User research: Minimal Viable Product ? 
 Persona  
 Navigation  
 Mockups  

@@ -1,6 +1,6 @@
 ### CONCEPT  
 [Brainstorming](https://github.com/maudnals/babel-cards/wiki/Brainstorming)  
-[Benchmarking](https://github.com/maudnals/babel-cards/wiki/Benchmark)
+[Benchmarking](https://github.com/maudnals/babel-cards/wiki/Benchmarking)
 
 ### UX DESIGN
   

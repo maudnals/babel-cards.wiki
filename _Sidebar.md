@@ -5,7 +5,6 @@
 
 ### FEATURES & UX DESIGN
 User study: MVP
-Features target
 Persona  
 Navigation  
 Mockups  

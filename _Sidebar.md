@@ -5,10 +5,11 @@
 
 ### USER RESEARCH + BENCHMARKING  
 [Why ?](https://github.com/maudnals/babel-cards/wiki/User-research:-why-%3F)  
-[Research #1: User Research](https://github.com/maudnals/babel-cards/wiki/User-research:-interview-results)   
+[Research #1: User Research](https://github.com/maudnals/babel-cards/wiki/User-research:-interview-results)  
+[Research #2: Benchmarking](https://github.com/maudnals/babel-cards/wiki/Benchmarking)   
 [Analysis #1: Minimal Viable Product](https://github.com/maudnals/babel-cards/wiki/User-research-&-Minimum-Viable-Product)  
 [Analysis #2: Personas](https://github.com/maudnals/babel-cards/wiki/Persona)  
-[Research #2: Benchmarking](https://github.com/maudnals/babel-cards/wiki/Benchmarking)  
+  
 
 ### FEATURES & UX DESIGN    
 [Analysis #3: Features target](https://github.com/maudnals/babel-cards/wiki/Features-target)

@@ -11,7 +11,8 @@
 [Benchmarking](https://github.com/maudnals/babel-cards/wiki/Benchmarking)  
 
 ### FEATURES & UX DESIGN    
-[Features target](https://github.com/maudnals/babel-cards/wiki/Features-target)    
+[Features target](https://github.com/maudnals/babel-cards/wiki/Features-target)
+[Core UX ideas](https://github.com/maudnals/babel-cards/wiki/Features-target)    
 Navigation / wireframing ?  
 Prototyping (mockups)     
   

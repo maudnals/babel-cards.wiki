@@ -9,8 +9,12 @@
 Navigation / wireframing ?  
 Prototyping (mockups)  
 [Benchmarking](https://github.com/maudnals/babel-cards/wiki/Benchmarking)  
-[Features target](https://github.com/maudnals/babel-cards/wiki/Features-target)
+[Features target](https://github.com/maudnals/babel-cards/wiki/Features-target)  
 
+### USER RESEARCH  
+[Why ?](https://github.com/maudnals/babel-cards/wiki/User-research-why)
+MVP
+Personas
 ### TECH
 [API Level Choice](https://github.com/maudnals/babel-cards/wiki/API-Level-choice)  
 [Development practices](https://github.com/maudnals/babel-cards/wiki/Dev-practices)  

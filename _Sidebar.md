@@ -12,7 +12,7 @@
   
 
 ### FEATURES & UX DESIGN 
-[Analysis #3: Core UX ideas](https://github.com/maudnals/babel-cards/wiki/Core-UX-ideas)    
+[Analysis #3: Core UX concepts](https://github.com/maudnals/babel-cards/wiki/Core-UX-concepts)    
 [Analysis #4: Features target](https://github.com/maudnals/babel-cards/wiki/Features-target)   
 Navigation / wireframing ?  
 Prototyping (mockups)     

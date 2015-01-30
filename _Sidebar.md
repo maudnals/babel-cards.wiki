@@ -7,7 +7,7 @@
 [Why ?](https://github.com/maudnals/babel-cards/wiki/User-research:-why-%3F)  
 [Research #1: User Research](https://github.com/maudnals/babel-cards/wiki/User-research:-interview-results)  
 [Research #2: Benchmarking](https://github.com/maudnals/babel-cards/wiki/Benchmarking)     
-[Analysis #1: Minimal Viable Product](https://github.com/maudnals/babel-cards/wiki/Minimum-Viable-Product)  
+[Analysis #1: Minimum Viable Product](https://github.com/maudnals/babel-cards/wiki/Minimum-Viable-Product)  
 [Analysis #2: Personas](https://github.com/maudnals/babel-cards/wiki/Persona)    
   
 

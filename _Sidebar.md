@@ -11,9 +11,9 @@
 [Analysis #2: Personas](https://github.com/maudnals/babel-cards/wiki/Persona)    
   
 
-### FEATURES & UX DESIGN    
-[Analysis #3: Features target](https://github.com/maudnals/babel-cards/wiki/Features-target)
-[Analysis #4: Core UX ideas](https://github.com/maudnals/babel-cards/wiki/Features-target)    
+### FEATURES & UX DESIGN 
+[Analysis #3: Core UX ideas](https://github.com/maudnals/babel-cards/wiki/Core-UX-ideas)    
+[Analysis #4: Features target](https://github.com/maudnals/babel-cards/wiki/Features-target)   
 Navigation / wireframing ?  
 Prototyping (mockups)     
   

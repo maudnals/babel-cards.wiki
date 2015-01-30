@@ -6,8 +6,8 @@
 ### USER RESEARCH  
 [Why ?](https://github.com/maudnals/babel-cards/wiki/User-research:-why-%3F)  
 [Interview results](https://github.com/maudnals/babel-cards/wiki/User-research:-interview-results)   
-[Result analysis #1: Minimal Viable Product](https://github.com/maudnals/babel-cards/wiki/User-research-&-Minimum-Viable-Product)  
-[Result analysis #2: Personas](https://github.com/maudnals/babel-cards/wiki/Persona)  
+[Analysis #1: Minimal Viable Product](https://github.com/maudnals/babel-cards/wiki/User-research-&-Minimum-Viable-Product)  
+[Analysis #2: Personas](https://github.com/maudnals/babel-cards/wiki/Persona)  
 
 ### FEATURES & UX DESIGN  
 [Benchmarking](https://github.com/maudnals/babel-cards/wiki/Benchmarking)  

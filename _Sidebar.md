@@ -5,15 +5,15 @@
 
 ### USER RESEARCH + BENCHMARKING  
 [Why ?](https://github.com/maudnals/babel-cards/wiki/User-research:-why-%3F)  
-[Research #1: User Research](https://github.com/maudnals/babel-cards/wiki/User-research:-interview-results)  
-[Research #2: Benchmarking](https://github.com/maudnals/babel-cards/wiki/Benchmarking)     
-[Analysis #1: Minimum Viable Product](https://github.com/maudnals/babel-cards/wiki/Minimum-Viable-Product)  
-[Analysis #2: Personas](https://github.com/maudnals/babel-cards/wiki/Personas)    
+[Research #1: **User Research**](https://github.com/maudnals/babel-cards/wiki/User-research:-interview-results)  
+[Research #2: **Benchmarking**](https://github.com/maudnals/babel-cards/wiki/Benchmarking)     
+[Analysis #1: **Minimum Viable Product**](https://github.com/maudnals/babel-cards/wiki/Minimum-Viable-Product)  
+[Analysis #2: **Personas**](https://github.com/maudnals/babel-cards/wiki/Personas)    
   
 
 ### FEATURES & UX DESIGN 
-[Analysis #3: Core UX concepts](https://github.com/maudnals/babel-cards/wiki/Core-UX-concepts)    
-[Analysis #4: Features target](https://github.com/maudnals/babel-cards/wiki/Features-target)   
+[Analysis #3: **Core UX concepts**](https://github.com/maudnals/babel-cards/wiki/Core-UX-concepts)    
+[Analysis #4: **Features target**](https://github.com/maudnals/babel-cards/wiki/Features-target)   
 Navigation / wireframing ?  
 Prototyping (mockups)     
   

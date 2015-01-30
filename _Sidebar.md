@@ -5,7 +5,8 @@
 
 ### USER RESEARCH  
 [Why ?](https://github.com/maudnals/babel-cards/wiki/User-research:-why-%3F)  
-[User research & MVP](https://github.com/maudnals/babel-cards/wiki/User-research-&-Minimum-Viable-Product)  
+[Results](https://github.com/maudnals/babel-cards/wiki/User-research:-direct-results)   
+[MVP](https://github.com/maudnals/babel-cards/wiki/User-research-&-Minimum-Viable-Product)  
 [Persona](https://github.com/maudnals/babel-cards/wiki/Persona)  
 
 ### FEATURES & UX DESIGN     

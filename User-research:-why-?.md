@@ -1,5 +1,5 @@
  Scratching my own itches.
-I'm workig on that because I needed that 
+I'm working on that because I needed that 
 http://gettingreal.37signals.com/ch02_Whats_Your_Problem.php  
 
 

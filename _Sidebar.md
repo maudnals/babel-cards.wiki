@@ -3,14 +3,14 @@
 [Key ideas](https://github.com/maudnals/babel-cards/wiki/Key-ideas)  
 [Brainstorming](https://github.com/maudnals/babel-cards/wiki/Brainstorming)  
 
-### USER RESEARCH  
+### USER RESEARCH + BENCHMARKING  
 [Why ?](https://github.com/maudnals/babel-cards/wiki/User-research:-why-%3F)  
 [Interview results](https://github.com/maudnals/babel-cards/wiki/User-research:-interview-results)   
 [Analysis #1: Minimal Viable Product](https://github.com/maudnals/babel-cards/wiki/User-research-&-Minimum-Viable-Product)  
 [Analysis #2: Personas](https://github.com/maudnals/babel-cards/wiki/Persona)  
-
-### FEATURES & UX DESIGN  
 [Benchmarking](https://github.com/maudnals/babel-cards/wiki/Benchmarking)  
+
+### FEATURES & UX DESIGN    
 [Features target](https://github.com/maudnals/babel-cards/wiki/Features-target)    
 Navigation / wireframing ?  
 Prototyping (mockups)     

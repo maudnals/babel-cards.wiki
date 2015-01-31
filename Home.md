@@ -1,1 +1,1 @@
-Welcome to the babel-cards wiki!
+Hey there! Here is my projet's wiki/

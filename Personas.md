@@ -1,4 +1,4 @@
-![](images/Marion_persona.png)  
+![](images/Marion_persona.PNG)  
 
 
 Links:  

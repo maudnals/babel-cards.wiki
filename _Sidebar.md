@@ -14,9 +14,8 @@
 ### FEATURES & UX DESIGN 
 [**Core UX concepts**](https://github.com/maudnals/babel-cards/wiki/Core-UX-concepts)    
 [**Features evolution**](https://github.com/maudnals/babel-cards/wiki/Features-target)   
-[**Use cases + User flows**](https://github.com/maudnals/babel-cards/wiki/Use-cases---User-flows) 
-Navigation / wireframing ?  
-Prototyping (mockups)     
+[**Use cases + User flows (navigation)**](https://github.com/maudnals/babel-cards/wiki/Use-cases---User-flows) 
+[**Wireframe**](https://github.com/maudnals/babel-cards/wiki/Wireframe)      
   
 ### TECH
 [API Level Choice](https://github.com/maudnals/babel-cards/wiki/API-Level-choice)  

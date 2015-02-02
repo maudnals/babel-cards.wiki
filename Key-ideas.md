@@ -1,5 +1,3 @@
-Why ?
-
 Key ideas :  
 
 1. Create your own flashcards  

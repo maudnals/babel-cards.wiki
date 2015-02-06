@@ -1,7 +1,7 @@
 Three years ago, I was living in Germany.
 I stayed there for one full year, but when I first arrived there, I couldn't speak German. Except the very basics, which soon became not enough.  
-  
-![](wiki/images/Anmeldung square.jpg) 
+
+<div class="center" style="width: auto; margin-left: auto; margin-right: auto;">![](wiki/images/Anmeldung square.jpg)</div>   
   
 
 So I started learning.  

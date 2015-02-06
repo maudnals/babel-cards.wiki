@@ -1,1 +1,1 @@
-u
+![](images/UX Design technique.PNG)

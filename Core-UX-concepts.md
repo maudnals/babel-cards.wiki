@@ -11,7 +11,7 @@ How ?
 A real 'cards' look'n'feel
 Navigate as with real cards (Android depth animations), select several sets for review, review in a certain mode, avoid too many review options, make the review process EASY and intuitive, (the flip hint), immersive (stays focused)
 * Make me learn  
-2 strategies : stimulate action and de-bore the learning
+2 strategies : stimulate action and de-bore the learning and challenge me
 [Delight me in surprising ways]  
 Why ?  It's about learning, and learning can be boring.
 How ?  

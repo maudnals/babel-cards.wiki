@@ -14,8 +14,8 @@
 [**Core UX concepts**](https://github.com/maudnals/babel-cards/wiki/Core-UX-concepts)    
 [**Features evolution**](https://github.com/maudnals/babel-cards/wiki/Features-evolution)  
 [**Features target**](https://github.com/maudnals/babel-cards/wiki/Features-target)
-[**Use cases + User flows (navigation)**](https://github.com/maudnals/babel-cards/wiki/Use-cases---User-flows) 
-**Wireframe** 
+[**Use cases + User flows (navigation)**](https://github.com/maudnals/babel-cards/wiki/Use-cases---User-flows)  
+**Wireframe**  
 * [Top level]     
   
 ### TECH

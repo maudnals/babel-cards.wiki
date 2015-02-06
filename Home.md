@@ -10,4 +10,4 @@ And actually, almost every person learning German that I met was doing something
 So that's what this project is about: **a mobile app that would make writing and memorizing words easy**.  
   
 ### Operating System  
-Android is the mobile OS I know best. And targeting several mobile OS is not an option yet for this project, which is mainly for fun.
+This project is mainly for fun, so targeting several mobile OS is not an option yet. So I'm focusing on the mobile OS I know best: Android. 

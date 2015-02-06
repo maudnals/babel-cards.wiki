@@ -1,3 +1,5 @@
+### What are babel cards ?  
+
 Three years ago, I was living in Germany.
 I stayed there for one full year, but when I first arrived there, I couldn't speak German. Except the very basics, which soon became not enough.  
 So I started learning.  
@@ -6,5 +8,6 @@ To do so, I was first using this [key ring memo block](http://www.muji.eu/images
 That's why I tried a couple of note taking apps, but they were not the best to review words. Then I played with some flashcard apps, but they were not designed to write down very simple data in two different languages.  
 And actually, almost every person learning German that I met was doing something similar to the notebook technique, or wishing to.    
 
-So that's what this project is about: **a mobile app that would make writing and memorizing words easy**.
-OS: Android.
+So that's what this project is about: **a mobile app that would make writing and memorizing words easy**.  
+### Operating System  
+Android.

@@ -13,7 +13,7 @@ To do so, I was first using my [key ring memo block](http://www.muji.eu/images/p
 That's why I tried a couple of note apps, but they were not the best to review words. Then I played with some flashcard apps, but they were not designed to write down very simple data in two different languages.  
 And actually, almost every person learning German that I met was doing something similar to the notebook technique, or wishing to.    
 
-So that's what this project is about: **a mobile app that would make writing and memorizing words easy**.  
+That's what Babel-cards is about.  
   
 ## Operating System  
 As this project is mainly for fun, targeting several mobile OS is not an option yet. So I'm focusing on the mobile OS I know best, Android. 

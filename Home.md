@@ -6,5 +6,5 @@ Actually, almost every person learning German that I met was doing something sim
 I had been given this [key ring memo block](http://www.muji.eu/images/products/m/4547315276301.jpg) that was coming in handy to do that - but not handy enough.  
 That's why I tried a couple of note taking apps, but they were not the best to review words. Then I played with some flashcard apps, but they were not designed to write down very simple data in two different languages.  
 
-So that's what this project is about: a mobile app that would make writing and memorizing words easy.
+So that's what this project is about: **a mobile app that would make writing and memorizing words easy**.
 OS: Android.

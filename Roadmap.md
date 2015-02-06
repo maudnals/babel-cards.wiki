@@ -9,13 +9,12 @@
 * User study based on the MVP: see http://www.dtelepathy.com/blog/design/ux-and-mvp
 * Android official app design  
 * Material design  
-* Choose main principles  
+* UX core 
 * +/- table for top-level nav choice
 * Mockups / navigation (handmade drafts/finished mockups)    
 * User testing  (MVP)  
 * Use cases (90° for nav)  
-* Apply some cognitive concepts  
-* Create : brainstorm for some creative stuff  
+* Cognitive concepts  
   
 ## Functional
 * Benchmark features flashcard apps  

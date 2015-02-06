@@ -1,5 +1,9 @@
-![](images/logo_ersatz.PNG) = _fake logo_
+_Note:_ ![](images/logo_ersatz.PNG) _= fake logo_  
+
+## Tabs
 ![](images/top_level_with_logo.PNG)  
+ 
+## View change in the review tab 
 ![](images/top_level_review.PNG)  
 
 ## Notes 

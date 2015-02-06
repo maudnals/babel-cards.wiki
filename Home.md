@@ -12,8 +12,7 @@ Everyday, I was coming across a huge amount of **new words**: in the metro, the 
   
 To do so, I was first using my [key ring memo block](http://www.muji.eu/images/products/m/4547315276301.jpg), which was coming in handy - but not handy enough.  
 That's why I tried a couple of note apps, but they were not the best to review words. Then I played with some flashcard apps, but they were not designed to write down very simple data in two different languages.  
-And actually, almost every person learning German that I met was doing something similar to the notebook technique, or wishing to.  
-But just like me, they were often held back by practical reasons, and because this process is much more time-consuming than it could be.    
+And actually, I as not alone: almost every person learning German that I met was doing something similar to the notebook technique, or wishing to. But just like me, they were often held back by practical reasons, and because this process is much more time-consuming than it could be.    
 
 That's what Babel-cards is about.  
   

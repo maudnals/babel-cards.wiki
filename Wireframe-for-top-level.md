@@ -1,1 +1,1 @@
-![](images/top_level.PNG)
+![](images/top_level_with_logo.PNG)

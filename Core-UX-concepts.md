@@ -40,6 +40,8 @@ _Some core concepts are included above._
   
 
 ## UX conclusion of the benchmark  
+## Consequences  
+* Ask the preferred language at the beginning
 ## Zoom on the today's special(s) strategy
 ## Evolved ideas  
 * Reminders : no. Because the schedule would not be perfect. Better use some accurate notifications (pertinentes) based on what has been reviewed.  

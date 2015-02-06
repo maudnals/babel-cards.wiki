@@ -1,7 +1,7 @@
 Three years ago, I was living in Germany.
 I stayed there for one full year, but when I first arrived there, I couldn't speak German. Except the very basics, which soon became not enough.  
   
-![](wiki/images/Anmeldung small.jpg) 
+![](wiki/images/Anmeldung square.jpg) 
   
 
 So I started learning.  

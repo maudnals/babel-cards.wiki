@@ -5,7 +5,7 @@ Welcome to Babel-cards wiki :)
 Babel-cards is a mobile app project for **learning vocabulary**, by making **writing and memorizing words easier**.
 
 ## A notebook story  
-Three years ago, I was living in Germany.
+Three years ago, I moved to Germany.
 I stayed there for one full year, but when I first arrived there, I couldn't speak German. Except for the very basics, which soon became not enough.  
 So I started learning.  
 Everyday, I was coming across a huge amount of **new words**: in the metro, the supermarket, when doing tandem (not the bike, but [this one](http://en.wikipedia.org/wiki/Tandem_language_learning)), or when going out with friends. As remembering all those new words right ahead was impossible, I was using the **good old "notebook technique"**: **when seeing a new word, write it down, write its translation next to it, and review it until you memorize it**.  

@@ -1,6 +1,6 @@
 Features evolution:  
 * ~~Creation of card sets only~~ Creation of card sets OR just note taking of one word.  
-2+ different types of users: one is more likely to create sets of words, the other to take quick notes.  Especially for the persona Pablo. Words can be created as single. So for creation of data, all words would be seen as sets, but for review, single words are auomatically
+2+ different types of users: one is more likely to create sets of words, the other to take quick notes.  Especially for the persona Pablo. Words can be created as single. So for creation of data, all words would be seen as sets, but for review, single words are auomatically grouped by creation date.
 * From active review to word notification  
 * From flashcards review (flipping) to gamified review  
 * From flashcards to memory mode  

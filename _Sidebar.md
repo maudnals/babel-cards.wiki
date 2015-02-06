@@ -1,5 +1,4 @@
-### CONCEPT  
-[Original idea](https://github.com/maudnals/babel-cards/wiki/Original-idea)  
+### CONCEPT   
 [Key ideas](https://github.com/maudnals/babel-cards/wiki/Key-ideas)  
 [Brainstorming](https://github.com/maudnals/babel-cards/wiki/Brainstorming)  
 

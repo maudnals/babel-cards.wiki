@@ -1,4 +1,4 @@
-#### A notebook story  
+## A notebook story  
 Three years ago, I was living in Germany.
 I stayed there for one full year, but when I first arrived there, I couldn't speak German. Except for the very basics, which soon became not enough.  
 So I started learning.  
@@ -9,5 +9,5 @@ And actually, almost every person learning German that I met was doing something
 
 So that's what this project is about: **a mobile app that would make writing and memorizing words easy**.  
   
-#### Operating System  
+## Operating System  
 As this project is mainly for fun, targeting several mobile OS is not an option yet. So I'm focusing on the mobile OS I know best, Android. 

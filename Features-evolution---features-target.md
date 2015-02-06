@@ -2,6 +2,9 @@ Features evolution:
 * ~~Creation of card sets only~~ Creation of card sets OR just note taking of one word. Especially for the persona Pablo.
 * From active review to word notification  
 * From flashcards review (flipping) to gamified review  
-* From flashcards to memory mode
+* From flashcards to memory mode  
+* Tags : not relevant. To have a topic, I’ll be in a title. So no cross-set cards review. Fine. We’ll do multi-set review.  
+* 3 tabs Déplacer l’onglet stats au mileu ? Oui car review smar possible ! Et comme ça Pablo qui est un peu challenge jettera peut-être un oeil à ses stats !
+
 
 ![](images/Features target light.PNG)

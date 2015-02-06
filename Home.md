@@ -1,6 +1,6 @@
 Welcome to Babel-cards wiki :)  
 
-## # What is it ?  
+## What is it ?  
 
 Babel-cards is a project mobile app for learning vocabulary, by making writing and memorizing words easier.
 

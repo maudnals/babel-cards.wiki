@@ -1,5 +1,4 @@
-### What are babel cards ?  
-
+Here's a small story.
 Three years ago, I was living in Germany.
 I stayed there for one full year, but when I first arrived there, I couldn't speak German. Except the very basics, which soon became not enough.  
 So I started learning.  
@@ -9,5 +8,6 @@ That's why I tried a couple of note taking apps, but they were not the best to r
 And actually, almost every person learning German that I met was doing something similar to the notebook technique, or wishing to.    
 
 So that's what this project is about: **a mobile app that would make writing and memorizing words easy**.  
+  
 ### Operating System  
-Android.
+Android is the mobile OS I know best. And targeting several mobile OS is not an option yet for this project, which is mainly for fun.

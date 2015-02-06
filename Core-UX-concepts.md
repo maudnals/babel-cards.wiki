@@ -3,7 +3,7 @@
 Importance of the why. So let's be the user.
 He wants to learn. So the idea here is to really help him/her learn on the one hand, and also to make this success even more obvious and visible (REWARD) so that he comes back.
 But also, he expects to see cards, to have landmarks about the real life dynamic. But the idea is also to give him a bit more than he expects (surprises, rewards).
- 
+Help me - challenge me - reward me
 * I want flashcards   
 The user should
 Why ?  

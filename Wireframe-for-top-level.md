@@ -10,5 +10,5 @@
 
 ## Notes  
 * ![](images/logo_ersatz.PNG) _= fake logo_  
-* if the user doesn't review his cards (see [Wireframe for review](https://github.com/maudnals/babel-cards/wiki/Wireframe-for-top-level/_edit)), and just uses the app to create cards, the stats are all about card creation. Otherwise, he won't tend to feel so [amazing](http://developer.android.com/design/get-started/principles.html#make-me-amazing). And below or upon the stats, there should be a call to start reviewing (via the smart review mode, based on stats ?).
+* The user could never review his cards, and just uses the app to create cards. In this case, the stats are all about card creation. Otherwise, he won't tend to feel so [amazing](http://developer.android.com/design/get-started/principles.html#make-me-amazing). And below or upon the stats, a call to start reviewing (via the smart review mode, based on stats ?).
 * the stats tab should not be totally empty at the beginning, even though there won't be no stats yet --> Todo.

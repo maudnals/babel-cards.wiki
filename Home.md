@@ -1,6 +1,8 @@
 Three years ago, I was living in Germany.
 I stayed there for one full year, but when I first arrived there, I couldn't speak German. Except the very basics, which soon became not enough.  
 
+<div style="text-align:center"><img src ="wiki/images/Anmeldung square.jpg" /></div>  
+
 ![](wiki/images/Anmeldung square.jpg)   
   
 

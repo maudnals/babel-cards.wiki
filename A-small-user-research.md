@@ -15,9 +15,9 @@ The hyptohesis below are ranked from 'most risky' to 'least risky'. The poll has
 
 | Hypothesis        | %True           |
 | ------------- |:-------------:|
+| When possible, I take (took) notes of the new words I come (came) across to | 94      |
 | When learning a language, actively reviewing vocabulary is or was part of my method     | 78 |
 | To review words, I like(d) to use my own material, for example a list of words that I wrote myself     | 88      |
-| When possible, I take (took) notes of the new words I come (came) across with | 94      |
 | To take notes of new words, I use(d) my phone | 53      |
 | I use(d) a mobile app to help me learn a language | 34      |  
 

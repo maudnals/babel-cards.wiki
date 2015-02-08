@@ -7,7 +7,7 @@ Yet, one can also find such statements [here and there](https://gettingreal.37si
 If you're having this problem, it's likely hundreds of thousands of others are in the same boat. There's your market. `  
   
 Not so true to me.  
-Because **having the same problem doesn't mean you'd come up with the same solution**: 6+4 make 10, but so do 5x2.  
+Because **having the same problem doesn't mean you would come up with the same solution**: 6+4 make 10, but so do 5x2.  
 
   
 Not researching what other people think, how they would fix the same problem, which exact features they need, would be a regrettable skip. Even for a small project like this one.  

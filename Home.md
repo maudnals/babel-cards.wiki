@@ -2,7 +2,7 @@ Welcome to Babel-cards wiki :)
 
 ## What is it ?  
 
-Babel-cards is a mobile app project for **learning vocabulary**: it aims at making **taking note of words and memorizing them easier**.
+Babel-cards is a mobile app project for **learning vocabulary**: it aims at **making taking note of words and memorizing them easier**.
 
 ## A notebook story  
 Three years ago, I moved to Germany.

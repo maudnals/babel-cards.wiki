@@ -1,3 +1,5 @@
+Outline benchmarking based on 4 flashcards app and 3 note apps.  
+
 #### Good things  
 #### Less good things 
 #### Differentiation 

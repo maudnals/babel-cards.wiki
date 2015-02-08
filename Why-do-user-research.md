@@ -1,5 +1,5 @@
 **"Build software for yourself"** and **"scratch your own itch"** are quite widespread ideas when it comes to developing a personal project.  
-Of course, scratching your own itch is great, beacause it's highly motivating. And it's safe to say that this is how open source was born.  
+Of course, scratching your own itch is great, beacause it's highly motivating. And it's safe to say that this is partly what open source is based on, so the profit is incredible.  
   
 Yet, one can also find such statements [here and there](https://gettingreal.37signals.com/ch02_Whats_Your_Problem.php):  
 

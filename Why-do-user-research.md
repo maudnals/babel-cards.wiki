@@ -1,5 +1,5 @@
 **"Build software for yourself"** and **"scratch your own itch"** are quite widespread ideas when it comes to developing a personal project.  
-Of course, scratching your own itch is great, beacause highly motivating. And that's the best part, which is also what open source is based on.  
+Of course, scratching your own itch is great, beacause it's highly motivating. And that's one of the pillars of the open source community.  
 One can also find such statements [here and there](https://gettingreal.37signals.com/ch02_Whats_Your_Problem.php):  
 
 `A great way to build software is to start out by solving your own problems. You'll be the target audience and you'll know what's important and what's not.      

@@ -6,8 +6,8 @@ The reason is either studies, an exchange program, or because they just settled 
 Number of participants: 17  
 Profile: see above. 10 are currently living in Germany, 7 in France.  
   
-The goal is to validate the main concept of the app. It's based on the idea of [Minimum Viable Product](http://www.dtelepathy.com/blog/design/ux-and-mvp) validation (+interesting too: [the early development steps followed by the creator of Product Hunt](http://www.fastcolabs.com/3023152/open-company/the-wisdom-of-the-20-minute-startup)).  
-  
+The goal is to validate the main concept of the app. It's based on the idea of [Minimum Viable Product](http://www.dtelepathy.com/blog/design/ux-and-mvp) validation, with an example of (+ [the early development steps followed by the creator of Product Hunt](http://www.fastcolabs.com/3023152/open-company/the-wisdom-of-the-20-minute-startup)).  
+
 **The hypothesis below are ranked, the first one being the 'most risky'.**  
   
 | Hypothesis        | %True           |

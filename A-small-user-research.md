@@ -17,7 +17,7 @@ The goal is to validate the main concept of the app. It's based on the idea of [
 | To take notes of new words, I use(d) my phone | 53      |
 | I use(d) a mobile app to help me learn a language | 34      |   
 
-_The poll has been iteratively modified, this is the last version._   
+_The poll has been iteratively modified, this is the last version (27.01.2015)._   
 
 **Analysis**:  
 * The 3 most risky hypothesis have good validation percentages, specifically the most risky one (almost 100).  

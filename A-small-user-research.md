@@ -3,14 +3,12 @@ The reason is either studies, an exchange program, or because they just settled 
 
 #### Poll  
   
-Its goal is to validate the main concept of the app. It is based on the Minimum Viable Product theory:
+Its goal is to validate the main concept of the app. It is based on the idea of Minimum Viable Product:
 * [Digital Telepathy's article about MVP](http://www.dtelepathy.com/blog/design/ux-and-mvp)  
 * [The early development steps followed by the creator of Product Hunt](http://www.fastcolabs.com/3023152/open-company/the-wisdom-of-the-20-minute-startup)   
   
 Number of participants: 17
-Profile: people who are or have been in the process of learning a language (some of them during an exchange semester, some who are settled abroad, and some who are learning from a distance)
-
-**according to MVP, the hyptohesis below are ranked from 'most risky' to 'least risky'.** The poll has been iteratively modified, this is the last version.
+**According to MVP, the hyptohesis below are ranked from 'most risky' to 'least risky'.** The poll has been iteratively modified, this is the last version.
 
 | Hypothesis        | %True           |
 | ------------- |:-------------:|

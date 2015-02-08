@@ -18,7 +18,8 @@ OK[Analysis #2: **Personas**](https://github.com/maudnals/babel-cards/wiki/Perso
 [**Features target**](https://github.com/maudnals/babel-cards/wiki/Features-target)  
 [**Use cases + User flows (navigation)**](https://github.com/maudnals/babel-cards/wiki/Use-cases---User-flows)  
 **Wireframe:** 
-* [Top level] (https://github.com/maudnals/babel-cards/wiki/Wireframe-for-top-level)    
+* [Top level](https://github.com/maudnals/babel-cards/wiki/Wireframe-for-top-level)  
+* [Wireframe evolution](https://github.com/maudnals/babel-cards/wiki/Wireframe-evolution)    
   
 ### TECH
 OK[API Level Choice](https://github.com/maudnals/babel-cards/wiki/API-Level-choice)  

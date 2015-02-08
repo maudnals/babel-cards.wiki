@@ -8,7 +8,7 @@ OK[Why ?](https://github.com/maudnals/babel-cards/wiki/Why-do-user-research)
 [Research #1: **User Research**](https://github.com/maudnals/babel-cards/wiki/User-research:-interview-results)  
 [Analysis #1: **MVP**](https://github.com/maudnals/babel-cards/wiki/Minimum-Viable-Product)   
 OK[Research #2: **Benchmarking**](https://github.com/maudnals/babel-cards/wiki/Benchmarking)     
-[Analysis #2: **Differentiation**](https://github.com/maudnals/babel-cards/wiki/Differentation) 
+[Analysis #2: **Features and differentiation**](https://github.com/maudnals/babel-cards/wiki/Features-and-Differentation) 
 OK[Analysis #3: **Personas**](https://github.com/maudnals/babel-cards/wiki/Personas)    
   
 

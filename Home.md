@@ -17,4 +17,4 @@ And actually, I was not alone: almost every person learning German that I met wa
 That's what Babel-cards is about.  
   
 ## Operating System  
-As this project is mainly for fun, targeting several mobile OS is not an option yet. So I'm focusing on the mobile OS I know best, Android. 
+As this project is mainly for fun, targeting several mobile OS is not an option yet. So I'm focusing on the mobile OS I know best, **Android**. 

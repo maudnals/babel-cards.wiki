@@ -3,12 +3,10 @@ The reason is either studies, an exchange program, or because they just settled 
 
 #### Poll  
   
-Its goal is to validate the main concept of the app. It is based on the idea of Minimum Viable Product:
-* [Digital Telepathy's article about MVP](http://www.dtelepathy.com/blog/design/ux-and-mvp)  
-* [The early development steps followed by the creator of Product Hunt](http://www.fastcolabs.com/3023152/open-company/the-wisdom-of-the-20-minute-startup)   
+Its goal is to validate the main concept of the app. It's based on [the idea of Minimum Viable Product validation](http://www.dtelepathy.com/blog/design/ux-and-mvp) (+interesting too: [the early development steps followed by the creator of Product Hunt](http://www.fastcolabs.com/3023152/open-company/the-wisdom-of-the-20-minute-startup) ).   
   
 Number of participants: 17
-**According to MVP, the hyptohesis below are ranked from 'most risky' to 'least risky'.** The poll has been iteratively modified, this is the last version.
+**The hypothesis below are ranked from 'most risky' to 'least risky'.** 
 
 | Hypothesis        | %True           |
 | ------------- |:-------------:|
@@ -16,7 +14,9 @@ Number of participants: 17
 | When learning a language, actively reviewing vocabulary is or was part of my method     | 78 |
 | To review words, I like(d) to use my own material, for example a list of words that I wrote myself     | 88      |
 | To take notes of new words, I use(d) my phone | 53      |
-| I use(d) a mobile app to help me learn a language | 34      |  
+| I use(d) a mobile app to help me learn a language | 34      |   
+
+_The poll has been iteratively modified, this is the last version._ 
 
 Interpretation here. 
 

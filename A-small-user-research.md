@@ -20,12 +20,9 @@ The goal is to validate the main concept of the app. It's based on the idea of [
 _The poll has been iteratively modified, this is the last version (27.01.2015)._   
 
 **Analysis**:  
-* The 3 most risky hypothesis have good validation percentages, specifically the most risky one (almost 100).  
-The custom cards aspect (hypothesis #3) is also validated, which means that this should be a priority feature. Importing ready-made sets of cards is really secondary.  
+* The 3 most risky assumptions have good validation percentages, specifically the **most risky** one (almost 100).  
+The **custom cards** aspect (hypothesis #3) is also validated, which means that this should be a priority feature. Importing ready-made sets of cards is really secondary.  
 * A half of the participants spontaneously use their phones to take notes of new words: it's OK, but it also means that note taking features should really be as **easy and fast** as possible - and at least as easy as pen and paper.  
 * Using an app to learn a language is not a specifically widespread technique: it looks like people tend to use more classical techniques. Shuld be taken into account, but doesn't question the need.  
 
-**On the whole, the main concept in validated, but the critical point is about usability: the app should be as easy to use as the classical pen and paper.**
-
-#### Individual interviews  
-One person  
+**On the whole, the main concept in validated, but there's a critical point on usability: the app should be as easy to use as the classical pen and paper.**

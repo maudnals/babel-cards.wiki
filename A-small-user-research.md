@@ -17,13 +17,14 @@ The goal is to validate the main concept of the app. It's based on the idea of [
 | To take notes of new words, I use(d) my phone | 53      |
 | I use(d) a mobile app to help me learn a language | 34      |   
 
-_The poll has been iteratively modified, this is the last version._ 
+_The poll has been iteratively modified, this is the last version._   
 
-*Analysis*:  
-* The 3 most risky hypothesis have good validation percentages, specifically he most risky one.  
+* Analysis *:  
+* The 3 most risky hypothesis have good validation percentages, specifically he most risky one. The custom aspect (hypothesis #3) is also validated, which means that importing ready-made sets of cards should not be a priority feature.  
 * A half of the participants spontaneously use their phones to take notes of new words: it's OK, but it also means that note taking features should really be as easy and fast as possible - and at least as easy as pen and paper.  
-*   
+* Using an app to learn a language is not a specifically widespread technique: it looks like people tend to use more classical techniques.  
 
+On the whole, the main concept in validated, and the replace properly pen and paper
 
 #### Individual interviews  
 One person  

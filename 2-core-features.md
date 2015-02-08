@@ -1,4 +1,5 @@
 Babel Cards is focused on 2 core features:  
+    
   
 
 #### **1. Easily create your own cards**  

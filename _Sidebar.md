@@ -4,7 +4,7 @@ OK[Home](https://github.com/maudnals/babel-cards/wiki)
 OK[The 2 core features](https://github.com/maudnals/babel-cards/wiki/2-core-features)    
 
 ### USER RESEARCH + BENCHMARKING  
-[Why ?](https://github.com/maudnals/babel-cards/wiki/Why-do-user-research)  
+OK[Why ?](https://github.com/maudnals/babel-cards/wiki/Why-do-user-research)  
 [Research #1: **User Research**](https://github.com/maudnals/babel-cards/wiki/User-research:-interview-results)  
 [Research #2: **Benchmarking**](https://github.com/maudnals/babel-cards/wiki/Benchmarking)     
 [Analysis #1: **MVP**](https://github.com/maudnals/babel-cards/wiki/Minimum-Viable-Product)  

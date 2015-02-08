@@ -8,6 +8,8 @@
    
 Share them ?  Library of contents ?
 
+--> we will pick default options ( 
+
 
 Hints: ... no, because Not like flashcards with a lot f info, here is just a word
 Hashtags: n we d the heavy lifting for them

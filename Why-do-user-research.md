@@ -8,6 +8,6 @@ If you're having this problem, it's likely hundreds of thousands of others are i
   
 Not so true to me.  
 Because **having the same problem doesn't mean you'd come up with the same solution**: 6+4 make 10, but so do 5x2.  
-Not researching what other people think, how they would fix the same problem, which exact features they need, wuld be a regrettable skip.  
-First because yess it's a chance to make a solution useful for more people.  
-But also, because it's a way to design way more **creatively**. I think **user research shouldn't be limited to company projects**: even for personal ones, they are simply a way to get great ideas from other people's attitude. Kind of thinking out of the box, by getting out of the building. 
+Not researching what other people think, how they would fix the same problem, which exact features they need, would be a regrettable skip.  
+First, because it's a chance to make a solution useful for more people.  
+But also, because it's a way to design way more **creatively**. I think **user research shouldn't be limited to company projects**: even for personal ones and when you don't have marketing goals in mind, they are simply a way to get and develop great ideas. Kind of thinking out of the box, by getting out of the building. 

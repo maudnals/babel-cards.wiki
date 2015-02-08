@@ -1,10 +1,11 @@
 ### Modeling
-
-Mindmaps : [Text2Mindmap](https://www.text2mindmap.com/)  
+[Text2Mindmap](https://www.text2mindmap.com/) for mindmaps 
 
 ### Wireframing 
-[Mockflow](http://app.mockflow.com/)
-
+[Mockflow](http://app.mockflow.com/) for high-fi wireframing  
+[Paletton](http://www/paletton.com/) for color picking  
+ 
 ### Developing 
-
-Eclipse IDE Juno 4.2.0. Tested tried Android Studio but switch to Eclipse due to performance problems, despite workarounds.
+Eclipse IDE Juno 4.2.0.  
+NB: tested tried Android Studio, but switch to Eclipse due to performance problems despite workarounds.  
+[Android official doc](http://developer.android.com/index.html) for documentation

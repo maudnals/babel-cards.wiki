@@ -5,7 +5,7 @@
 [Brainstorming](https://github.com/maudnals/babel-cards/wiki/Brainstorming)  
 
 ### USER RESEARCH + BENCHMARKING  
-[Why ?](https://github.com/maudnals/babel-cards/wiki/User-research:-why-%3F)  
+[Why ?](https://github.com/maudnals/babel-cards/wiki/Why-do-user-research)  
 [Research #1: **User Research**](https://github.com/maudnals/babel-cards/wiki/User-research:-interview-results)  
 [Research #2: **Benchmarking**](https://github.com/maudnals/babel-cards/wiki/Benchmarking)     
 [Analysis #1: **Minimum Viable Product**](https://github.com/maudnals/babel-cards/wiki/Minimum-Viable-Product)  

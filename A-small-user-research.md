@@ -1,7 +1,7 @@
 Just like the app, this interview of potential users targets people who are **currently learning a language at an intermediate to intense pace**, no matter the level.  
 The reason is either studies, an exchange program, or because they just settled abroad. For this reason, they are mostly <30 y/o.  
 
-#### Poll  
+#### Poll results  
 
 Number of participants: 17  
 Profile: see above. 10 are currently living in Germany, 7 in France.  
@@ -19,7 +19,8 @@ The goal is to validate the main concept of the app. It's based on the idea of [
 
 _The poll has been iteratively modified, this is the last version (27.01.2015)._   
 
-**Analysis**:  
+#### Analysis  
+  
 * The 3 most risky assumptions have good validation percentages, specifically the **most risky** one (almost 100).  
 The **custom cards** aspect (hypothesis #3) is also validated, which means that this should be a priority feature. Importing ready-made sets of cards is really secondary.  
 * A half of the participants spontaneously use their phones to take notes of new words: it's OK, but it also means that note taking features should really be as **easy and fast** as possible - and at least as easy as pen and paper.  

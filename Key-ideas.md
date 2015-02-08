@@ -1,8 +1,8 @@
 Key ideas :  
 
-1. Create your own flashcards  
-YOU master how you learn, and what to learn. Create only what you need. 
-Add your own words, the ones you learned on the street, on a TV advert, or during a tandem session. Context makes learning.
+1. Create your own cards  
+YOU master how you learn, and what to learn. Create or import only what you need. 
+Add your own words, the ones you learned yourself and are the ones you are more likely to need. Context makes learning.
 2. Review them 
 
 http://en.wikipedia.org/wiki/Situated_learning

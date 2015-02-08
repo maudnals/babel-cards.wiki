@@ -12,7 +12,7 @@ The goal is to validate the main concept of the app. It's based on the idea of [
 | Hypothesis        | %True           |
 | ------------- |:-------------:|
 | When possible, I take (took) notes of the new words I come (came) across to | 94      |
-| When learning a language, actively reviewing vocabulary is or was part of my method     | 78 |
+| When learning a language, actively reviewing vocabulary is (was) part of my method     | 78 |
 | To review words, I like(d) to use my own material, for example a list of words that I wrote myself     | 88      |
 | To take notes of new words, I use(d) my phone | 53      |
 | I use(d) a mobile app to help me learn a language | 34      |   

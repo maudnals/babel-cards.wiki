@@ -5,7 +5,7 @@ Outline benchmarking based on 4 flashcards app and 3 note apps.
 * immersive mode when reviewing cards 
 * note creation shortcut right from the top navigation level (this is from a note app)  
 * hint on each card  
-* stats diagram af the end of a review round + link to the next round 
+* stats diagram af the end of a review round + link to the next round + overall results when several rounds
 
 #### ---
 * adverts in the reviewing screen (disturbing)

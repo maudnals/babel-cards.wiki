@@ -6,6 +6,6 @@ If you're having this problem, it's likely hundreds of thousands of others are i
 Not so true to me.  
 Because **having the same problem doesn't mean you'd come up with the same solution**: 6+4 make 10, but so do 5*2.  
 Researching what other people think, how they would fix the same problem, which exact features they need, can not be skipped. First, because it's more chances to make a solution useful for more people.  
-But also, I think user research shouldn't be limited to company projects: even for personal ones, they are simply a way to get great ideas from other people, and to design more creatively and openly. Thinking out of the box by getting out of the building. 
+But also, because it's a way to design more creatively and openly. I think user research shouldn't be limited to company projects: even for personal ones, they are simply a way to get great ideas from other people. Thinking out of the box, by getting out of the building. 
 
 On the other hand, I sure agree that if you're building yourself a solution to a problem of your own, your motivation is probably going be very high. And that's the great part, which is also what open source is based on.

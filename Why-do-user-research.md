@@ -1,5 +1,7 @@
-"Build software for yourself" and "scratch your own itches" are quite widespread ideas when it comes to developing a personal project. One can find such statements: 
+"Build software for yourself" and "scratch your own itches" are quite widespread ideas when it comes to developing a personal project. One can find such statements:  
+
 `If you're having this problem, it's likely hundreds of thousands of others are in the same boat. There's your market.`  
+  
 I don't personally agree  . What I agree with, is that if the idea comes from a frustration you had, your motivation is probably gonna be very high.
 So say, you have a small problem: how to make 9 with only 3s?
 3*3 works

@@ -5,11 +5,11 @@ Outline benchmarking based on 4 flashcards app and 3 note apps.
 * immersive mode when reviewing cards 
 * note creation shortcut right from the top navigation level (this is from a note app)  
 * hint on each card  
-* stats diagram af the end of a review round + "next round" 
+* stats diagram af the end of a review round + link to the next round 
 
 #### ---
 * adverts in the reviewing screen (disturbing)
-* (too) many options before starting to review cards  
+* (too) many options to set before starting to review cards  
 * (too) many steps to reach the card creation level or the review level  
 * slow turn-around animatio for the card    
 * reviewing screen containing a lot of info that is not necessarily useful during the review 

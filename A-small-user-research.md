@@ -1,4 +1,5 @@
-Just like the app, this user study targets people who are **currently learning a language at an intermediate to intense pace**, no matter the level. The reason is either studies, an exchange program, or because they just settled abroad. For this reason, they are mostly <30 y/o.  
+Just like the app, this user study targets people who are **currently learning a language at an intermediate to intense pace**, no matter the level.  
+The reason is either studies, an exchange program, or because they just settled abroad. For this reason, they are mostly <30 y/o.  
 
 #### Poll  
   

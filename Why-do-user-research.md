@@ -4,7 +4,7 @@
 If you're having this problem, it's likely hundreds of thousands of others are in the same boat. There's your market. ` 
   
 Not so true to me.  
-Because **having the same problem doesn't mean you'd come up with the same solution**: 6+4 make 10, but so do 5*2.  
+Because **having the same problem doesn't mean you'd come up with the same solution**: 6+4 make 10, but so do 5x2.  
 **Researching** what other people think, how they would fix the same problem, which exact features they need, can not be skipped.  
 First, because it's more chances to make a solution **useful for more people**.  
 But also, because it's a way to design way more **creatively**. I think user research shouldn't be limited to company projects: even for personal ones, they are simply a way to get great ideas. Thinking out of the box, by getting out of the building. 

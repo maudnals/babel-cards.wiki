@@ -5,11 +5,10 @@ OK[The 2 core features](https://github.com/maudnals/babel-cards/wiki/2-core-feat
 
 ### USER RESEARCH + BENCHMARKING  
 OK[Why ?](https://github.com/maudnals/babel-cards/wiki/Why-do-user-research)  
-[Research #1: **A small user research**](https://github.com/maudnals/babel-cards/wiki/A-small-user-research)  
-[Analysis #1: **MVP**](https://github.com/maudnals/babel-cards/wiki/Minimum-Viable-Product)   
+[Research #1: **A small user research**](https://github.com/maudnals/babel-cards/wiki/A-small-user-research)    
 OK[Research #2: **Benchmarking**](https://github.com/maudnals/babel-cards/wiki/Benchmarking)     
-[Analysis #2: **Features and differentiation**](https://github.com/maudnals/babel-cards/wiki/Features-and-Differentation) 
-OK[Analysis #3: **Personas**](https://github.com/maudnals/babel-cards/wiki/Personas)    
+[Analysis #1: **Features and differentiation**](https://github.com/maudnals/babel-cards/wiki/Features-and-Differentation) 
+OK[Analysis #2: **Personas**](https://github.com/maudnals/babel-cards/wiki/Personas)    
   
 
 ### FEATURES & UX DESIGN 

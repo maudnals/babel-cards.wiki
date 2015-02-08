@@ -1,8 +1,8 @@
-Welcome to Babel-cards wiki :)  
+Welcome to Babel Cards wiki :)  
 
 ## What is it ?  
 
-Babel-cards is a mobile app project for **vocabulary learning**: it aims at **making taking note of words and memorizing them easier**.
+Babel Cards is a mobile app project for **vocabulary learning**: it aims at **making taking note of words and memorizing them easier**.
 
 ## A notebook story  
 Three years ago, I moved to Germany.
@@ -14,7 +14,7 @@ To do so, I was first using my [key ring memo block](http://www.muji.eu/images/p
 That's why I tried a couple of note apps, but they were not the best to **review words**. Then I played with some flashcard apps, but they were not designed to **write down very simple data in two different languages**.  
 And actually, I was not alone: almost every person learning German that I met was doing something similar to the notebook technique, or wishing to. But just like me, they were often held back by practical reasons, and because this process is **much more time-consuming than it could be**.    
 
-That's what Babel-cards is about.  
+That's what Babel Cards is about.  
   
 ## Operating System  
 As this project is mainly for fun, targeting several mobile OS is not an option yet. So I'm focusing on the mobile OS I know best, **Android**. 

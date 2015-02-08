@@ -1,5 +1,4 @@
-Small 
-17
+This is a small user study 
 People who are currently learning a language (no matter the level).  
 
 #### Poll  
@@ -10,7 +9,7 @@ Inspired from:
 See also growth hacking concepts.  
   
 Number of part-takers: 17
-Profile: young people who are or have been in the process of learning a language (some of them during an exchange semester, some who are settled abroad, and some who are learning from a distance)
+Profile: people who are or have been in the process of learning a language (some of them during an exchange semester, some who are settled abroad, and some who are learning from a distance)
 
 The hyptohesis below are ranked from 'most risky' to 'least risky'. The poll has been iteratively modified, but here is the last version.
 

@@ -1,6 +1,12 @@
-Here are
+Small 
 17
-People who are currently learning a language (no matter the level).
+People who are currently learning a language (no matter the level).  
+
+Individual interviews  
+
+Poll  
+Number of part-takers: 17
+Profile: young people who are or have been in the process of learning a language (some of them during an exchange semester, some who are settled abroad, and some who are learning from a distance)
 
 | Hypothesis        | %True           |
 | ------------- |:-------------:|

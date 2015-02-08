@@ -1,8 +1,9 @@
-This is a small poll, used to validate the main concept of the app.  
-It's based on the idea of [Minimum Viable Product](http://www.dtelepathy.com/blog/design/ux-and-mvp) validation, illustrated by [the early development steps followed by the creator of Product Hunt](http://www.fastcolabs.com/3023152/open-company/the-wisdom-of-the-20-minute-startup).  
+The purpose of tthis research is :  
+* to **validate** the main concept of the app, based on the idea of [Minimum Viable Product](http://www.dtelepathy.com/blog/design/ux-and-mvp) (illustrated by [the early development steps followed by the creator of Product Hunt](http://www.fastcolabs.com/3023152/open-company/the-wisdom-of-the-20-minute-startup))  
+* to help designing **personas**.  
   
-  
-Just like the app, this poll for potential users targets people who are **currently learning a language at an intermediate to intense pace**, no matter the level.  
+This study is mainly based a small **poll for potential users**.  
+Just like the app, it targets people who are **currently learning a language at an intermediate to intense pace**, no matter the level.  
 The reason is either studies, an exchange program, or because they just settled abroad. For this reason, they are mostly <30 y/o.      
 
 #### Poll results  

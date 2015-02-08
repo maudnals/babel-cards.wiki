@@ -5,4 +5,10 @@
 * From flashcards to memory mode  
 * Tags : not relevant. To have a topic, I’ll be in a title. So no cross-set cards review. Fine. We’ll do multi-set review.  
 * 3 tabs Déplacer l’onglet stats au mileu ? Oui car review smar possible ! Et comme ça Pablo qui est un peu challenge jettera peut-être un oeil à ses stats ! So users like Marion will need to scroll once more to get to rview, but users lik Pablo are more likely to see the stats and get challenged.  
-~~Share them (tandem)~~~
+   
+Share them ?  Library of contents ?
+
+
+Hints: ... no, because Not like flashcards with a lot f info, here is just a word
+Hashtags: n we d the heavy lifting for them
+Qick create like in google keep note

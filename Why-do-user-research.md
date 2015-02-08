@@ -3,9 +3,9 @@
 `A great way to build software is to start out by solving your own problems. You'll be the target audience and you'll know what's important and what's not.      
 If you're having this problem, it's likely hundreds of thousands of others are in the same boat. There's your market. ` 
   
-**Not so true to me.  
-Because having the same problem doesn't mean you'd come up with the same solution**: 6+4 make 10, but so do 5*2.  
-So researching what other people think, how they would fix the same problem, which features they are really in need for, can not be skipped. If a project is for fun you won't necessarily think about the market, but
-mainly o give you great idea 
+Not so true to me.  
+Because **having the same problem doesn't mean you'd come up with the same solution**: 6+4 make 10, but so do 5*2.  
+Researching what other people think, how they would fix the same problem, which exact features they need, can not be skipped. First, because it's more chances to make a solution useful for more people.  
+But also, I think user research shouldn't be limited to company project: even for personal ones, they are a way to get great ideas from other people. Thinking out of the box by getting out of the building. 
 
-What I agree with, is that if you're building yourself a solution to a problem of your own, your motivation is probably going be very high, and that's the great part - that's also what open source based on.
+On the other hand, I sure agree that if you're building yourself a solution to a problem of your own, your motivation is probably going be very high. And that's the great part, which is also what open source is based on.

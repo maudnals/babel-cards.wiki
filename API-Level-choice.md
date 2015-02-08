@@ -1,6 +1,6 @@
 ## One demanding core feature : creating cards
    
-**Spell-checking and correction are critical for te app to be used.** (See [what is critical about it](https://github.com/maudnals/babel-cards/wiki/Key-ideas))  
+**Spell-checking and correction are critical for te app to be used** (see [what is critical about it](https://github.com/maudnals/babel-cards/wiki/Key-ideas)).  
 
 We want:    
 * Spell-checking in the language(s) that the user is learning -> need for 3rd party dictionaries  

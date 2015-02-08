@@ -9,7 +9,7 @@
 [Research #1: **User Research**](https://github.com/maudnals/babel-cards/wiki/User-research:-interview-results)  
 [Research #2: **Benchmarking**](https://github.com/maudnals/babel-cards/wiki/Benchmarking)     
 [Analysis #1: **Minimum Viable Product**](https://github.com/maudnals/babel-cards/wiki/Minimum-Viable-Product)  
-[Analysis #2: **Personas**](https://github.com/maudnals/babel-cards/wiki/Personas)    
+OK[Analysis #2: **Personas**](https://github.com/maudnals/babel-cards/wiki/Personas)    
   
 
 ### FEATURES & UX DESIGN 
@@ -21,7 +21,7 @@
 * [Top level] (https://github.com/maudnals/babel-cards/wiki/Wireframe-for-top-level)    
   
 ### TECH
-[API Level Choice](https://github.com/maudnals/babel-cards/wiki/API-Level-choice)  
+OK[API Level Choice](https://github.com/maudnals/babel-cards/wiki/API-Level-choice)  
 [Development practices](https://github.com/maudnals/babel-cards/wiki/Dev-practices)  
 [My How-tos](https://github.com/maudnals/babel-cards/wiki/How-Tos)  
 

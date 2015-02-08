@@ -2,7 +2,8 @@ This is a small user study
 People who are currently learning a language (no matter the level).  
 
 #### Poll  
-
+  
+Its goal is to validate the main concept of the app - based on the Minimum Viable Product
 Inspired from:
 * [Digital Telepathy's article about MVP](http://www.dtelepathy.com/blog/design/ux-and-mvp)  
 * [The early development steps followed by the creator of Product Hunt](http://www.fastcolabs.com/3023152/open-company/the-wisdom-of-the-20-minute-startup) 
@@ -11,7 +12,7 @@ See also growth hacking concepts.
 Number of part-takers: 17
 Profile: people who are or have been in the process of learning a language (some of them during an exchange semester, some who are settled abroad, and some who are learning from a distance)
 
-The hyptohesis below are ranked from 'most risky' to 'least risky'. The poll has been iteratively modified, but here is the last version.
+**The hyptohesis below are ranked from 'most risky' to 'least risky'.** The poll has been iteratively modified, this is the last version.
 
 | Hypothesis        | %True           |
 | ------------- |:-------------:|

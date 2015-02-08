@@ -1,4 +1,4 @@
-Key ideas :  
+Babel-cards is focused on 2 core features:  
 
 **1. Create your own cards quickly**
   

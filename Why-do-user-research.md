@@ -2,7 +2,9 @@
 
 `If you're having this problem, it's likely hundreds of thousands of others are in the same boat. There's your market.`  
   
-I don't fully agree  . What I agree with, is that if the idea comes from a frustration you had, your motivation is probably gonna be very high.
+I don't fully agree, because **having the same problem doesn't mean you'd come up with the same solution**. 6+4 make 10, but so do 5*2.  
+
+What I agree with, is that if the idea comes from a frustration you had, your motivation is probably gonna be very high.
 
 So say, you have a small problem: how to make 9 with only 3s?
 3*3 works

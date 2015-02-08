@@ -11,7 +11,7 @@ Outline benchmarking based on 4 flashcards app and 3 note apps.
 * adverts in the reviewing screen (disturbing)
 * (too) many options to set before starting to review cards  
 * (too) many steps to reach the card creation level or the review level  
-* slow turn-around animatio for the card    
+* slow turn-around animation for the card    
 * reviewing screen containing a lot of info that is not necessarily useful during the review 
 * 'type the answer' mode
 

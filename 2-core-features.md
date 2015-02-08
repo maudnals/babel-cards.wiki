@@ -8,5 +8,5 @@ Importing ready-made sets is an option too, but it isn't a core feature.
 #### **2. Review them efficiently**  
   
 [Memorizing is repeating](http://www.lingholic.com/memory-tip-6-repeat-repeat-and-review/). You should be able to review words as simply as it gets.  
-Efficiency can be improved directly (optimized review mode) or indirectly (making you review more by making the process less tedious, e.g. with gamified review & easter eggs).
+Efficiency can be improved directly, with an optimized review method, or indirectly, by making you review more, e.g. through gamified review & easter eggs.
 Efficiency should also be measured (review statistics).  

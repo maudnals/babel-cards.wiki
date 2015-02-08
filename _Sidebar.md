@@ -1,7 +1,7 @@
 OK[Home](https://github.com/maudnals/babel-cards/wiki) 
 
 ### CONCEPT   
-[Key ideas](https://github.com/maudnals/babel-cards/wiki/Key-ideas)  
+[The 2 core features](https://github.com/maudnals/babel-cards/wiki/2-core-features)  
 [Brainstorming](https://github.com/maudnals/babel-cards/wiki/Brainstorming)  
 
 ### USER RESEARCH + BENCHMARKING  

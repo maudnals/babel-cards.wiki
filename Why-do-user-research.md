@@ -12,5 +12,5 @@ Because **having the same problem doesn't mean you would come up with the same s
   
 Not researching what other people think, how they would fix the same problem, which exact features they need, would be a regrettable skip. Even for a small project like this one.  
 First, because it's a chance to make the app useful for more people.  
-But also, because it enables to design way more **creatively**. User research is essential for business, and I think **it shouldn't be limited to company projects**.It's simply a way to get and develop great ideas, through **other people's point of view**.  
+But also, because it enables to design way more **creatively**. User research is essential for business, and I think **it shouldn't be limited to company projects**. Truly it's simply a way to get and develop great ideas, through **other people's point of view**.  
 Like a thorough brainstorming, it's priceless: thinking out of the box, by getting out of the building. 

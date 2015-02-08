@@ -1,11 +1,11 @@
-Babel-cards is focused on 2 core features:  
+Babel Cards is focused on 2 core features:  
 
-**1. Easily create your own cards**
-YOU master how you learn, and what to learn. Create or import only what you need. 
-Add your own words, the ones you learned yourself and are the ones you are more likely to need. Context makes learning.  
+**1. Easily create your own cards**  
+Words are way easier to memorize when you heard/learned them in a real-life situation: [context makes learning](http://en.wikipedia.org/wiki/Situated_learning). The idea is that the app would help you create custom vocabulary cards, and you master the whole content.
+Not to mention that the words you came across in real-life situations are the ones you're likely to need the most. Importing ready-made sets is an option too, but it isn't a core feature.  
 
 **2. Review them efficiently**
-Proper design for word reviewing
+Proper design for word reviewing. Challenging, wth an indication
 
-http://en.wikipedia.org/wiki/Situated_learning
+
 

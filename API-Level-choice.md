@@ -2,7 +2,7 @@
    
 **Spell-checking and correction are critical for te app to be used** (see [what is critical about it](https://github.com/maudnals/babel-cards/wiki/Key-ideas)).  
 
-We want:    
+Needed features:    
 * Spell-checking in the language(s) that the user is learning -> need for 3rd party dictionaries  
 * Easy correction.  
   

@@ -5,7 +5,7 @@
 ### Developing 
 * IDE: Eclipse Juno 4.2.0.  
 NB: tested tried Android Studio, but switch to Eclipse due to performance problems despite workarounds.  
-* [Android developer & design official website](http://developer.android.com/index.html) for documentation  
+* [Android's official website for development & design](http://developer.android.com/index.html) for documentation  
 
 ### Other
-[Text2Mindmap](https://www.text2mindmap.com/) for mindmaps 
+* [Text2Mindmap](https://www.text2mindmap.com/) for mindmaps 

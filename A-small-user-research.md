@@ -7,7 +7,7 @@ Number of participants: 17
 Profile: see above. 10 are currently living in Germany, 7 in France.  
   
 The goal is to validate the main concept of the app. It's based on the idea of [Minimum Viable Product](http://www.dtelepathy.com/blog/design/ux-and-mvp) validation (+interesting too: [the early development steps followed by the creator of Product Hunt](http://www.fastcolabs.com/3023152/open-company/the-wisdom-of-the-20-minute-startup)).  
-**The hypothesis below are ranked from 'most risky' to 'least risky'.** 
+**The hypothesis below are ranked, the first one being the 'most risky'.** 
 
 | Hypothesis        | %True           |
 | ------------- |:-------------:|
@@ -19,7 +19,11 @@ The goal is to validate the main concept of the app. It's based on the idea of [
 
 _The poll has been iteratively modified, this is the last version._ 
 
-Interpretation here. 
+*Analysis*:  
+* The 3 most risky hypothesis have good validation percentages, specifically he most risky one.  
+* A half of the participants spontaneously use their phones to take notes of new words: it's OK, but it also means that note taking features should really be as easy and fast as possible - and at least as easy as pen and paper.  
+*   
 
 
 #### Individual interviews  
+One person  

@@ -7,9 +7,8 @@ The process of card creation should be:
 * Fast - faster than paper/pen  
 * Reliable - no mistakes in those custom cards   
 
-Importance of the why. So let's be the user.
-He wants to learn. So the idea here is to really help him/her learn on the one hand, and also to make this success even more obvious and visible (REWARD) so that he comes back.
-But also, he expects to see cards, to have landmarks about the real life dynamic. But the idea is also to give him a bit more than he expects (surprises, rewards).
+Importance of the why. 
+
 Help me - challenge me - reward me
 * I want flashcards   
 A real 'cards' look'n'feel
@@ -57,18 +56,21 @@ _Some core concepts are included above._
 easy (simple/fast)
 "choose for me"
 handy 
-very quick access to main features
+very quick access to main features  
+ask for the preferred language at the beginning*  
+review: as intuitive as possible
 2. Challenge me
 challenging (stats)
 engaging
 + rewarding the user should feel that he's doing well while creating his cards (comforting process)  
-* Reward me  
+* Reward me: stats after it  
 [Make me amazing]   
 A cool progress bar, give some 'hints' (the flip hint), accurate stats
 3. Engage me De-bore it  
 Features set of the day
 customizable  
-fun 
+fun  
+(surprises, rewards) 
 3. Make it clean
 clean look
 organized

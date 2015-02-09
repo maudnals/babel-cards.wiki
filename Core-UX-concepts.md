@@ -1,7 +1,5 @@
 ## Core UX goals  
-* I want flashcards   
-A real 'cards' look'n'feel
-Navigate as with real cards (Android depth animations), select several sets for review, review in a certain mode, avoid too many review options, make the review process EASY and intuitive, (the flip hint), immersive (stays focused)
+review in a certain mode, avoid too many review options, make the review process EASY and intuitive, (the flip hint)
 * Make me learn  
 
 [Delight me in surprising ways]  
@@ -53,7 +51,7 @@ Features set of the day
 customizable  
 fun  
 (surprises, rewards) 
-4. Help me
+4. Back me up
 available
 reliable: spell checking  
 Offline mode (otherwise very frustrating)

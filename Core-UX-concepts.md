@@ -1,9 +1,5 @@
 ## Core UX goals  
-review in a certain mode, avoid too many review options, make the review process EASY and intuitive, (the flip hint)
-* Make me learn  
 
-[Delight me in surprising ways]  
-Quote or of the day/Expression/today's special(s) (/ funny expression / cultural fact)(2 upsides : make todayness matter and give a cultural/more exciting and concrete perspective), (the flip hint), notifications=f(timeOfTheYear, reviewFrequency
 
 ## Best practices (UX/Design)  
 _Some core concepts are included above._
@@ -30,7 +26,8 @@ Simplicity matters.
 
 1. Make it simple & fast 
 easy (simple/fast)
-"choose for me"
+"choose for me"  
+avoid too many review options
 handy 
 very quick access to main features  
 ask for the preferred language at the beginning*  
@@ -45,22 +42,29 @@ engaging
 * Reward me: stats after it  
 [Make me amazing]   
 A cool progress bar
-give some 'hints' (the flip hint), accurate stats
+give some 'hints' (the flip hint), 
+accurate stats
 3. Engage me De-bore it 
 Provide the user with a couple of sets at the beginning : do the work for him. 
 Features set of the day
 customizable  
 fun  
-(surprises, rewards) 
+(surprises, rewards)  
+[Delight me in surprising ways]  
+Quote or of the day/Expression/today's special(s) (/ funny expression / cultural fact)(2 upsides : make todayness matter and give a cultural/more exciting and concrete perspective)
+notifications.
+Notification=f(timeOfTheYear, reviewFrequency) 
 4. Back me up
 available
 reliable: spell checking  
 Offline mode (otherwise very frustrating)
+give some 'hints' (the flip hint), 
 helpful
 3. Make it clean
 clean look
 organized
-5. Make it efficient
+5. Make it efficient  
+He or she wants o learn. Optimize review pace.
 Immersive review mode 
 Optimize and say it
-6. Free ? 
+6. Free ?   

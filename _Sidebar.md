@@ -15,7 +15,7 @@ OK[Analysis #2: **Personas**](https://github.com/maudnals/babel-cards/wiki/Perso
 [**Core UX concepts**](https://github.com/maudnals/babel-cards/wiki/Core-UX-concepts)    
 [**Features evolution**](https://github.com/maudnals/babel-cards/wiki/Features-evolution)  
 [**Features target**](https://github.com/maudnals/babel-cards/wiki/Features-target)  
-[**Use cases + User flows + app structure**](https://github.com/maudnals/babel-cards/wiki/Use-cases---User-flows)  
+[**Use cases, flows, structure**](https://github.com/maudnals/babel-cards/wiki/Use-cases,-flows,-structure)  
 **Wireframe:** 
 * [Top level](https://github.com/maudnals/babel-cards/wiki/Wireframe-for-top-level)      
   

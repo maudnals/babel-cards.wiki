@@ -3,19 +3,9 @@
 A real 'cards' look'n'feel
 Navigate as with real cards (Android depth animations), select several sets for review, review in a certain mode, avoid too many review options, make the review process EASY and intuitive, (the flip hint), immersive (stays focused)
 * Make me learn  
-2 strategies : stimulate action and de-bore the learning and challenge me
+
 [Delight me in surprising ways]  
-Why ?  It's about learning, and learning can be boring.
-How ?  
-Provide the user with a couple of sets at the beginning : do the work for him.  
-Make the creating process easy.
-Quote or of the day/Expression/today's special(s) (/ quote of the day / funny expression / cultural fact)(2 upsides : make todayness matter and give a cultural/more exciting and concrete perspective), (the flip hint), notifications=f(timeOfTheYear, reviewFrequency)
-Those are presents aka surprises  
-immersive (stays focused) 
-
-## Critical points 
-
-* Offline mode (otherwise very frustrating)
+Quote or of the day/Expression/today's special(s) (/ funny expression / cultural fact)(2 upsides : make todayness matter and give a cultural/more exciting and concrete perspective), (the flip hint), notifications=f(timeOfTheYear, reviewFrequency
 
 ## Best practices (UX/Design)  
 _Some core concepts are included above._
@@ -26,8 +16,6 @@ _Some core concepts are included above._
   
 
 ## UX conclusion of the benchmark & mvp   
-## Consequences  
-* Ask the preferred language at the beginning
 ## Zoom on the today's special(s) strategy
 ## Evolved ideas  
 * Reminders : no. Because the schedule would not be perfect. Better use some accurate notifications (pertinentes) based on what has been reviewed.  
@@ -59,14 +47,16 @@ engaging
 * Reward me: stats after it  
 [Make me amazing]   
 A cool progress bar, give some 'hints' (the flip hint), accurate stats
-3. Engage me De-bore it  
+3. Engage me De-bore it 
+Provide the user with a couple of sets at the beginning : do the work for him. 
 Features set of the day
 customizable  
 fun  
 (surprises, rewards) 
 4. Help me
 available
-reliable: spell checking
+reliable: spell checking  
+Offline mode (otherwise very frustrating)
 helpful
 3. Make it clean
 clean look

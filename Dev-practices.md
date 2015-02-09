@@ -15,5 +15,9 @@ Standard formatting for the commit messages:
 * **Body:** optional, answers the question 'How has the code been changed ?', i.e. provides details about the implementation.  
 * **Footer:** optional, provides a reference to the related user story.  
   
-## Android UI best practices  
-http://www.rapidvaluesolutions.com/tech_blog/best-practices-for-android-user-interface/
+## Best UI practices  
+* [Best dev practices for Android layout](http://www.rapidvaluesolutions.com/tech_blog/best-practices-for-android-user-interface/)  
+* [Accessibility](http://developer.android.com/training/accessibility/index.html)  
+* [Backward compatibility](http://developer.android.com/training/backward-compatible-ui/index.html)  
+* [Immersive screen mode](http://developer.android.com/training/system-ui/immersive.html)
+* [Designing for muliple screens](http://developer.android.com/training/multiscreen/index.html)

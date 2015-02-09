@@ -5,7 +5,7 @@ The purpose of this research is :
 This research is mainly the form of a small **poll for potential users**.  
 Just like the app, it targets people who are **currently learning a language at an intermediate to intense pace**, no matter the level. The reason is either studies, an exchange program, or because they just settled abroad. For this reason, they are mostly <30 y/o.      
 
-#### Poll results  
+## Poll results  
 
 Number of participants: 17  
 Profile: see above. 10 are currently living in Germany, 7 in France.  
@@ -22,7 +22,7 @@ Profile: see above. 10 are currently living in Germany, 7 in France.
 
 _The poll has been iteratively modified, this is the last version (27.01.2015)._   
 
-#### Analysis  
+## Analysis  
   
 * The 3 most risky assumptions have good validation percentages, specifically the **most risky** one (almost 100).  
 The **custom cards** aspect (hypothesis #3) is also validated, which means that this should be a priority feature. Importing ready-made sets of cards is really secondary.  

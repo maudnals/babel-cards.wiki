@@ -1,15 +1,4 @@
 ## Core UX goals  
-
-## Core features & core criteria  
-
-The process of card creation should be:  
-* Effortless - easier than paper/pen, because no need to check the spelling via an external resource    
-* Fast - faster than paper/pen  
-* Reliable - no mistakes in those custom cards   
-
-Importance of the why. 
-
-Help me - challenge me - reward me
 * I want flashcards   
 A real 'cards' look'n'feel
 Navigate as with real cards (Android depth animations), select several sets for review, review in a certain mode, avoid too many review options, make the review process EASY and intuitive, (the flip hint), immersive (stays focused)
@@ -58,6 +47,10 @@ easy (simple/fast)
 handy 
 very quick access to main features  
 ask for the preferred language at the beginning*  
+The process of card creation should be:  
+* Effortless - easier than paper/pen, because no need to check the spelling via an external resource    
+* Fast - faster than paper/pen  
+* Reliable - no mistakes in those custom cards   
 review: as intuitive as possible
 2. Challenge me
 challenging (stats)
@@ -71,13 +64,13 @@ Features set of the day
 customizable  
 fun  
 (surprises, rewards) 
-3. Make it clean
-clean look
-organized
-4. Make it reliable
+4. Help me
 available
 reliable: spell checking
 helpful
+3. Make it clean
+clean look
+organized
 5. Make it efficient
 Immersive review mode 
 Optimize and say it

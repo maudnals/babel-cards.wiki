@@ -13,7 +13,8 @@ _Some core concepts are included above._
 * Responsive
   
 
-## UX conclusion of the benchmark & mvp   
+## UX conclusion of the benchmark & mvp    
+Simplicity matters. 
 ## Zoom on the today's special(s) strategy
 ## Evolved ideas  
 * Reminders : no. Because the schedule would not be perfect. Better use some accurate notifications (pertinentes) based on what has been reviewed.  
@@ -34,9 +35,8 @@ handy
 very quick access to main features  
 ask for the preferred language at the beginning*  
 The process of card creation should be:  
-* Effortless - easier than paper/pen, because no need to check the spelling via an external resource    
-* Fast - faster than paper/pen  
-* Reliable - no mistakes in those custom cards   
+Effortless - easier than paper/pen, because no need to check the spelling via an external resource    
+Fast - faster than paper/pen     
 review: as intuitive as possible
 2. Challenge me
 challenging (stats)
@@ -44,7 +44,8 @@ engaging
 + rewarding the user should feel that he's doing well while creating his cards (comforting process)  
 * Reward me: stats after it  
 [Make me amazing]   
-A cool progress bar, give some 'hints' (the flip hint), accurate stats
+A cool progress bar
+give some 'hints' (the flip hint), accurate stats
 3. Engage me De-bore it 
 Provide the user with a couple of sets at the beginning : do the work for him. 
 Features set of the day

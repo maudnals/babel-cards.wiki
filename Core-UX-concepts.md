@@ -6,7 +6,9 @@ _Some core concepts are included above._
 * Simple and reduced options [Show me what I need, when i need it]  
 * Talk directly to the user  
 * Something always happens when the user takes action  
-* Responsive
+* Responsive  
+
+http://developer.android.com/design/get-started/principles.html
   
 
 ## UX conclusion of the benchmark & mvp    

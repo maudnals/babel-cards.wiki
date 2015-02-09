@@ -21,7 +21,7 @@ OK[Analysis #2: **Personas**](https://github.com/maudnals/babel-cards/wiki/Perso
   
 ### TECH
 OK[API Level Choice](https://github.com/maudnals/babel-cards/wiki/API-Level-choice)  
-[Development practices](https://github.com/maudnals/babel-cards/wiki/Dev-practices)  
+OK[Development practices](https://github.com/maudnals/babel-cards/wiki/Dev-practices)  
 [My how-tos](https://github.com/maudnals/babel-cards/wiki/How-Tos)  
 
 ### MISCELLANEOUS

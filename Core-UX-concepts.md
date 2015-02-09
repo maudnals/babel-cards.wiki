@@ -1,42 +1,10 @@
 ## Core UX goals  
-
-
-## Best practices (UX/Design)  
-_Some core concepts are included above._
-* Simple and reduced options [Show me what I need, when i need it]  
-* Talk directly to the user  
-* Something always happens when the user takes action  
-* Responsive  
-
-http://developer.android.com/design/get-started/principles.html
-  
-
-## UX conclusion of the benchmark & mvp    
-Simplicity matters + Make important things fast 
-Sprinkle encouragement
-Decide for me but let me have the final say
-Only show what I need when I need it
-Keep it brief
-Let me make it mine
-Get to know me
-## Zoom on the today's special(s) strategy
-## Evolved ideas  
-* Reminders : no. Because the schedule would not be perfect. Better use some accurate notifications (pertinentes) based on what has been reviewed.  
-* Images : would make the creation process too heavy, that's not what we want.  
-* Hints : Same. Replaced by : the flip hint.  
-* Pinwall : Not needed and does not refer to real flashcards nor makes the look'n'feel necessarily better.
-## Notes 
-
-* Color says a lot (cultural aspects to take into account)  
-* It's alive ! (Text 2 Mindmap : moving chart, like it's adjusting itself in the most comfortable position)  
-* Previsible = pre + visible  
-* Importance of the WHY  
-
 1. Make it simple & fast 
 easy (simple/fast)
 "choose for me"  
 avoid too many review options
 handy 
+Simple and reduced options [Show me what I need, when i need it] 
 very quick access to main features  
 ask for the preferred language at the beginning*  
 The process of card creation should be:  
@@ -75,4 +43,34 @@ organized
 He or she wants o learn. Optimize review pace.
 Immersive review mode 
 Optimize and say it
-6. Free ?   
+6. Free ?
++ general best practices: 
+* Talk directly to the user  
+* Something always happens when the user takes action  
+* Responsive  
+
+http://developer.android.com/design/get-started/principles.html
+  
+
+## UX conclusion of the benchmark & mvp    
+Simplicity matters + Make important things fast 
+Sprinkle encouragement
+Decide for me but let me have the final say
+Only show what I need when I need it
+Keep it brief
+Let me make it mine
+Get to know me
+## Zoom on the today's special(s) strategy
+## Evolved ideas  
+* Reminders : no. Because the schedule would not be perfect. Better use some accurate notifications (pertinentes) based on what has been reviewed.  
+* Images : would make the creation process too heavy, that's not what we want.  
+* Hints : Same. Replaced by : the flip hint.  
+
+## Notes 
+
+* Color says a lot (cultural aspects to take into account)  
+* It's alive ! (Text 2 Mindmap : moving chart, like it's adjusting itself in the most comfortable position)  
+* Previsible = pre + visible  
+* Importance of the WHY  
+
+   

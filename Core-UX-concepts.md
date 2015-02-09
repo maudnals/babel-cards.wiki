@@ -12,7 +12,13 @@ http://developer.android.com/design/get-started/principles.html
   
 
 ## UX conclusion of the benchmark & mvp    
-Simplicity matters. 
+Simplicity matters + Make important things fast 
+Sprinkle encouragement
+Decide for me but let me have the final say
+Only show what I need when I need it
+Keep it brief
+Let me make it mine
+Get to know me
 ## Zoom on the today's special(s) strategy
 ## Evolved ideas  
 * Reminders : no. Because the schedule would not be perfect. Better use some accurate notifications (pertinentes) based on what has been reviewed.  

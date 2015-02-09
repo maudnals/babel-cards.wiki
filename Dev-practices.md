@@ -1,4 +1,4 @@
-## Clean commit  
+#### Clean commit  
 
 Adapted from [this DevoXX France conference (2014)](https://www.parleys.com/play/535a2846e4b03397a8eee892/chapter0/about)  
   
@@ -13,4 +13,7 @@ Standard formatting for the commit messages:
 * **Scope:** code field that is involved. Scopes should be listed befoehand and evolve with the app.  
 * **Subject:** answers the question 'Why has the code been changed ?' = 'What new things have been brought to the app, e.g. on the user's point of view ?'
 * **Body:** optional, answers the question 'How has the code been changed ?', i.e. provides details about the implementation.  
-* **Footer:** optional, provides a reference to the related user story.
+* **Footer:** optional, provides a reference to the related user story.  
+  
+#### Android UI best practices  
+http://www.rapidvaluesolutions.com/tech_blog/best-practices-for-android-user-interface/

@@ -64,13 +64,4 @@ Get to know me
 ## Evolved ideas  
 * Reminders : no. Because the schedule would not be perfect. Better use some accurate notifications (pertinentes) based on what has been reviewed.  
 * Images : would make the creation process too heavy, that's not what we want.  
-* Hints : Same. Replaced by : the flip hint.  
-
-## Notes 
-
-* Color says a lot (cultural aspects to take into account)  
-* It's alive ! (Text 2 Mindmap : moving chart, like it's adjusting itself in the most comfortable position)  
-* Previsible = pre + visible  
-* Importance of the WHY  
-
-   
+* Hints : Same. Replaced by : the flip hint.   

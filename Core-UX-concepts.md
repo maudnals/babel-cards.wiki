@@ -2,10 +2,9 @@
 
 Classical ones: consistency (single cards should be small, sets bigger. But same appearance.), make me amazing (* the stats tab should not be totally empty at the beginning, even though there won't be no stats yet. Same goes for cards), Talk directly to the user, Something always happens when the user takes action, Sprinkle encouragement
 Keep it brief
-Let me make it mine
 Get to know me   
 Responsive 
-+  
++ other classical ones: responsiveness 
 The user research, the personas, the benchmark and the best design practices enabled to shape the main UX concepts, and how to implement them.
 
 ----
@@ -16,7 +15,7 @@ Features : from benchmark + persnas (core features) + UX general detail)
   
 
 1. Make it fast, make it easy
-2. Challenge me  
+2. Challenge me - but smoothly !  
 3. Make me amazing/Engage me  
 4. Back me up (available, helpful: from the personas)  
 5. Help me improve 
@@ -28,7 +27,7 @@ UX to UI
 | UX idea        | UI Consequence           |
 | ------------- |-------------|
 | Make it fast, make it easy | Minimum number of steps to take one of the 2 core actions, Create and Review (swipe twice + tap once) -> available from the top level, in the main screen for create. (one may be in a hurry situation when taking a note) = _"Make important things fast"_       |
-| Challenge me     | 78 |
+| Challenge me - but smoothly !     | 78 |
 
 
 

@@ -10,7 +10,7 @@ Get to know me
   
 1. Make it fast, make it easy  
   
-* Very quick access to the 2 core features, especially card creation (one may be in a hurry situation when taking a note)  
+* **Very quick access to the 2 core features**, especially card creation (one may be in a hurry situation when taking a note)  
 = _"Make important things fast"_  
 * Display very few review options to focus on the most useful ones (eg: for the language to display the card in, make it random by default select random, because it's the most efficient when reviewing cards). Make other options (like a timer) available, but via the overflow menu and not on the main screen. Its means making an relevant enough default setting, and watching the user preferences to set the default to it.  
 = _"Decide for me but let me have the final say"_ , "_Show me what I need, when I need it_"    

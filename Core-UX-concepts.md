@@ -15,18 +15,20 @@ Get to know me
 = _"Get to know me"_, = _"Do the heavy lifting for me"_  
   
 2. Challenge me  
-
-
-challenging (accurate stats)
-+ rewarding the user should feel that he's doing well while creating his cards (comforting process)  
-Reward me: stats after it  
-[Make me amazing]   
-A cool progress bar
-give some 'hints' (the flip hint), 
+  
+* Statistics screen, on a top navigation level  
+* Special progress bar during cards review (-> wireframes)
+* Challenging notifications - but at a frequency lower than his real review pace  
+ 
 3. Engage me De-bore it 
 Provide the user with a couple of sets at the beginning : do the work for him. 
 Features set of the day
 customizable  
++ rewarding the user should feel that he's doing well while creating his cards (comforting process)  
+Reward me: stats after it  
+[Make me amazing]   
+A cool progress bar
+give some 'hints' (the flip hint),  
 fun  
 (surprises, rewards)  
 [Delight me in surprising ways]  

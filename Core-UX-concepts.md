@@ -17,6 +17,11 @@ Features : from benchmark + persnas (core features) + UX general detail)
 
 1. Make it fast, make it easy
 2. Challenge me  
+3. Make me amazing/Engage me  
+4. Back me up (available, helpful: from the personas)  
+5. Help me improve 
+6. Let me make it mine  
+7. Make it clean/organizable 
  
 UX to UI
 
@@ -60,17 +65,15 @@ Quote or of the day/Expression/today's special(s) (/ funny expression / cultural
 notifications.
 Notification=f(timeOfTheYear, reviewFrequency) 
 4. Back me up
-available
 reliable: spell checking  
 Offline mode (otherwise very frustrating)
 give some 'hints' (the flip hint), 
-helpful
 3. Make it clean
 clean look
 organized
 immersive
 5. Make it efficient  
-He or she wants o learn. Optimize review pace.
+Optimize review pace.
 Immersive review mode 
 Optimize and say it
 6. Free ?

@@ -9,8 +9,7 @@ Responsive
 The user research, the personas, the benchmark and the best design practices enabled to shape the main UX concepts, and how to implement them. 
 
 ----
-Features : from benchmark + personas (core features + FEATURES SECONDAIRES A REPRENRE + mockups + CAHIER) + UX general detail)   
-* Reminders : no. Because the schedule would not be perfect. Better use some accurate notifications (pertinentes) based on what has been reviewed.  
+Features : from benchmark + personas (core features + FEATURES SECONDAIRES A REPRENRE + mockups + CAHIER) + UX general detail)     
 * Images : would make the creation process too heavy, that's not what we want.  
 Exampe of the hint as a balance btw ux and features
   
@@ -28,9 +27,9 @@ UX to features
 | UX idea        | Feature Consequence           |
 | ------------- |-------------|
 | Make it fast & easy | Make card creation effortless: via spellcheck and default language settings (ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages) = _"Get to know me", "Do the heavy lifting for me"_ |
-| Challenge me - but smoothly !     | Statistics screen. Challenging notifications - but at a frequency lower than his real review pace  |
+| Challenge me - but smoothly !     | Statistics screen. Challenging notifications - but at a frequency lower than his real review pace. Reminders : no. Because the schedule would not be perfect. Better use some accurate notifications (pertinentes) based on what has been reviewed.  |
 | Make me amazing/Engage me |  |
-| Back me up     | hints ('the flip hint') | 
+| Back me up     | hints ('the flip hint'), spellcheck | 
 | Help me improve|  Notifications. Optimize review pace. |
 | (Let me) Make it mine     |  | 
 | Make it clean/sortable     |  | 
@@ -40,8 +39,8 @@ UX to UI
 | UX idea        | UI Consequence           |
 | ------------- |-------------|
 | Make it fast & easy | Minimum number of steps to take one of the 2 core actions, Create and Review (swipe twice + tap once) -> available from the top level, in the main screen for create. (one may be in a hurry situation when taking a note) = _"Make important things fast"_. Display only few review options to focus on the most useful ones (eg: for the language to display the card in, make it random by default select random, because it's the most efficient when reviewing cards). Make other options (like a timer) available, but via the overflow menu and not on the main screen. Its means making an relevant enough default setting, and watching the user preferences to set the default to it. = _"Decide for me but let me have the final say"_ , "_Show me what I need, when I need it_". Review tab: as a list (+ easily readable) + radio buttons (to avoid 3 play buttons)        |
-| Challenge me - but smoothly !     | Statistics screen should be on a top navigation level>. Special progress bar during cards review (-> wireframes) |
-| Make me amazing/Engage me | Sprinkle encouragement on the progress bar. Circle spinner: from Timely, Evernote. |
+| Challenge me - but smoothly !     | Statistics screen should be on a top navigation level>. Special progress bar during cards review (-> wireframes). notify. |
+| Make me amazing/Engage me | Sprinkle encouragement on the progress bar. Circle spinner: from Timely, Evernote. Notify; rEWARD ME WITH stats after it  |
 | Back me up     |  | 
 | Help me improve|  Immersive review mode. Say it's optimized.|
 | (Let me) Make it mine     |  | 
@@ -62,13 +61,12 @@ Provide the user with a couple of sets at the beginning : do the work for him.
 Features set of the day
 customizable  
 + rewarding the user should feel that he's doing well while creating his cards (comforting process)  
-Reward me: stats after it  
+Reward me:  
 [Make me amazing]   
-A cool progress bar
 give some 'hints' (the flip hint),  
 fun  
 (surprises, rewards)  
-[Delight me in surprising ways]  
+[Delight me in SURPRISE ways]  
 Quote or of the day/Expression/today's special(s) (/ funny expression / cultural fact)(2 upsides : make todayness matter and give a cultural/more exciting and concrete perspective)
 notifications.
 Notification=f(timeOfTheYear, reviewFrequency) 
@@ -76,12 +74,6 @@ Notification=f(timeOfTheYear, reviewFrequency)
 reliable: spell checking  
 Offline mode (otherwise very frustrating)
 give some 'hints' (the flip hint), 
-3. Make it clean
-clean look
-organized
-immersive
 6. Free ?
-
-
-  
+ 
 ## Zoom on the today's special(s) strategy   

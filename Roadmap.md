@@ -1,11 +1,11 @@
 ## Material
-* BIOS access ?  
+* BIOS access for genymotion  
 * Install driver for real-device debugging // OK 
   
 ## Design/UX
 * Benchmark UX flashcard/well-designed apps // OK 
 * History aspects of flashcards // OK
-* User study based on the MVP: see http://www.dtelepathy.com/blog/design/ux-and-mvp // OK
+* User study based on the MVP http://www.dtelepathy.com/blog/design/ux-and-mvp // OK
 * Android official app design // OK  
 * Material design // OK 
 * UX core // OK
@@ -15,23 +15,17 @@
 * +User testing        
   
 ## Functional
-* Benchmark features flashcard apps  
+* Benchmark // OK 
 * Multi variable to measre the review pace + level // OK  
-* History aspects of flashcards
-* Features map + target (core/medium/advanced)  
-* Choose API level    
+* Features map + target (core/medium/advanced) // OK      
   
-## Tech
-* Tutorials : 1st app + intermediate tutorials + targeted ones    
-* Read about best practices: git, clean commit (parleys)  
-* Language DB ?          
-* Dev  
-* Tech watch  
+## Tech  
+* ~~Language DB ?~~  
+* API level // OK        
 
 ## Organization   
-* Evaluate features + separate them in batches (same difficulty)   
-* Evaluate tasks + separate them in batches (same difficulty)  
-Evaluation 1 3 5 7 9. 1 sprint = 7 days (FIXED), difficulty < 10    
+* Features target // OK 
+* Task batches (1 3 5 7 9) // OK    
 
 ## Doc  
 * To Git // OK

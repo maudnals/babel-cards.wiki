@@ -12,7 +12,7 @@ The user research, the personas, the benchmark and the best design practices ena
 Features : from benchmark + personas (core features + FEATURES SECONDAIRES A REPRENRE + mockups + CAHIER) + UX general detail)   
 * Reminders : no. Because the schedule would not be perfect. Better use some accurate notifications (pertinentes) based on what has been reviewed.  
 * Images : would make the creation process too heavy, that's not what we want.  
-* Hints : Same. Replaced by : the flip hint.
+Exampe of the hint as a balance btw ux and features
   
 
 1. Make it fast & easy
@@ -30,7 +30,7 @@ UX to features
 | Make it fast & easy | Make card creation effortless: via spellcheck and default language settings (ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages) = _"Get to know me", "Do the heavy lifting for me"_ |
 | Challenge me - but smoothly !     | Statistics screen. Challenging notifications - but at a frequency lower than his real review pace  |
 | Make me amazing/Engage me |  |
-| Back me up     |  | 
+| Back me up     | hints ('the flip hint') | 
 | Help me improve|  Notifications. Optimize review pace. |
 | (Let me) Make it mine     |  | 
 | Make it clean/sortable     |  | 

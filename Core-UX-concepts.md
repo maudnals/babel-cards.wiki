@@ -39,15 +39,19 @@ UX to UI
 
 | UX idea        | UI Consequence           |
 | ------------- |-------------|
-| Make it fast & easy | Minimum number of steps to take one of the 2 core actions, Create and Review (swipe twice + tap once) -> available from the top level, in the main screen for create. (one may be in a hurry situation when taking a note) = _"Make important things fast"_. Display only few review options to focus on the most useful ones (eg: for the language to display the card in, make it random by default select random, because it's the most efficient when reviewing cards). Make other options (like a timer) available, but via the overflow menu and not on the main screen. Its means making an relevant enough default setting, and watching the user preferences to set the default to it. = _"Decide for me but let me have the final say"_ , "_Show me what I need, when I need it_"       |
+| Make it fast & easy | Minimum number of steps to take one of the 2 core actions, Create and Review (swipe twice + tap once) -> available from the top level, in the main screen for create. (one may be in a hurry situation when taking a note) = _"Make important things fast"_. Display only few review options to focus on the most useful ones (eg: for the language to display the card in, make it random by default select random, because it's the most efficient when reviewing cards). Make other options (like a timer) available, but via the overflow menu and not on the main screen. Its means making an relevant enough default setting, and watching the user preferences to set the default to it. = _"Decide for me but let me have the final say"_ , "_Show me what I need, when I need it_". Review tab: as a list (+ easily readable) + radio buttons (to avoid 3 play buttons)        |
 | Challenge me - but smoothly !     | Statistics screen should be on a top navigation level>. Special progress bar during cards review (-> wireframes) |
-| Make me amazing/Engage me | Sprinkle encouragement on the progress bar |
+| Make me amazing/Engage me | Sprinkle encouragement on the progress bar. Circle spinner: from Timely, Evernote. |
 | Back me up     |  | 
 | Help me improve|  Immersive review mode. Say it's optimized.|
 | (Let me) Make it mine     |  | 
 | Make it clean/sortable     |  |  
 
-
+Note : 
+* 2 tabs: sets and stats  
+* 3 tabs: sets and review and stats  
+* 3 tabs, new order: sets - stats - review  
+ 
 
 
 
@@ -80,12 +84,4 @@ immersive
 
 
   
-## Zoom on the today's special(s) strategy
- 
-
-UI consequences
-* 2 tabs: sets and stats  
-* 3 tabs: sets and review and stats  
-* 3 tabs, new order: sets - stats - review  
-* Review tab: as a list (+ easily readable) + radio buttons (to avoid 3 play buttons)  
-* Circle spinner: from Timely, Evernote   
+## Zoom on the today's special(s) strategy   

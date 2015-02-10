@@ -1,5 +1,5 @@
 ## Core UX goals  
-The user research, the personas, the benchmark and the best design practices enabled to shape the main UX concepts, and how to implement them. 
+The user research, the personas, the benchmark and the best design practices enabled to shape the main UX concepts, and how to implement them.  
 1. Make it fast, make it easy 
 Very quick access to the 2 core features, especially card creation (one may be in a hurry situation when taking a note)  
 = "Make important things fast"

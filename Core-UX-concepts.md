@@ -27,7 +27,12 @@ UX to features
 | UX idea        | Feature Consequence           |
 | ------------- |-------------|
 | Make it fast, make it easy | Make card creation effortless: via spellcheck and default language settings (ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages) = _"Get to know me", "Do the heavy lifting for me"_ |
-| Challenge me - but smoothly !     | Statistics screen | 
+| Challenge me - but smoothly !     | Statistics screen |
+| Make me amazing/Engage me |  |
+| Back me up     |  | 
+| Help me improve|  |
+| Let me make it mine     |  | 
+| Make it clean/sortable     |  | 
  
 UX to UI
 

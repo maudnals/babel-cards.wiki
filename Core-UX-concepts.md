@@ -7,13 +7,13 @@ Let me make it mine
 Get to know me  
 UX to UI
 
-| UX idea        | Consequence           |
+| UX idea        | UI Consequence           |
 | ------------- |-------------|
-| Make it fast, make it easy | 94      |
+| Make it fast, make it easy | Minimum number of steps to take one of the 2 core actions, Create and Review (swipe twice + tap once) -> available from the top level, in the main screen for create      |
 | Challenge me     | 78 |
 
 
-* minimum number of steps to take one of the 2 core actions, Create and Review (swipe twice + tap once) -> available from the top level, in the main screen for create
+
 * The user could never review his cards, and use the app only to create cards. In this case, the stats are all about card creation. Otherwise, he won't tend to feel so [amazing](http://developer.android.com/design/get-started/principles.html#make-me-amazing). And below or upon the stats, a call to start reviewing (via the smart review mode, based on stats ?).
 * the stats tab should not be totally empty at the beginning, even though there won't be no stats yet --> Todo.  
 * single cards should be small, sets bigger. But same appearance.  

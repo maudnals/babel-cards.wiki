@@ -1,15 +1,15 @@
 ## Core UX goals  
 The user research, the personas, the benchmark and the best design practices enabled to shape the main UX concepts, and how to implement them.  
-1. Make it fast, make it easy 
-Very quick access to the 2 core features, especially card creation (one may be in a hurry situation when taking a note)  
-= "Make important things fast"
-Display very few review options to focus on the most useful ones (eg: for the language to display the card in, select random auomatically, because it's the most efficient). Make the other ones available, but via the overflow menu and not on the main screen.
+1. Make it fast, make it easy  
+* Very quick access to the 2 core features, especially card creation (one may be in a hurry situation when taking a note)  
+= "Make important things fast"  
+* Display very few review options to focus on the most useful ones (eg: for the language to display the card in, select random auomatically, because it's the most efficient). Make the other ones available, but via the overflow menu and not on the main screen.
 Decide for me but let me have the final say -> 
 Make an accurate default setting for them, and watch the user preferences
 Simple and reduced options [Show me what I need, when i need it]  
-ask for the preferred language at the beginning*  
-Spellcheck during card creation, to make it effortless (no need to check the spelling via an external resource)       
-review: as intuitive as possible
+* ask for the preferred language at the beginning = Get to know me  
+* Spellcheck during card creation, to make it effortless (no need to check the spelling via an external resource)       
+review: as intuitive as possible  
 2. Challenge me
 challenging (accurate stats)
 + rewarding the user should feel that he's doing well while creating his cards (comforting process)  

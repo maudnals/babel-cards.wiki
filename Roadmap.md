@@ -1,23 +1,22 @@
 ## Material
 * BIOS access ?  
-* Install driver for real-device debugging --> OK ! :) 
+* Install driver for real-device debugging // OK 
   
 ## Design/UX
-* Benchmark UX flashcard/well-designed apps  
-* History aspects of flashcards
-* Read articles + UX watch  
-* User study based on the MVP: see http://www.dtelepathy.com/blog/design/ux-and-mvp
-* Android official app design  
-* Material design  
-* UX core 
-* +/- table for top-level nav choice
-* Mockups / navigation (handmade drafts/finished mockups)    
-* User testing  (MVP)  
-* Use cases (90° for nav)  
-* Cognitive concepts  
+* Benchmark UX flashcard/well-designed apps // OK 
+* History aspects of flashcards // OK
+* User study based on the MVP: see http://www.dtelepathy.com/blog/design/ux-and-mvp // OK
+* Android official app design // OK  
+* Material design // OK 
+* UX core // OK
+* +/- table for top-level nav choice //OK  
+* Use cases (90° for nav) // OK
+* Wireframing [WIP]   
+* +User testing        
   
 ## Functional
 * Benchmark features flashcard apps  
+* Multi variable to measre the review pace + level // OK  
 * History aspects of flashcards
 * Features map + target (core/medium/advanced)  
 * Choose API level    
@@ -35,12 +34,4 @@
 Evaluation 1 3 5 7 9. 1 sprint = 7 days (FIXED), difficulty < 10    
 
 ## Doc  
-* Main principles  
-* Best practices  
-* Archi diagram  
-* All  
-* !!! TECH DOC !!!
-
-## Market  
-* Name brainstorming  
-* Marketing  
+* To Git // OK

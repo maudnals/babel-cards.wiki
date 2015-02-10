@@ -20,26 +20,32 @@ Features : from benchmark + persnas (core features) + UX general detail)
 4. Back me up (available, helpful: from the personas)  
 5. Help me improve 
 6. Let me make it mine  
-7. Make it clean/organizable 
+7. Make it clean/organizable  
+
+UX to features
+
+| UX idea        | Feature Consequence           |
+| ------------- |-------------|
+| Make it fast, make it easy | Make card creation effortless: via spellcheck and default language settings (ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages) = _"Get to know me", "Do the heavy lifting for me"_ |
+| Challenge me - but smoothly !     | Statistics screen | 
  
 UX to UI
 
 | UX idea        | UI Consequence           |
 | ------------- |-------------|
 | Make it fast, make it easy | Minimum number of steps to take one of the 2 core actions, Create and Review (swipe twice + tap once) -> available from the top level, in the main screen for create. (one may be in a hurry situation when taking a note) = _"Make important things fast"_. Display only few review options to focus on the most useful ones (eg: for the language to display the card in, make it random by default select random, because it's the most efficient when reviewing cards). Make other options (like a timer) available, but via the overflow menu and not on the main screen. Its means making an relevant enough default setting, and watching the user preferences to set the default to it. = _"Decide for me but let me have the final say"_ , "_Show me what I need, when I need it_"       |
-| Challenge me - but smoothly !     | 78 |
+| Challenge me - but smoothly !     | Statistics screen should be on a top navigation level | 
+
+
 
 the stats tab should not be totally empty at the beginning, even though there won't be no stats yet. Same goes for cards
-The user could never review his cards, and use the app only to create cards. In this case, the stats are all about card creation. Otherwise, he won't tend to feel so [amazing](http://developer.android.com/design/get-started/principles.html#make-me-amazing). And below or upon the stats, a call to start reviewing (via the smart review mode, based on stats ?).
-    
-  
-* Make card creation effortless: via spellcheck and default language settings (ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages) = _"Get to know me", "Do the heavy lifting for me"_  
+The user could never review his cards, and use the app only to create cards. In this case, the stats are all about card creation. Otherwise, he won't tend to feel so [amazing](http://developer.android.com/design/get-started/principles.html#make-me-amazing). And below or upon the stats, a call to start reviewing (via the smart review mode, based on stats ?).  
 
   
   
 2. Challenge me  
   
-* Statistics screen, on a top navigation level  
+* , on a top navigation level  
 * Special progress bar during cards review (-> wireframes)
 * Challenging notifications - but at a frequency lower than his real review pace  
  

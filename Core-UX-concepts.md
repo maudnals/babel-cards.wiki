@@ -1,9 +1,6 @@
 ## Core UX goals  
-The user research, the personas, the benchmark and the best design practices enabled to shape the main UX concepts, and how to implement them. ## UX conclusion of the benchmark & mvp    
-Simplicity matters + Make important things fast 
+The user research, the personas, the benchmark and the best design practices enabled to shape the main UX concepts, and how to implement them. ## UX conclusion of the benchmark & mvp     
 Sprinkle encouragement
-Decide for me but let me have the final say
-Only show what I need when I need it
 Keep it brief
 Let me make it mine
 Get to know me  
@@ -12,11 +9,14 @@ Get to know me
   
 * **Very quick access to the 2 core features**, especially card creation (one may be in a hurry situation when taking a note)  
 = _"Make important things fast"_  
-* Display very few review options to focus on the most useful ones (eg: for the language to display the card in, make it random by default select random, because it's the most efficient when reviewing cards). Make other options (like a timer) available, but via the overflow menu and not on the main screen. Its means making an relevant enough default setting, and watching the user preferences to set the default to it.  
+* Display only few review options to focus on the most useful ones (eg: for the language to display the card in, make it random by default select random, because it's the most efficient when reviewing cards). Make other options (like a timer) available, but via the overflow menu and not on the main screen. Its means making an relevant enough default setting, and watching the user preferences to set the default to it.  
 = _"Decide for me but let me have the final say"_ , "_Show me what I need, when I need it_"    
 * Make card creation effortless: via spellcheck and default language settings (ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages)  
-= _"Get to know me"_, = _"Do the heavy lifting for me"_         
-2. Challenge me
+= _"Get to know me"_, = _"Do the heavy lifting for me"_  
+  
+2. Challenge me  
+
+
 challenging (accurate stats)
 + rewarding the user should feel that he's doing well while creating his cards (comforting process)  
 Reward me: stats after it  

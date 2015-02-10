@@ -1,6 +1,15 @@
 ## Core UX goals  
-The user research, the personas, the benchmark and the best design practices enabled to shape the main UX concepts, and how to implement them.  
+The user research, the personas, the benchmark and the best design practices enabled to shape the main UX concepts, and how to implement them. ## UX conclusion of the benchmark & mvp    
+Simplicity matters + Make important things fast 
+Sprinkle encouragement
+Decide for me but let me have the final say
+Only show what I need when I need it
+Keep it brief
+Let me make it mine
+Get to know me  
+  
 1. Make it fast, make it easy  
+  
 * Very quick access to the 2 core features, especially card creation (one may be in a hurry situation when taking a note)  
 = "Make important things fast"  
 * Display very few review options to focus on the most useful ones (eg: for the language to display the card in, select random auomatically, because it's the most efficient). Make the other ones available, but via the overflow menu and not on the main screen.
@@ -48,15 +57,6 @@ Optimize and say it
 
 http://developer.android.com/design/get-started/principles.html
   
-
-## UX conclusion of the benchmark & mvp    
-Simplicity matters + Make important things fast 
-Sprinkle encouragement
-Decide for me but let me have the final say
-Only show what I need when I need it
-Keep it brief
-Let me make it mine
-Get to know me
 ## Zoom on the today's special(s) strategy
 ## Evolved ideas  
 * Reminders : no. Because the schedule would not be perfect. Better use some accurate notifications (pertinentes) based on what has been reviewed.  

@@ -8,13 +8,13 @@ Responsive
 The user research, the personas, the benchmark and the best design practices enabled to shape the main UX concepts, and how to implement them.
 
 ----
-Features : from benchmark + persnas (core features) + UX general detail)   
+Features : from benchmark + personas (core features + FEATURES SECONDAIRES A REPRENRE + mockups + CAHIER) + UX general detail)   
 * Reminders : no. Because the schedule would not be perfect. Better use some accurate notifications (pertinentes) based on what has been reviewed.  
 * Images : would make the creation process too heavy, that's not what we want.  
 * Hints : Same. Replaced by : the flip hint.
   
 
-1. Make it fast, make it easy
+1. Make it fast & easy
 2. Challenge me - but smoothly !  
 3. Make me amazing/Engage me  
 4. Back me up (available, helpful: from the personas)  
@@ -26,11 +26,11 @@ UX to features
 
 | UX idea        | Feature Consequence           |
 | ------------- |-------------|
-| Make it fast, make it easy | Make card creation effortless: via spellcheck and default language settings (ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages) = _"Get to know me", "Do the heavy lifting for me"_ |
+| Make it fast & easy | Make card creation effortless: via spellcheck and default language settings (ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages) = _"Get to know me", "Do the heavy lifting for me"_ |
 | Challenge me - but smoothly !     | Statistics screen |
 | Make me amazing/Engage me |  |
 | Back me up     |  | 
-| Help me improve|  |
+| Help me improve|  Notifications |
 | Let me make it mine     |  | 
 | Make it clean/sortable     |  | 
  
@@ -38,8 +38,15 @@ UX to UI
 
 | UX idea        | UI Consequence           |
 | ------------- |-------------|
-| Make it fast, make it easy | Minimum number of steps to take one of the 2 core actions, Create and Review (swipe twice + tap once) -> available from the top level, in the main screen for create. (one may be in a hurry situation when taking a note) = _"Make important things fast"_. Display only few review options to focus on the most useful ones (eg: for the language to display the card in, make it random by default select random, because it's the most efficient when reviewing cards). Make other options (like a timer) available, but via the overflow menu and not on the main screen. Its means making an relevant enough default setting, and watching the user preferences to set the default to it. = _"Decide for me but let me have the final say"_ , "_Show me what I need, when I need it_"       |
-| Challenge me - but smoothly !     | Statistics screen should be on a top navigation level | 
+| Make it fast & easy | Minimum number of steps to take one of the 2 core actions, Create and Review (swipe twice + tap once) -> available from the top level, in the main screen for create. (one may be in a hurry situation when taking a note) = _"Make important things fast"_. Display only few review options to focus on the most useful ones (eg: for the language to display the card in, make it random by default select random, because it's the most efficient when reviewing cards). Make other options (like a timer) available, but via the overflow menu and not on the main screen. Its means making an relevant enough default setting, and watching the user preferences to set the default to it. = _"Decide for me but let me have the final say"_ , "_Show me what I need, when I need it_"       |
+| Challenge me - but smoothly !     | Statistics screen should be on a top navigation level |
+| Make me amazing/Engage me |  |
+| Back me up     |  | 
+| Help me improve|  Notifications |
+| Let me make it mine     |  | 
+| Make it clean/sortable     |  |  
+
+Immersive review mode.
 
 
 
@@ -79,7 +86,7 @@ organized
 immersive
 5. Make it efficient  
 Optimize review pace.
-Immersive review mode 
+ 
 Optimize and say it
 6. Free ?
 + general best practices: 

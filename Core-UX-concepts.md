@@ -1,6 +1,6 @@
 ## Core UX goals
 
-Classical ones: consistency (single cards should be small, sets bigger. But same appearance.), make me amazing (* the stats tab should not be totally empty at the beginning, even though there won't be no stats yet. Same goes for cards), Talk directly to the user, Something always happens when the user takes action, Sprinkle encouragement
+Classical ones: consistency (single cards should be small, sets bigger. But same appearance.), Talk directly to the user, Something always happens when the user takes action, Sprinkle encouragement
 Keep it brief
 Get to know me   
 Responsive 
@@ -26,20 +26,16 @@ UX to UI
 
 | UX idea        | UI Consequence           |
 | ------------- |-------------|
-| Make it fast, make it easy | Minimum number of steps to take one of the 2 core actions, Create and Review (swipe twice + tap once) -> available from the top level, in the main screen for create. (one may be in a hurry situation when taking a note) = _"Make important things fast"_       |
+| Make it fast, make it easy | Minimum number of steps to take one of the 2 core actions, Create and Review (swipe twice + tap once) -> available from the top level, in the main screen for create. (one may be in a hurry situation when taking a note) = _"Make important things fast"_. * Display only few review options to focus on the most useful ones (eg: for the language to display the card in, make it random by default select random, because it's the most efficient when reviewing cards). Make other options (like a timer) available, but via the overflow menu and not on the main screen. Its means making an relevant enough default setting, and watching the user preferences to set the default to it.  
+= _"Decide for me but let me have the final say"_ , "_Show me what I need, when I need it_"       |
 | Challenge me - but smoothly !     | 78 |
 
-
-
-* The user could never review his cards, and use the app only to create cards. In this case, the stats are all about card creation. Otherwise, he won't tend to feel so [amazing](http://developer.android.com/design/get-started/principles.html#make-me-amazing). And below or upon the stats, a call to start reviewing (via the smart review mode, based on stats ?).
+the stats tab should not be totally empty at the beginning, even though there won't be no stats yet. Same goes for cards
+The user could never review his cards, and use the app only to create cards. In this case, the stats are all about card creation. Otherwise, he won't tend to feel so [amazing](http://developer.android.com/design/get-started/principles.html#make-me-amazing). And below or upon the stats, a call to start reviewing (via the smart review mode, based on stats ?).
     
   
-1. Make it fast, make it easy  
-  
-
 * Make card creation effortless: via spellcheck and default language settings (ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages) = _"Get to know me", "Do the heavy lifting for me"_  
-* Display only few review options to focus on the most useful ones (eg: for the language to display the card in, make it random by default select random, because it's the most efficient when reviewing cards). Make other options (like a timer) available, but via the overflow menu and not on the main screen. Its means making an relevant enough default setting, and watching the user preferences to set the default to it.  
-= _"Decide for me but let me have the final say"_ , "_Show me what I need, when I need it_"
+
   
   
 2. Challenge me  

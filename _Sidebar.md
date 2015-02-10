@@ -12,7 +12,7 @@ OK[Analysis #2: **Personas**](https://github.com/maudnals/babel-cards/wiki/Perso
   
 
 ### FEATURES & UX DESIGN 
-[**Core UX concepts**](https://github.com/maudnals/babel-cards/wiki/UX-guidelines)    
+[**UX guidelines**](https://github.com/maudnals/babel-cards/wiki/UX-guidelines)    
 [**Features evolution**](https://github.com/maudnals/babel-cards/wiki/Features-evolution)  
 [**Features target**](https://github.com/maudnals/babel-cards/wiki/Features-target)  
 [**Use cases, flows, structure**](https://github.com/maudnals/babel-cards/wiki/Use-cases,-flows,-structure)  

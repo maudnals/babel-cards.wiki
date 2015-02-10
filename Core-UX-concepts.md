@@ -13,10 +13,10 @@ Features : from benchmark + persnas (core features) + UX general detail)
 * Reminders : no. Because the schedule would not be perfect. Better use some accurate notifications (pertinentes) based on what has been reviewed.  
 * Images : would make the creation process too heavy, that's not what we want.  
 * Hints : Same. Replaced by : the flip hint.
----  
-
-1. Make it fast, make it easy 
   
+
+1. Make it fast, make it easy
+2. Challenge me  
  
 UX to UI
 

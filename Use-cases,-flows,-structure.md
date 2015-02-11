@@ -1,1 +1,1 @@
-![](images/navigation.PNG)  
+![](images/navigation.png)  

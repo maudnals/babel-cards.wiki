@@ -27,5 +27,5 @@ OK[Development practices](https://github.com/maudnals/babel-cards/wiki/Dev-pract
 
 ### MISCELLANEOUS
 OK[UX Workflow](https://github.com/maudnals/babel-cards/wiki/UX-Workflow)  
-[Roadmap](https://github.com/maudnals/babel-cards/wiki/Roadmap)  
+OK[Roadmap](https://github.com/maudnals/babel-cards/wiki/Roadmap)  
 OK[Tools](https://github.com/maudnals/babel-cards/wiki/Tools)

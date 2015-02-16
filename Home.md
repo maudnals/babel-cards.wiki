@@ -14,7 +14,7 @@ To do so, I was first using my [key ring memo block](http://www.muji.eu/images/p
 That's why I tried a couple of note apps, but they were not the best to **review words**. Then I played with some flashcard apps, but they were not designed to **write down very simple data in two different languages**.  
 And actually, I was not alone: almost every person learning German that I met was doing something similar to the notebook technique, or wishing to. But just like me, they were often held back by practical reasons, and because this process is **much more time-consuming than it could be**.    
 
-That's what Babel Cards is about: making learning easier and more efficient, to **communicate better**. 
+That's what Babel Cards is about: making learning easier and more efficient, with one core goal, **communicate better**. 
   
 ## Operating System  
 As this project is mainly for fun, targeting several mobile OS is not an option yet. So I'm focusing on the mobile OS I know best, **Android**. 

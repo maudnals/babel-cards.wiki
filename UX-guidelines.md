@@ -54,6 +54,9 @@ Ex: quote of the day.
 /organizable  
 
 UX to features
+| UX idea        | Consequence on features           | Consequence on UI |
+| ------------- | ------------- | ------------- | 
+
 
 | UX idea        | Feature Consequence           |
 | ------------- |-------------|

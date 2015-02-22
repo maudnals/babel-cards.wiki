@@ -31,7 +31,6 @@ E.g., for Babel Cards, being online is needed when looking for translations. Be 
 ### Custom UX guidelines
  
 nb: Features : from benchmark + personas (core features + FEATURES SECONDAIRES A REPRENRE + mockups + CAHIER) + UX general detail)     
-Exampe of the hint as a balance btw ux and features
  
 
 #### 1. Make it fast & easy  
@@ -70,36 +69,42 @@ We love surprises: knowing that we'll get something, but not exactly _what_ nor 
 <sub>Today's or this week's special(s): quotes, (funny/very typical) expressions, cultural facts. Could be related to the time of the year. E.g. Christmas-related expressions at Christmas time (if it makes sense for this language !), or small facts about national holidays. Several upsides: make todayness matter and give a wider perspective (language is more than just vocabulary).  
 Presented on the home screen or as notifications.</sub>  
   * **<sub>UI impact</sub>**  
-<sub></sub>  
+<sub>Special interactions for review mode selection & card creation.</sub>  
   
 #### 4. Back me up  
-The app should really Available, helpful: from the personas + related to the make me amazing)      
+The app should be reliable, helpful, and give a hand to the user - taht's what makes it really better than pen & paper.     
   * **<sub>Features impact</sub>**  
-<sub>Spellcheck, Give some hints (the flip hint), interface with a translation app.</sub>  
+<sub>Double spellcheck.  
+Interface with a translation app.  
+Give some hints (the 'flip hint').</sub>  
   * **<sub>UI impact</sub>**  
-<sub>Give some hints (the flip hint)</sub>  
+<sub>Reliable means available --> need to be prepared for offline mode.</sub>  
   
 #### 5. Help me improve  
 Babel Cards must help the user learn more efficiently. Requires **data collection**: see n°8.   
   * **<sub>Features impact</sub>**  
-<sub>Notifications to stimulate reviewing. Optimized review pace. Multiple review modes.</sub>  
+<sub>Notifications to stimulate reviewing.  
+Optimized review pace.  
+Multiple review modes.</sub>  
   * **<sub>UI impact</sub>**  
 <sub>Immersive review mode.</sub>  
   
 #### 6. (Let me) Make it mine  
 Requires **data collection**: see n°8.     
   * **<sub>Features impact</sub>**  
-<sub>Notifications = f(timeOfTheYear, reviewFrequency, user habits)</sub>  
+<sub>Notifications = f(timeOfTheYear, reviewFrequency, userHabits)</sub>  
   * **<sub>UI impact</sub>**  
 <sub>Custom colors.  
 Custom stats.</sub>  
   
 #### 7. Make it clean  
-Taking quick notes to create single-word cards, alongside with creating sets containing several cards, should create an 'organized mess'. Users like Marion like their sets to be organized.    
+Taking quick notes to create single-word cards, alongside with creating sets containing several cards, should result in an 'organized mess'. Users like Marion like their sets to be organized, but users like Pablo don't necessarily feel like sorting things up.    
   * **<sub>Features impact</sub>**  
-<sub>Sets should be searchable, and cards organizable in sets. Possibilitity to re-organize cards after creation e.g. to place them in different sets.</sub>  
+<sub>Sets should be searchable, and cards organizable in sets.  
+Sets should be taggable with keywords.  
+Possible to re-organize cards after creation, i.e. to place them in different sets.</sub>  
   * **<sub>UI impact</sub>**  
-<sub>UI as crisp as possible.</sub>  
+<sub>Crisp, crisp UI.</sub>  
   
 #### 8. Know me  
 B    
@@ -112,7 +117,8 @@ Notes about evolution :
 * 2 tabs: sets and stats  
 * 3 tabs: sets - review - stats  
 * 3 tabs, new order: sets - stats - review  
-So users like Marion will need to scroll once more to get to review, but users like Pablo are more likely to see their stats and get challenged.  
+So users like Marion will need to scroll once more to get to review, but users like Pablo are more likely to see their stats and get challenged.   
 
+About the hint: it's as a balance btw ux and features: not self-added, because it would make the creation process too heavy. 
 Reminders : no. Because the schedule would not be perfect.  
-Images : would make the creation process too heavy, that's not what we want.  
+Images : , that's not what we want.  

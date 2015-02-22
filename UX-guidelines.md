@@ -39,12 +39,12 @@ nb: Features : from benchmark + personas (core features + FEATURES SECONDAIRES A
 Exampe of the hint as a balance btw ux and features
   
 
-1. Make it fast & easy
-2. Challenge me - but smoothly !  
-3. Fire me up
+1. Make it fast & easy 
+2. Fire me up
+Challenge me - but smoothly ! 
 Make me amazing/Engage me. 
 Not boring, bu fun. 
-4. Surprise me.  
+4. Surprise me  
 Ex: quote of the day. 
 4. Back me up  
 (available, helpful: from the personas + related to the make me amazing)  
@@ -66,7 +66,7 @@ notifications. f(timeOfTheYear). the stats tab should not be totally empty at th
 | Back me up     | hints ('the flip hint'), spellcheck, give some 'hints' (the flip hint) | 
 | Help me improve|  Notifications. Optimize review pace. We need to know him, so ask him at the beginning, and also collect data !! |
 | (Let me) Make it mine     | Notification=f(timeOfTheYear, reviewFrequency)  | 
-| Make it clean/sortable     |  |
+| Make it clean     | Sortable cards |
 
  
 UX to UI

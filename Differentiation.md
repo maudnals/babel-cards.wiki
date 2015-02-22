@@ -9,5 +9,5 @@ Differentiating features:
 * Hints  
 * Challenges (stats)  
 * Gamified reviewing  
-* Specials (see UX guidelines)  
+* Specials (see [UX guidelines](https://github.com/maudnals/babel-cards/wiki/UX-guidelines))  
 * Immersive review mode   

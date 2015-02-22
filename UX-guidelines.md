@@ -26,6 +26,7 @@ We do like surprises: knowing that we'll get something, but no knowing exactly w
 E.g., our app should provide the user with some unexpected gifts, but maybe at a known frequency. 
 * **Responsiveness**  
 UX should be optimized for all screen sizes and densities.  
+E.g., we should provide different layouts and appropriate resources for multiple devices.  
 * **Offline mode**  
 Prepare a default behaviour for the case when the user is offline, to avoid frustration.  
 E.g., for Babel Cards, being online is needed when looking for translations. Be ready for the offline case, too.

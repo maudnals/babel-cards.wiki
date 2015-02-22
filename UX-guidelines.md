@@ -39,10 +39,14 @@ Exampe of the hint as a balance btw ux and features
 E.g., our app should provide the user with some unexpected gifts.
 
 #### 1. Make it fast & easy  
+Related to _"Do the heavy lifting for me"_ (one may be in a hurry situation when taking a note) = "Make important things fast". "Decide for me but let me have the final say" , "Show me what I need, when I need it".
   * **<sub>Features impact</sub>**  
-<sub>Make card creation effortless, via double spellcheck (word+translation) and default language settings (ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages) = _"Get to know me", "Do the heavy lifting for me"_</sub>  
+<sub>Make card creation effortless, via double spellcheck (word + translation) and default language settings (ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages). **Requires user preferences info.** </sub>  
   * **<sub>UI impact</sub>**  
-<sub>Minimum number of steps to take one of the 2 core actions, Create and Review (swipe twice + tap once) -> available from the top level. (one may be in a hurry situation when taking a note) = "Make important things fast". Display only few review options to focus on the most useful ones (eg: for the language to display the card in, make it random by default select random, because it's the most efficient when reviewing cards). Make other options (like a timer) available, but via the overflow menu and not on the main screen. It means making an relevant enough default setting, and watching the user preferences to set the default to it. = "Decide for me but let me have the final say" , "Show me what I need, when I need it". Review tab: as a list (+ easily readable) + radio buttons (to avoid 3 play buttons)</sub>  
+<sub>Minimum number of steps to take one of the 2 core actions, Create and Review (swipe twice + tap once) -> they should be available from the top level.  
+Display only few review options to focus on the most useful ones (eg: for the language to display the card in, make it random by default select random, because it's the most efficient).  
+Make other options (like a timer) available, but via the overflow menu and not on the main screen.  
+It means making an relevant enough default setting, and watching the user preferences to set the default to it. =  Review tab: as a list (+ easily readable) + radio buttons (to avoid 3 play buttons)</sub>  
   
 #### 2. Fire me up  
 Challenge me - but smoothly ! Make me amazing. De-bore it. Engage me.    

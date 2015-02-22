@@ -52,10 +52,10 @@ Ex: quote of the day.
 6. (Let me) Make it mine  
 7. Make it clean  
 /organizable  
-
-UX to features
 | UX idea        | Consequence on features           | Consequence on UI |
-| ------------- | ------------- | ------------- | 
+| ------------- |-------------|------------- | 
+| UX idea        | Consequence on features           | Consequence on UI |
+UX to features
 
 
 | UX idea        | Feature Consequence           |

@@ -10,7 +10,8 @@ Those guidelines keep evolving, and are born from 2 main sources:
 They come mainly from the [Android design practices](http://developer.android.com/design/get-started/principles.html), and from _100 Things Every Designer Needs to Know About People_, by Susan Weinschenck.  
 To just quote a few principles:
 * **Consistency**  
-What looks the same should act the same.   
+What looks the same should act the same. To some extent, this is also true theother way round.  
+E.g., Babel Cards enables to create both sets of cards and single cards. But those items actually behave the same and have the same features: so, they should look the same.   
 * **Brevity**  
 Make dialogs short and efficient. Make the interface speak for itself as much as possible.  
 E.g., Babel Cards app has different review modes, which names should be as clear as possible to avoid long explanations. 

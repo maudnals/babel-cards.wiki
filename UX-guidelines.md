@@ -1,14 +1,16 @@
 Babel Cards project's UX guidelines are a central node of the projet: they are a basis for **UI and app structure** decisions, but they also help **refining the secondary features**.
 Those guidelines are born from 2 main sources:  
 * Best UX & Design practices  
-* Targeted research: user research, the personas, the benchmark
-- Classical ones: consistency (single cards should be small, sets bigger. But same appearance.), Talk directly to the user, Something always happens when the user takes action, Sprinkle encouragement
-Keep it brief
-http://developer.android.com/design/get-started/principles.html
-Get to know me   
-+ other classical ones: responsiveness, offline mode
-- specific to the app
+* Targeted research: user research, personas and benchmark, that are specific to Babel Cards.  
 
+### Common UX guidelines
+
+They ome mainly from [Android Design guidelines](http://developer.android.com/design/get-started/principles.html), and [100 Things Every Designer Needs To Know About People]() 
+- Consistency (single cards should be small, sets bigger. But same appearance.), Talk directly to the user, Something always happens when the user takes action, Sprinkle encouragement
+Keep it brief, Get to know the user
++ other classical ones: responsiveness, offline mode
+
+### Custom UX guidelines
  
 ----
 nb: Features : from benchmark + personas (core features + FEATURES SECONDAIRES A REPRENRE + mockups + CAHIER) + UX general detail)     

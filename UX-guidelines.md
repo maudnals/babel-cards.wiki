@@ -7,17 +7,25 @@ Those guidelines keep evolving, and are born from 2 main sources:
 
 ### Common UX guidelines
 
-They come mainly from [Android design practices](http://developer.android.com/design/get-started/principles.html), and from _100 Things Every Designer Needs to Know About People_, by Susan Weinschenck.  
+They come mainly from the [Android design practices](http://developer.android.com/design/get-started/principles.html), and from _100 Things Every Designer Needs to Know About People_, by Susan Weinschenck.  
 To just quote a few principles:
 * Consistency  
-What looks the same should act the same. (single cards should be small, sets bigger. But same appearance)  
-* Brevity: make dialogs short and efficient.  
-For review rules, use clear words. Make he interface speak for itself as much as possible.
-* Proximity: get to know the user for an optimized UX. In dialogs, talk directly to them. 
-* Encouragement: Sprinkle e* Something always happens when the user takes action        
-* Surprise: we like surprises.  
-- Responsiveness  
-- Offline mode
+What looks the same should act the same.   
+* Brevity  
+Make dialogs short and efficient. Make the interface speak for itself as much as possible. 
+E.g. Babel cards has different review modes, which names should be as clear as possible to avoid long explanations. 
+* Proximity  
+Get to know the user for an optimized UX. In dialogs, talk directly to them.  
+E.g. Babel cards app collects data about language learned, use frequency, use styles, preferred review mode...
+* Encouragement  
+Sprinkle encouragement. Always make something happen when the user takes action.        
+* Surprise  
+We do like surprises.
+* Responsiveness  
+UX should be optimized for all screen sizes and densities.  
+* Offline mode  
+Prepare a default behaviour for the case when the user is offline, to avoid frustration.  
+E.g. For Babel Cards, being online is needed when looking for translations. Be ready for the offline case, too.
 
 ### Custom UX guidelines
  

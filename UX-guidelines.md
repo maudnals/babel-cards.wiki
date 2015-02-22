@@ -9,21 +9,21 @@ Those guidelines keep evolving, and are born from 2 main sources:
 
 They come mainly from the [Android design practices](http://developer.android.com/design/get-started/principles.html), and from _100 Things Every Designer Needs to Know About People_, by Susan Weinschenck.  
 To just quote a few principles:
-* Consistency  
+* **Consistency**  
 What looks the same should act the same.   
-* Brevity  
-Make dialogs short and efficient. Make the interface speak for itself as much as possible. 
+* **Brevity**  
+Make dialogs short and efficient. Make the interface speak for itself as much as possible.  
 E.g. Babel cards has different review modes, which names should be as clear as possible to avoid long explanations. 
-* Proximity  
+* **Proximity**  
 Get to know the user for an optimized UX. In dialogs, talk directly to them.  
 E.g. Babel cards app collects data about language learned, use frequency, use styles, preferred review mode...
-* Encouragement  
+* **Encouragement**  
 Sprinkle encouragement. Always make something happen when the user takes action.        
-* Surprise  
+* **Surprise**  
 We do like surprises.
-* Responsiveness  
+* **Responsiveness**  
 UX should be optimized for all screen sizes and densities.  
-* Offline mode  
+* **Offline mode**  
 Prepare a default behaviour for the case when the user is offline, to avoid frustration.  
 E.g. For Babel Cards, being online is needed when looking for translations. Be ready for the offline case, too.
 

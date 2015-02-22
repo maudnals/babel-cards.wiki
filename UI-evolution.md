@@ -1,5 +1,5 @@
 * ~~2 tabs: sets and stats~~  
-* 3 tabs: ~~sets - review - stats~~  
+* 3 tabs: ~~sets - review - stats~~ 
 * 3 tabs, new order: sets - stats - review  
 --> Users like Marion will need to scroll once more to get to review, but users like Pablo are more likely to see their stats and get challenged.   
 

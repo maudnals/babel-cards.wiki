@@ -16,7 +16,7 @@ Make dialogs short and efficient. Make the interface speak for itself as much as
 E.g., Babel Cards app has different review modes, which names should be as clear as possible to avoid long explanations. 
 * **Proximity**  
 Get to know the user for an optimized UX. In dialogs, talk directly to them.  
-E.g., Babel Cards app collects data about language learned, use frequency, use styles, preferred review mode...
+E.g., our app collects data about language learned, use frequency, use styles, preferred review mode...
 * **Encouragement**  
 Sprinkle encouragement. Always make something happen when the user takes action  
 E.g., our app should encourage the user to learn always more - no matter their current level.        

@@ -38,7 +38,10 @@ Exampe of the hint as a balance btw ux and features
 We do like surprises: knowing that we'll get something, but no knowing exactly what, makes things exciting. Anticipation creates delight.  
 E.g., our app should provide the user with some unexpected gifts.
 
-1. Make it fast & easy 
+1. Make it fast & easy  
+| UX idea        | Feature Consequence           |
+| ------------- |-------------|
+| Make it fast & easy | Make card creation effortless: via spellcheck and default language settings (ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages) = _"Get to know me", "Do the heavy lifting for me"_ | 
 2. Fire me up
 Challenge me - but smoothly ! 
 Make me amazing/Engage me. 
@@ -52,9 +55,7 @@ Ex: quote of the day.
 6. (Let me) Make it mine  
 7. Make it clean  
 /organizable  
-| UX idea        | Consequence on features           | Consequence on UI |
-| ------------- |-------------|------------- | 
-| UX idea        | Consequence on features           | Consequence on UI |
+
 UX to features
 
 
@@ -84,7 +85,7 @@ UX to UI
 | (Let me) Make it mine     | custom color   | 
 | Make it clean/sortable     |  |  
 
-Note : 
+Notes about evolution : 
 * 2 tabs: sets and stats  
 * 3 tabs: sets and review and stats  
 * 3 tabs, new order: sets - stats - review  

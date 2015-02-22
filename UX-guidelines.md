@@ -113,11 +113,3 @@ Possible to re-organize cards after creation, i.e. to place them in different se
 * Collect usage data for the user's stats, but also to define the notification strategy.   
    
 Notes about evolution : 
-* 2 tabs: sets and stats  
-* 3 tabs: sets - review - stats  
-* 3 tabs, new order: sets - stats - review  
-So users like Marion will need to scroll once more to get to review, but users like Pablo are more likely to see their stats and get challenged.   
-
- 
-Reminders : no. Because the schedule would not be perfect.  
-Images : , that's not what we want.  

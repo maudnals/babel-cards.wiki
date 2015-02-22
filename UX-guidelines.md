@@ -3,6 +3,8 @@ Those guidelines keep evolving, and are born from 2 main sources:
 * Best UX & Design practices  
 * Targeted research: user research, personas and benchmark, that are specific to Babel Cards.  
 
+----  
+
 ### Common UX guidelines
 
 They come mainly from [Android design practices](http://developer.android.com/design/get-started/principles.html), and from _100 Things Every Designer Needs to Know About People_, by Susan Weinschenck.  
@@ -19,7 +21,7 @@ For review rules, use clear words. Make he interface speak for itself as much as
 
 ### Custom UX guidelines
  
-----
+
 nb: Features : from benchmark + personas (core features + FEATURES SECONDAIRES A REPRENRE + mockups + CAHIER) + UX general detail)     
 * Images : would make the creation process too heavy, that's not what we want.  
 Exampe of the hint as a balance btw ux and features

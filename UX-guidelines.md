@@ -5,10 +5,16 @@ Those guidelines keep evolving, and are born from 2 main sources:
 
 ### Common UX guidelines
 
-They ome mainly from [Android design practices](http://developer.android.com/design/get-started/principles.html), and from _100 Things Every Designer Needs to Know About People_, by Susan Weinschenck. 
-- Consistency (single cards should be small, sets bigger. But same appearance.), Talk directly to the user, Something always happens when the user takes action, Sprinkle encouragement
-Keep it brief, Get to know the user
-+ other classical ones: responsiveness, offline mode
+They come mainly from [Android design practices](http://developer.android.com/design/get-started/principles.html), and from _100 Things Every Designer Needs to Know About People_, by Susan Weinschenck.  
+To just quote a few principles:
+- Consistency (single cards should be small, sets bigger. But same appearance.)
+- Talk directly to the user  
+- Something always happens when the user takes action  
+- Sprinkle encouragement  
+- Keep it brief  
+- Get to know the user  
+- responsiveness  
+- Offline mode
 
 ### Custom UX guidelines
  
@@ -43,7 +49,7 @@ UX to features
 | Surprise me | Quote or of the day/Expression/today's special(s) (/funny expression / cultural fact)(2 upsides : make todayness matter and give a cultural/more exciting and concrete perspective)
 notifications. f(timeOfTheYear). the stats tab should not be totally empty at the beginning, even though there won't be no stats yet. Same goes for cards. |
 | Back me up     | hints ('the flip hint'), spellcheck, give some 'hints' (the flip hint) | 
-| Help me improve|  Notifications. Optimize review pace. |
+| Help me improve|  Notifications. Optimize review pace. We need to know him, so ask him at the beginning, and also collect data !! |
 | (Let me) Make it mine     | Notification=f(timeOfTheYear, reviewFrequency)  | 
 | Make it clean/sortable     |  |
 

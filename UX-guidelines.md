@@ -5,7 +5,7 @@ Those guidelines keep evolving, and are born from 2 main sources:
 
 ----  
 
-### Common UX guidelines
+### Global UX guidelines
 
 They mostly come from the [Android design practices](http://developer.android.com/design/get-started/principles.html), and from _100 Things Every Designer Needs to Know About People_, by Susan Weinschenck.  
 To just quote a few principles:
@@ -20,10 +20,7 @@ Get to know the user for an optimized UX. In dialogs, talk directly to them.
 E.g., our app collects data about language learned, use frequency, use styles, preferred review mode...
 * **Encouragement**  
 Sprinkle encouragement. Always make something happen when the user takes action.  
-E.g., our app should encourage the user to learn always more - no matter their current level.        
-* **Surprise**  
-We do like surprises: knowing that we'll get something, but no knowing exactly what, makes things exciting. Anticipation creates delight.  
-E.g., our app should provide the user with some unexpected gifts. 
+E.g., our app should encourage the user to learn always more - no matter their current level.         
 * **Responsiveness**  
 UX should be optimized for all screen sizes and densities.  
 E.g., we should provide different layouts and appropriate resources for multiple devices.  
@@ -37,14 +34,16 @@ E.g., for Babel Cards, being online is needed when looking for translations. Be 
 nb: Features : from benchmark + personas (core features + FEATURES SECONDAIRES A REPRENRE + mockups + CAHIER) + UX general detail)     
 * Images : would make the creation process too heavy, that's not what we want.  
 Exampe of the hint as a balance btw ux and features
-  
+  * **Surprise**  
+We do like surprises: knowing that we'll get something, but no knowing exactly what, makes things exciting. Anticipation creates delight.  
+E.g., our app should provide the user with some unexpected gifts.
 
 1. Make it fast & easy 
 2. Fire me up
 Challenge me - but smoothly ! 
 Make me amazing/Engage me. 
 Not boring, bu fun. 
-4. Surprise me  
+3. Surprise me  
 Ex: quote of the day. 
 4. Back me up  
 (available, helpful: from the personas + related to the make me amazing)  

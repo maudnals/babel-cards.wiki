@@ -1,4 +1,4 @@
-Babel Cards project's UX guidelines are a central node of the projet: they are a basis for **UI and app structure** decisions, but they also help **refining the secondary features**.
+Babel Cards project's UX guidelines are a central node of the projet: they shape the base of **UI and app structure** decisions, but they also help **refining the secondary features**.
 Those guidelines keep evolving, and are born from 2 main sources:  
 * Best UX & Design practices  
 * Targeted research: user research, personas and benchmark, that are specific to Babel Cards.  

@@ -46,18 +46,16 @@ For review, display sets as a list (more easily readable).</sub>
   
 #### 2. Fire me up  
 To help the user achieve their core goal (learn more), several strategies are available and can be combined: challenge them (but smoothly, because some of them didn't necessarily plan to actively review cards), de-bore the learning process, make it satisfying and rewarding.  
-Related concepts: _"Make me amazing"_    
+Related concepts: _"Make me amazing", "Sprinkle encouragement", "It's not my fault"_    
   * **<sub>Features impact</sub>**  
 <sub>Statistics about creation & review.  
 Gamified review.  
 Challenging notifications: calls to review, stats sumups - but at a frequency that would be lower than his real review pace (no hard push).</sub>  
   * **<sub>UI impact</sub>**  
-<sub>Statistics screen should be on a top navigation level.  
-The user could never review his cards, and use the app only to create cards. In this case, the stats are all about card creation.   
-Circle spinner: from Timely, Evernote. Notify; UI hint (cool, smooth).  
+<sub>Statistics screen should be on a top navigation level.    
 Creating cards should be a comforting process. Once a set is created, make it highly visible (on top on all sets + nice sparkle/glow).  
 While reviewing cards, special progress bar that sprinkle encouragement and confronts right answers vs false (moe motivating). See wireframes.
-After reviewing cards, a screen sums up the results, shows the stats improvement, and suggest other sets to review.  
+After reviewing cards, a screen sums up the results, shows the stats improvement, and suggest other sets to review. If bad results, focus on the rest, and be smooth.  
 About stats, they should focus on what the user does well, to encourage them, but also show room for improvement. For example, a user like Pablo would first use the app only to create cards: for him, the stats are mainly about card creation. But below or upon the stats, we place a call to try reviewing.  
 And below or upon the stats, a call to start reviewing (via the smart review mode, based on stats ?).  
 The stats tab should not be totally empty at the beginning, even though there won't be any stats yet. Same goes for cards: provide the user with a couple of relevant cards sets at the beginning.  
@@ -69,7 +67,7 @@ We love surprises: knowing that we'll get something, but not exactly _what_ nor 
 <sub>Today's or this week's special(s): quotes, (funny/very typical) expressions, cultural facts. Could be related to the time of the year. E.g. Christmas-related expressions at Christmas time (if it makes sense for this language !), or small facts about national holidays. Several upsides: make todayness matter and give a wider perspective (language is more than just vocabulary).  
 Presented on the home screen or as notifications.</sub>  
   * **<sub>UI impact</sub>**  
-<sub>Special interactions for review mode selection & card creation.</sub>  
+<sub>Special interactions for review mode selection & card creation (circle spinner inspired from Evernote & Timely) </sub>  
   
 #### 4. Back me up  
 The app should be reliable, helpful, and give a hand to the user - taht's what makes it really better than pen & paper.     
@@ -106,12 +104,11 @@ Possible to re-organize cards after creation, i.e. to place them in different se
   * **<sub>UI impact</sub>**  
 <sub>Crisp, crisp UI.</sub>  
   
-#### 8. Know me  
-B    
-  * **<sub>Features impact</sub>**  
-<sub>.(ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages). It means making an relevant enough default setting, and watching the user preferences to set the default to it. We need to know the user, so ask them at the beginning some preferences such as the language he's learning (+ his native language), and also collect data </sub>  
-  * **<sub>UI impact</sub>**  
-<sub></sub>   
+#### 8. Get to know me  
+<sub>* Ask the user about their native langage and the language they're learning at the beginning, because it's highely likely that card creation and review will always be about the 2 same languages: native + the one being learned. That way, setting spellcheck and interfacing with a translation app is easy.  
+* Make an relevant enough default setting that would fit most users  
+* Watch the user preferences to set them as default  
+* Collect usage data for the user's stats, but also to define the notification strategy.</sub>   
    
 Notes about evolution : 
 * 2 tabs: sets and stats  

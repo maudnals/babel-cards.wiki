@@ -39,7 +39,7 @@ We do like surprises: knowing that we'll get something, but no knowing exactly w
 E.g., our app should provide the user with some unexpected gifts.
 
 1. **Make it fast & easy**  
-  * **Surprise** 
+  * **<sub>UI Consequence</sub>** 
   
   
 | <sub>UI Consequence</sub>        | <sub>Feature Consequence</sub>           |  

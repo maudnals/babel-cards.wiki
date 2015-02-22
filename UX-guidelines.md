@@ -38,7 +38,9 @@ Exampe of the hint as a balance btw ux and features
 We do like surprises: knowing that we'll get something, but no knowing exactly what, makes things exciting. Anticipation creates delight.  
 E.g., our app should provide the user with some unexpected gifts.
 
-1. Make it fast & easy  
+1. **Make it fast & easy**  
+  * **Surprise** 
+  
   
 | <sub>UI Consequence</sub>        | <sub>Feature Consequence</sub>           |  
 | ------------- | ------------- |

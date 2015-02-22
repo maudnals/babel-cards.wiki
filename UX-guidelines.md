@@ -15,12 +15,18 @@ Exampe of the hint as a balance btw ux and features
 
 1. Make it fast & easy
 2. Challenge me - but smoothly !  
-3. Make me amazing/Engage me. De-bore it  
-4. Surprise me. Ex: quote of the day. 
-4. Back me up (available, helpful: from the personas)  
-5. Help me improve -> efficicency 
+3. Fire me up
+Make me amazing/Engage me. 
+Not boring, bu fun. 
+4. Surprise me.  
+Ex: quote of the day. 
+4. Back me up  
+(available, helpful: from the personas + related to the make me amazing)  
+5. Help me improve  
+-> efficicency 
 6. (Let me) Make it mine  
-7. Make it clean/organizable  
+7. Make it clean  
+/organizable  
 
 UX to features
 

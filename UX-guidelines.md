@@ -74,10 +74,12 @@ The app should be reliable, helpful, and give a hand to the user - taht's what m
   * **<sub>Features impact</sub>**  
 <sub>Double spellcheck.  
 Interface with a translation app.  
-Give some hints (the 'flip hint').</sub>  
+Give some hints (the 'flip hint').  
+</sub>  
   * **<sub>UI impact</sub>**  
-<sub>Reliable means available --> need to be prepared for offline mode.</sub>  
-  
+<sub>Reliable means available --> need to be prepared for offline mode.  
+**About the hint: it's as a balance between UI and features: it's needed for the user to learn better, but it shouldn't be user-added, because that would make the creation process too heavy. So hint === x 1st letters**</sub>  
+ 
 #### 5. Help me improve  
 Babel Cards must help the user learn more efficiently. Requires **data collection**: see n°8.   
   * **<sub>Features impact</sub>**  
@@ -96,7 +98,7 @@ Requires **data collection**: see n°8.
 Custom stats.</sub>  
   
 #### 7. Make it clean  
-Taking quick notes to create single-word cards, alongside with creating sets containing several cards, should result in an 'organized mess'. Users like Marion like their sets to be organized, but users like Pablo don't necessarily feel like sorting things up.    
+Taking quick notes to create single-word cards, alongside with creating sets containing several cards, should result in an 'organized mess'. Users like Marion like their sets to be organized, but users like Pablo don't necessarily feel like sorting things up (see [personas](https://github.com/maudnals/babel-cards/wiki/Personas)).    
   * **<sub>Features impact</sub>**  
 <sub>Sets should be searchable, and cards organizable in sets.  
 Sets should be taggable with keywords.  
@@ -116,6 +118,6 @@ Notes about evolution :
 * 3 tabs, new order: sets - stats - review  
 So users like Marion will need to scroll once more to get to review, but users like Pablo are more likely to see their stats and get challenged.   
 
-About the hint: it's as a balance btw ux and features: not self-added, because it would make the creation process too heavy. 
+ 
 Reminders : no. Because the schedule would not be perfect.  
 Images : , that's not what we want.  

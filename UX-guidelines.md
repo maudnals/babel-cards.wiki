@@ -1,12 +1,15 @@
-## Core UX goals
-
-Classical ones: consistency (single cards should be small, sets bigger. But same appearance.), Talk directly to the user, Something always happens when the user takes action, Sprinkle encouragement
+Babel Cards project's UX guidelines are a central node of the projet: they are a basis of both UI and features evolution.
+Those guidelines are born from 2 main sources:  
+* Best UX & Design practices  
+* Targeted research: user research, the personas, the benchmark
+- Classical ones: consistency (single cards should be small, sets bigger. But same appearance.), Talk directly to the user, Something always happens when the user takes action, Sprinkle encouragement
 Keep it brief
 http://developer.android.com/design/get-started/principles.html
 Get to know me   
-+ other classical ones: responsiveness, offline mode 
-The user research, the personas, the benchmark and the best design practices enabled to shape the main UX concepts, and how to implement them. 
++ other classical ones: responsiveness, offline mode
+- specific to the app
 
+ 
 ----
 nb: Features : from benchmark + personas (core features + FEATURES SECONDAIRES A REPRENRE + mockups + CAHIER) + UX general detail)     
 * Images : would make the creation process too heavy, that's not what we want.  

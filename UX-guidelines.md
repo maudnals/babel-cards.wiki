@@ -13,19 +13,21 @@ To just quote a few principles:
 What looks the same should act the same.   
 * **Brevity**  
 Make dialogs short and efficient. Make the interface speak for itself as much as possible.  
-E.g. Babel cards has different review modes, which names should be as clear as possible to avoid long explanations. 
+E.g., Babel Cards app has different review modes, which names should be as clear as possible to avoid long explanations. 
 * **Proximity**  
 Get to know the user for an optimized UX. In dialogs, talk directly to them.  
-E.g. Babel cards app collects data about language learned, use frequency, use styles, preferred review mode...
+E.g., Babel Cards app collects data about language learned, use frequency, use styles, preferred review mode...
 * **Encouragement**  
-Sprinkle encouragement. Always make something happen when the user takes action.        
+Sprinkle encouragement. Always make something happen when the user takes action  
+E.g., our app should encourage the user to learn always more - no matter their current level.        
 * **Surprise**  
-We do like surprises.
+We do like surprises: knowing that we'll get something, but no knowing exactly what, makes things exciting. Anticipation creates delight.  
+E.g., our app should provide the user with some unexpected gifts, but maybe at a known frequency. 
 * **Responsiveness**  
 UX should be optimized for all screen sizes and densities.  
 * **Offline mode**  
 Prepare a default behaviour for the case when the user is offline, to avoid frustration.  
-E.g. For Babel Cards, being online is needed when looking for translations. Be ready for the offline case, too.
+E.g., for Babel Cards, being online is needed when looking for translations. Be ready for the offline case, too.
 
 ### Custom UX guidelines
  

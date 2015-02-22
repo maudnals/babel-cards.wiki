@@ -105,10 +105,10 @@ Possible to re-organize cards after creation, i.e. to place them in different se
 <sub>Crisp, crisp UI.</sub>  
   
 #### 8. Get to know me  
-<sub>* Ask the user about their native langage and the language they're learning at the beginning, because it's highely likely that card creation and review will always be about the 2 same languages: native + the one being learned. That way, setting spellcheck and interfacing with a translation app is easy.  
+* Ask the user about their native langage and the language they're learning at the beginning, because it's highely likely that card creation and review will always be about those 2 same languages. That way, setting spellcheck and interfacing with a translation app is easy.  
 * Make an relevant enough default setting that would fit most users  
 * Watch the user preferences to set them as default  
-* Collect usage data for the user's stats, but also to define the notification strategy.</sub>   
+* Collect usage data for the user's stats, but also to define the notification strategy.   
    
 Notes about evolution : 
 * 2 tabs: sets and stats  

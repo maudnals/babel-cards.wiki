@@ -3,15 +3,23 @@
 * See/Create/Edit cards or sets  
 * Statistics about scores, review frequency, etc.  
 * Review cards
-![](images/top_level_with_logo.PNG)  
+![](images/wf_top_level.PNG)  
  
 ## View change in the review tab 
-![](images/top_level_review.PNG)  
+![](images/wf_top_level_review.PNG)  
+### Zoom on the smart mode screen  
+![](images/wf_top_level_review_zoom.PNG)  
+
+## Review cards  
+### Score mode  
+### Score-free mode  
+Only the progress bar changes: no more 'right' and 'wrong' components, just a gloabl progress bar.  
+### Before and after reviewing (for score mode)  
+![](images/wf_review_before_after.PNG)    
+_Note: The "before" screen (here on the left) is shown only shortly after download, as a tutorial screen._  
+  
+## Create/Edit cards  
+![](images/wf_create_edit.PNG)   
 
 ## Notes  
 * ![](images/logo_ersatz.PNG) _= fake logo_  
-* Content is available right from the top level  
-* minimum number of actions to take one of the 2 core actions, Create and Review (swipe twice + tap once)
-* The user could never review his cards, and use the app only to create cards. In this case, the stats are all about card creation. Otherwise, he won't tend to feel so [amazing](http://developer.android.com/design/get-started/principles.html#make-me-amazing). And below or upon the stats, a call to start reviewing (via the smart review mode, based on stats ?).
-* the stats tab should not be totally empty at the beginning, even though there won't be no stats yet --> Todo.  
-* single cards should be small, sets bigger. But same appearance.

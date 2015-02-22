@@ -12,10 +12,10 @@ OK[Analysis #1: **Personas**](https://github.com/maudnals/babel-cards/wiki/Perso
   
 
 ### FEATURES & UX DESIGN 
-[**UX guidelines**](https://github.com/maudnals/babel-cards/wiki/UX-guidelines)    
-[**Features evolution**](https://github.com/maudnals/babel-cards/wiki/Features-evolution)  
+OK[**UX guidelines**](https://github.com/maudnals/babel-cards/wiki/UX-guidelines)    
+OK[**Features evolution**](https://github.com/maudnals/babel-cards/wiki/Features-evolution)  
 [**Features target**](https://github.com/maudnals/babel-cards/wiki/Features-target)  
-[**UI Evolution**](https://github.com/maudnals/babel-cards/wiki/UI-evolution)    
+OK[**UI Evolution**](https://github.com/maudnals/babel-cards/wiki/UI-evolution)    
 [**Use cases, flows, structure**](https://github.com/maudnals/babel-cards/wiki/Use-cases,-flows,-structure)  
 **Wireframe:** 
 * [Top level](https://github.com/maudnals/babel-cards/wiki/Wireframe-for-top-level)      
@@ -23,7 +23,6 @@ OK[Analysis #1: **Personas**](https://github.com/maudnals/babel-cards/wiki/Perso
 ### TECH
 OK[API Level Choice](https://github.com/maudnals/babel-cards/wiki/API-Level-choice)  
 OK[Development practices](https://github.com/maudnals/babel-cards/wiki/Dev-practices)  
-[My how-tos](https://github.com/maudnals/babel-cards/wiki/How-Tos)  
 
 ### MISCELLANEOUS
 OK[UX Workflow](https://github.com/maudnals/babel-cards/wiki/UX-Workflow)  

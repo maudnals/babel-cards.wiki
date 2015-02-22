@@ -1,3 +1,5 @@
+_The UI design evolved with the benchmarking, the user study, the personas and the UX guidelines._  
+
 * ~~2 tabs: sets and stats~~  
 * 3 tabs: ~~sets - review - stats~~ 
 * 3 tabs, new order: sets - stats - review  

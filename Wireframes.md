@@ -11,7 +11,7 @@
 * Random: random cards. The user can change the amount of cards he wants to review.  
 * Smart: depends on the user's stats. 
 ![](images/wf_top_level_review.PNG)  
-### Zoom on the smart mode screen  
+Zoom on the smart mode screen:  
 ![](images/wf_top_level_review_zoom.PNG)  
 
 ## Review cards  

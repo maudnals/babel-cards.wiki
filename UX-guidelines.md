@@ -40,22 +40,21 @@ E.g., our app should provide the user with some unexpected gifts.
 
 #### 1. Make it fast & easy  
   * **<sub>Features impact</sub>**  
-<sub>Make card creation effortless, via double-spellcheck (word+translation) and default language settings (ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages) = _"Get to know me", "Do the heavy lifting for me"_</sub>  
+<sub>Make card creation effortless, via double spellcheck (word+translation) and default language settings (ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages) = _"Get to know me", "Do the heavy lifting for me"_</sub>  
   * **<sub>UI impact</sub>**  
-<sub>Minimum number of steps to take one of the 2 core actions, Create and Review (swipe twice + tap once) -> available from the top level, in the main screen for create. (one may be in a hurry situation when taking a note) = "Make important things fast". Display only few review options to focus on the most useful ones (eg: for the language to display the card in, make it random by default select random, because it's the most efficient when reviewing cards). Make other options (like a timer) available, but via the overflow menu and not on the main screen. It means making an relevant enough default setting, and watching the user preferences to set the default to it. = "Decide for me but let me have the final say" , "Show me what I need, when I need it". Review tab: as a list (+ easily readable) + radio buttons (to avoid 3 play buttons)</sub>  
+<sub>Minimum number of steps to take one of the 2 core actions, Create and Review (swipe twice + tap once) -> available from the top level. (one may be in a hurry situation when taking a note) = "Make important things fast". Display only few review options to focus on the most useful ones (eg: for the language to display the card in, make it random by default select random, because it's the most efficient when reviewing cards). Make other options (like a timer) available, but via the overflow menu and not on the main screen. It means making an relevant enough default setting, and watching the user preferences to set the default to it. = "Decide for me but let me have the final say" , "Show me what I need, when I need it". Review tab: as a list (+ easily readable) + radio buttons (to avoid 3 play buttons)</sub>  
   
 #### 2. Fire me up  
 Challenge me - but smoothly ! Make me amazing. De-bore it. Engage me.    
   * **<sub>Features impact</sub>**  
 <sub>Statistics. Challenging notifications - but at a frequency lower than his real review pace. Better use some accurate notifications (pertinentes) based on what has been reviewed. Provide the user with a couple of sets at the beginning. give some 'hints' (the flip hint). The user could never review his cards, and use the app only to create cards. In this case, the stats are all about card creation. And below or upon the stats, a call to start reviewing (via the smart review mode, based on stats ?).</sub>  
   * **<sub>UI impact</sub>**  
-<sub>Statistics screen should be on a top navigation level>. Special progress bar during cards review (-> wireframes). notify. Sprinkle encouragement on the progress bar. Circle spinner: from Timely, Evernote. Notify; rEWARD ME WITH stats after it. UI hint (cool, smooth). the user should feel that he's doing well while creating his cards (comforting process). The user could never review his cards, and use the app only to create cards. In this case, the stats are all about card creation. And below or upon the stats, a call to start reviewing (via the smart review mode, based on stats ?). The stats tab should not be totally empty at the beginning, even though there won't be no stats yet. Same goes for cards.</sub>  
+<sub>Statistics screen should be on a top navigation level. Special progress bar during cards review (-> wireframes), that sprinkle encouragement on the progress bar. Circle spinner: from Timely, Evernote. Notify; rEWARD ME WITH stats after it. UI hint (cool, smooth). the user should feel that he's doing well while creating his cards (comforting process). The user could never review his cards, and use the app only to create cards. In this case, the stats are all about card creation. And below or upon the stats, a call to start reviewing (via the smart review mode, based on stats ?). The stats tab should not be totally empty at the beginning, even though there won't be no stats yet. Same goes for cards. Notification.</sub>  
 
 #### 3. Surprise me  
 We do like surprises: knowing that we'll get something, but not exactly _what_ nor _when_, makes things exciting. Anticipation creates delight.    
   * **<sub>Features impact</sub>**  
-<sub>Today's or this week's special(s): quotes, (funny/very typical) expressions, cultural facts. Several upsides: make todayness matter and give a more concrete perspective, wider than just vocabulary words.
-Notifications. f(timeOfTheYear). the stats tab should not be totally empty at the beginning, even though there won't be no stats yet. Same goes for cards.</sub>  
+<sub>Notifications about today's or this week's special(s): quotes, (funny/very typical) expressions, cultural facts. Could be related to the time of the year. Several upsides: make todayness matter and give a more concrete perspective (language is wider than just vocabulary).</sub>  
   * **<sub>UI impact</sub>**  
 <sub></sub>  
   
@@ -69,7 +68,7 @@ Available, helpful: from the personas + related to the make me amazing)
 #### 5. Help me improve  
 Babel cards should actually help the user learn efficiently.    
   * **<sub>Features impact</sub>**  
-<sub>Notifications to enhance reviewing. Optimized review pace. We need to know the user, so ask them at the beginning some preferences such as the language he's learning (+ his native language), and also collect data.</sub>  
+<sub>Notifications to stimulate reviewing. Optimized review pace. We need to know the user, so ask them at the beginning some preferences such as the language he's learning (+ his native language), and also collect data.</sub>  
   * **<sub>UI impact</sub>**  
 <sub>Immersive review mode.</sub>  
   

@@ -36,11 +36,11 @@ nb: Features : from benchmark + personas (core features + FEATURES SECONDAIRES A
 Exampe of the hint as a balance btw ux and features
   * **Surprise**  
 We do like surprises: knowing that we'll get something, but no knowing exactly what, makes things exciting. Anticipation creates delight.  
-E.g., our app should provide the user with some unexpected gifts.
+<sub>E.g., our app should provide the user with some unexpected gifts.</sub>
 
 1. Make it fast & easy  
   
-| UX idea        | Feature Consequence           |
+| UI Consequence        | Feature Consequence           |
 | ------------- |-------------|
 | Make it fast & easy | Make card creation effortless: via spellcheck and default language settings (ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages) = _"Get to know me", "Do the heavy lifting for me"_ |  
   

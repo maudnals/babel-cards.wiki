@@ -111,5 +111,3 @@ Possible to re-organize cards after creation, i.e. to place them in different se
 * Make an relevant enough default setting that would fit most users  
 * Watch the user preferences to set them as default  
 * Collect usage data for the user's stats, but also to define the notification strategy.   
-   
-Notes about evolution : 

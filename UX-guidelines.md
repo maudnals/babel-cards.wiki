@@ -40,7 +40,8 @@ E.g., our app should provide the user with some unexpected gifts.
 
 1. Make it fast & easy  
   
-| UI Consequence        | Feature Consequence           |
+| UI Consequence        | Feature Consequence           |  
+| ------------- | ------------- |
 | <sub>Make it fast & easy</sub> | <sub>Make card creation effortless: via spellcheck and default language settings (ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages) = _"Get to know me", "Do the heavy lifting for me"_</sub> |  
   
  
@@ -62,7 +63,7 @@ UX to features
 
 
 | UX idea        | Feature Consequence           |
-| ------------- |-------------|
+| ------------- | ------------- |
 | Make it fast & easy | Make card creation effortless: via spellcheck and default language settings (ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages) = _"Get to know me", "Do the heavy lifting for me"_ |
 | Challenge me - but smoothly !     | Statistics screen. Challenging notifications - but at a frequency lower than his real review pace. Reminders : no. Because the schedule would not be perfect. Better use some accurate notifications (pertinentes) based on what has been reviewed. Provide the user with a couple of sets at the beginning |
 | Make me amazing/Engage me | Provide the user with a couple of sets at the beginning. give some 'hints' (the flip hint). The user could never review his cards, and use the app only to create cards. In this case, the stats are all about card creation. And below or upon the stats, a call to start reviewing (via the smart review mode, based on stats ?).  |

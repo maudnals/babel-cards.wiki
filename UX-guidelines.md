@@ -7,12 +7,12 @@ Those guidelines keep evolving, and are born from 2 main sources:
 
 They come mainly from [Android design practices](http://developer.android.com/design/get-started/principles.html), and from _100 Things Every Designer Needs to Know About People_, by Susan Weinschenck.  
 To just quote a few principles:
-- Consistency (single cards should be small, sets bigger. But same appearance)  
-- Concision
-- Talk directly to the user  
-- Something always happens when the user takes action  
-- Sprinkle encouragement  
-- Keep it brief  
+* Consistency (single cards should be small, sets bigger. But same appearance)  
+* Brevity: make dialogs short and efficient.  
+For review rules, use clear words. Make he interface speak or itself as much as possible.
+* Talk directly to the user  
+* Something always happens when the user takes action  
+* Sprinkle encouragement   
 - Get to know the user  
 - Responsiveness  
 - Offline mode

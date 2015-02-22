@@ -12,7 +12,9 @@
 
 ## Review cards  
 ### Score mode  
+![](images/wf_review_score.PNG)  
 ### Score-free mode  
+![](images/wf_review_no_score.PNG)  
 Only the progress bar changes: no more 'right' and 'wrong' components, just a gloabl progress bar.  
 ### Before and after reviewing (for score mode)  
 ![](images/wf_review_before_after.PNG)    

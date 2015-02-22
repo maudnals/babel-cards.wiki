@@ -62,11 +62,12 @@ E.g., our app should provide the user with some unexpected gifts.
   * **<sub>UI Consequence</sub>**  
 <sub></sub>  
   
-#### 5. Help me improve    
+#### 5. Help me improve  
+Babel cards should actually help the user learn efficiently.    
   * **<sub>Feature Consequence</sub>**  
-<sub></sub>  
+<sub>Notifications. Optimize review pace. We need to know him, so ask him at the beginning, and also collect data !!</sub>  
   * **<sub>UI Consequence</sub>**  
-<sub></sub>  
+<sub>Immersive review mode.</sub>  
   
 #### 6. (Let me) Make it mine    
   * **<sub>Feature Consequence</sub>**  
@@ -101,23 +102,18 @@ UX to features
 | Surprise me | Quote or of the day/Expression/today's special(s) (/funny expression / cultural fact)(2 upsides : make todayness matter and give a cultural/more exciting and concrete perspective)
 notifications. f(timeOfTheYear). the stats tab should not be totally empty at the beginning, even though there won't be no stats yet. Same goes for cards. |
 | Back me up     | hints ('the flip hint'), spellcheck, give some 'hints' (the flip hint) | 
-| Help me improve|  Notifications. Optimize review pace. We need to know him, so ask him at the beginning, and also collect data !! |
 | (Let me) Make it mine     | Notification=f(timeOfTheYear, reviewFrequency)  | 
-| Make it clean     | Sortable cards |
 
  
 UX to UI
 
 | UX idea        | UI Consequence           |
 | ------------- |-------------|
-| Make it fast & easy | Minimum number of steps to take one of the 2 core actions, Create and Review (swipe twice + tap once) -> available from the top level, in the main screen for create. (one may be in a hurry situation when taking a note) = _"Make important things fast"_. Display only few review options to focus on the most useful ones (eg: for the language to display the card in, make it random by default select random, because it's the most efficient when reviewing cards). Make other options (like a timer) available, but via the overflow menu and not on the main screen. Its means making an relevant enough default setting, and watching the user preferences to set the default to it. = _"Decide for me but let me have the final say"_ , "_Show me what I need, when I need it_". Review tab: as a list (+ easily readable) + radio buttons (to avoid 3 play buttons)        |
 | Challenge me - but smoothly !     | Statistics screen should be on a top navigation level>. Special progress bar during cards review (-> wireframes). notify. |
 | Make me amazing/Engage me | Sprinkle encouragement on the progress bar. Circle spinner: from Timely, Evernote. Notify; rEWARD ME WITH stats after it. UI hint (cool, smooth). the user should feel that he's doing well while creating his cards (comforting process). The user could never review his cards, and use the app only to create cards. In this case, the stats are all about card creation. And below or upon the stats, a call to start reviewing (via the smart review mode, based on stats ?).   |
 | Surprise me | the stats tab should not be totally empty at the beginning, even though there won't be no stats yet. Same goes for cards. |
 | Back me up     |  give some 'hints' (the flip hint)| 
-| Help me improve|  Immersive review mode. Say it's optimized.|
-| (Let me) Make it mine     | custom color   | 
-| Make it clean/sortable     |  |  
+| (Let me) Make it mine     | custom color   |   
 
 Notes about evolution : 
 * 2 tabs: sets and stats  

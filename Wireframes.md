@@ -3,7 +3,8 @@
 * See/Create/Edit cards or sets  
 * Statistics about scores, review frequency, etc.  
 * Review cards  
-The overflow menu offers the 'search' feature.
+The overflow menu offers the 'search' feature.  
+
 ![](images/wf_top_level.PNG)  
  
 ## View change in the review tab  

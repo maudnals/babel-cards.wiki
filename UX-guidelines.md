@@ -40,7 +40,7 @@ E.g., our app should provide the user with some unexpected gifts.
 
 1. Make it fast & easy  
   
-| UI Consequence        | Feature Consequence           |  
+| <sub>UI Consequence</sub>        | <sub>Feature Consequence</sub>           |  
 | ------------- | ------------- |
 | <sub>Make it fast & easy</sub> | <sub>Make card creation effortless: via spellcheck and default language settings (ask for the preferred language at the beginning, because it's highely likely that card creation will always be about the 2 same languages) = _"Get to know me", "Do the heavy lifting for me"_</sub> |  
   

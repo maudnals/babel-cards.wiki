@@ -37,7 +37,7 @@ Exampe of the hint as a balance btw ux and features
 #### 1. Make it fast & easy  
 No matter the user profile (see [personas](https://github.com/maudnals/babel-cards/wiki/Personas)), simplicity and speed are critical for Babel Cards app to be used. One should be able to create a card in a couple of seconds, and to review cards quickly on the bus.   
 Related concepts: _"Do the heavy lifting for me", "Make important things fast", "Decide for me but let me have the final say", "Show me what I need, when I need it"._  
-In our case, respecting this guideline requires **data collection.**: see n°8.
+In our case, respecting this guideline requires **data collection**: see n°8.
   * **<sub>Features impact</sub>**  
 <sub>Make card creation effortless, via double spellcheck (word + translation) and default language settings.</sub>  
   * **<sub>UI impact</sub>**  
@@ -46,14 +46,12 @@ Display only few review options to focus on the most useful ones: for example, f
 For review, display sets as a list (more easily readable).</sub>  
   
 #### 2. Fire me up  
-Challenge me - but smoothly ! De-bore it. Engage me.  
+To help the user achieve their core goal (learn more), several strategies are available and can be combined: challenge them (but smoothly, because some of them didn't necessarily plan to actively review cards), de-bore the learning process, make it satisfying and rewarding.  
 Related concepts: _"Make me amazing"_    
   * **<sub>Features impact</sub>**  
 <sub>Statistics about creation & review.  
 Gamified review.  
-Challenging notifications - but at a frequency lower than his real review pace.  
-Provide the user with a couple of sets at the beginning.  
-And below or upon the stats, a call to start reviewing (via the smart review mode, based on stats ?). give some 'hints' (the flip hint). </sub>  
+Challenging notifications: calls to review, stats sumups - but at a frequency that would be lower than his real review pace (no hard push).</sub>  
   * **<sub>UI impact</sub>**  
 <sub>Statistics screen should be on a top navigation level.  
 The user could never review his cards, and use the app only to create cards. In this case, the stats are all about card creation.   
@@ -61,40 +59,43 @@ Circle spinner: from Timely, Evernote. Notify; UI hint (cool, smooth).
 Creating cards should be a comforting process. Once a set is created, make it highly visible (on top on all sets + nice sparkle/glow).  
 While reviewing cards, special progress bar that sprinkle encouragement and confronts right answers vs false (moe motivating). See wireframes.
 After reviewing cards, a screen sums up the results, shows the stats improvement, and suggest other sets to review.  
-About stats, they should focus on what the user does well, to encourage them, but also show room for improvement. For example, for a user like Pablo, who would first use the app only to create cards, the stats are mainly about card creation. But below or upon the stats, we place call to try reviewing.
-The stats tab should not be totally empty at the beginning, even though there won't be no stats yet. Same goes for cards.  
-Notification.</sub>  
+About stats, they should focus on what the user does well, to encourage them, but also show room for improvement. For example, a user like Pablo would first use the app only to create cards: for him, the stats are mainly about card creation. But below or upon the stats, we place a call to try reviewing.  
+And below or upon the stats, a call to start reviewing (via the smart review mode, based on stats ?).  
+The stats tab should not be totally empty at the beginning, even though there won't be any stats yet. Same goes for cards: provide the user with a couple of relevant cards sets at the beginning.  
+</sub>  
 
 #### 3. Surprise me  
 We love surprises: knowing that we'll get something, but not exactly _what_ nor _when_, makes things exciting. Anticipation creates delight.    
   * **<sub>Features impact</sub>**  
-<sub>Notifications about today's or this week's special(s): quotes, (funny/very typical) expressions, cultural facts. Could be related to the time of the year. E.g. Christmas-related expressions at Christmas time (if it makes sense for this language !), or small facts about national holidays. Several upsides: make todayness matter and give a wider perspective (language is more than just vocabulary).</sub>  
+<sub>Today's or this week's special(s): quotes, (funny/very typical) expressions, cultural facts. Could be related to the time of the year. E.g. Christmas-related expressions at Christmas time (if it makes sense for this language !), or small facts about national holidays. Several upsides: make todayness matter and give a wider perspective (language is more than just vocabulary).  
+Presented on the home screen or as notifications.</sub>  
   * **<sub>UI impact</sub>**  
 <sub></sub>  
   
 #### 4. Back me up  
-Available, helpful: from the personas + related to the make me amazing)      
+The app should really Available, helpful: from the personas + related to the make me amazing)      
   * **<sub>Features impact</sub>**  
 <sub>Spellcheck, Give some hints (the flip hint), interface with a translation app.</sub>  
   * **<sub>UI impact</sub>**  
 <sub>Give some hints (the flip hint)</sub>  
   
 #### 5. Help me improve  
-Babel cards should actually help the user learn efficiently. Requires **data collection.**: see n°8.   
+Babel Cards must help the user learn more efficiently. Requires **data collection**: see n°8.   
   * **<sub>Features impact</sub>**  
 <sub>Notifications to stimulate reviewing. Optimized review pace. Multiple review modes.</sub>  
   * **<sub>UI impact</sub>**  
 <sub>Immersive review mode.</sub>  
   
 #### 6. (Let me) Make it mine  
-Requires **data collection.**: see n°8.     
+Requires **data collection**: see n°8.     
   * **<sub>Features impact</sub>**  
 <sub>Notifications = f(timeOfTheYear, reviewFrequency, user habits)</sub>  
   * **<sub>UI impact</sub>**  
-<sub>Custom color</sub>  
+<sub>Custom colors.  
+Custom stats.</sub>  
   
 #### 7. Make it clean  
-Taking quick notes to create single-word cards, alongside with creating sets containing several cards, should create an 'organized mess'.    
+Taking quick notes to create single-word cards, alongside with creating sets containing several cards, should create an 'organized mess'. Users like Marion like their sets to be organized.    
   * **<sub>Features impact</sub>**  
 <sub>Sets should be searchable, and cards organizable in sets. Possibilitity to re-organize cards after creation e.g. to place them in different sets.</sub>  
   * **<sub>UI impact</sub>**  

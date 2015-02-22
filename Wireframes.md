@@ -21,13 +21,16 @@ Zoom on the smart mode screen:
 
 ## Review cards  
 ### Score review  
-The user mentally thinks of the answer, then taps the card to turn it around. He then swipes it right or left according to his answer (right or wrong), and then starts again with another card, until all cards are turned around. 
+The user mentally thinks of the answer, then taps the card to turn it around. He then swipes it right or left according to his answer (right or wrong), and then starts again with another card, until all cards are turned around.  
+ 
 ![](images/wf_review_score.PNG)  
 ### Score-free review  
-Only the progress bar changes: no more 'right' and 'wrong' components, just a gloabl progress bar.  
+Only the progress bar changes: no more 'right' and 'wrong' components, just a global progress bar.  
+  
 ![](images/wf_review_no_score.PNG)    
 ### Before and after reviewing (for score mode)  
 _Note: The "before" screen (here on the left) is shown only shortly after download, as a tutorial screen._  
+  
 ![](images/wf_review_before_after.PNG)      
   
 ## Create/Edit cards  

@@ -35,16 +35,15 @@ Exampe of the hint as a balance btw ux and features
  
 
 #### 1. Make it fast & easy  
-No matter the user profile (see personas), simplicity and (one may be in a hurry situation when taking a note) =  
+No matter the user profile (see [personas](https://github.com/maudnals/babel-cards/wiki/Personas)), simplicity and speed are critical. One should be able to create a card in a couple of seconds, and to review cards quickly on the bus.   
 Related concepts: _"Do the heavy lifting for me", "Make important things fast", "Decide for me but let me have the final say", "Show me what I need, when I need it"._
   * **<sub>Features impact</sub>**  
 <sub>Make card creation effortless, via double spellcheck (word + translation) and default language settings.  
 **Requires data collection.** </sub>  
   * **<sub>UI impact</sub>**  
-<sub>Minimize the steps to take one of the 2 core actions, Create and Review (swipe twice + tap once) -> they should be available from the top level.  
-Display only few review options to focus on the most useful ones (eg: for the language to display the card in, make it random by default select random, because it's the most efficient).  
-Make other options (like a timer) available, but via the overflow menu and not on the main screen.  
- Review tab: as a list (+ easily readable) + radio buttons (to avoid 3 play buttons).  
+<sub>Minimize the steps to take one of the 2 core actions, Create and Review (swipe twice + tap once) -> they should be available from the top level. 
+Display only few review options to focus on the most useful ones (eg: for the language to display the card in, make it random by default select random, because it's the most efficient). Make other options (like a timer) available, but via the overflow menu and not on the main screen.  
+For review, display sets as a list (more easily readable).  
 **Requires data collection.**</sub>  
   
 #### 2. Fire me up  

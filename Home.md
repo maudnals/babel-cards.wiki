@@ -17,4 +17,7 @@ And actually, I was not alone: almost every person learning German that I met wa
 That's what Babel Cards is about: making learning easier and more efficient, with one core goal, **communicate better**. 
   
 ## Operating System  
-As this project is mainly for fun, targeting several mobile OS is not an option yet. So I'm focusing on the mobile OS I know best, **Android**. 
+As this project is mainly for fun, targeting several mobile OS is not an option yet. So I'm focusing on the mobile OS I know best, **Android**.  
+
+## Prototype  
+A prototype is available [here](https://github.com/maudnals/babel-cards-proto).

@@ -14,7 +14,7 @@ Profile: see above. 10 are currently living in Germany, 7 in France.
   
 | Hypothesis        | %True           |
 | ------------- |:-------------:|
-| When possible, I take (took) notes of the new words I come (came) across to | 94      |
+| When possible, I take (took) notes of the new words I come (came) across to | 65      |
 | When learning a language, actively reviewing vocabulary is (was) part of my method     | 78 |
 | To review words, I like(d) to use my own material, for example a list of words that I wrote myself     | 88      |
 | To take notes of new words, I use(d) my phone | 53      |
